@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T20:35:00.641Z",
+  "generated_at": "2026-11-28T21:36:04.385Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -7508,22 +7508,84 @@
     {
       "rsn": "elastic pant",
       "rsn_key": "elasticpant",
-      "bot_rank": null,
-      "progression_rank": null,
-      "join_date": null,
-      "points_total": 0,
-      "points_spent": 0,
-      "points_available": 0,
-      "months_in_clan": 0,
+      "bot_rank": "Emerald",
+      "progression_rank": "Emerald",
+      "join_date": "2026-02-15 19:07:31.438617+00",
+      "points_total": 506,
+      "points_spent": 300,
+      "points_available": 206,
+      "months_in_clan": 9,
       "next_rank": {
-        "name": "Gnome",
-        "point_cost": 0,
-        "min_months": 0,
+        "name": "Ruby",
+        "point_cost": 300,
+        "min_months": 3,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 94,
         "missing_months": 0,
-        "can_claim": true
-      }
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-03-09T07:54:24.660Z",
+          "delta": 30,
+          "reason": "BOTM 3rd to 6th place",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-04-14T19:59:28.922Z",
+          "delta": 5,
+          "reason": "Discord adjustment",
+          "balance": 35
+        },
+        {
+          "timestamp": "2026-04-14T20:05:21.642Z",
+          "delta": 20,
+          "reason": "Discord adjustment",
+          "balance": 55
+        },
+        {
+          "timestamp": "2026-08-29T19:26:55.256Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -45
+        },
+        {
+          "timestamp": "2026-09-14T23:54:36.388Z",
+          "delta": 75,
+          "reason": "Zammy bad rng",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-09-15T16:04:45.360Z",
+          "delta": -200,
+          "reason": "Rank upgrade: Emerald",
+          "balance": -170
+        },
+        {
+          "timestamp": "2026-09-20T11:53:52.852Z",
+          "delta": 15,
+          "reason": "Bounty: Mad Angel BOTW - Easy",
+          "balance": -155
+        },
+        {
+          "timestamp": "2026-09-20T11:54:07.760Z",
+          "delta": 45,
+          "reason": "Bounty: Mad Angel BOTW - Hard",
+          "balance": -110
+        },
+        {
+          "timestamp": "2026-10-10T19:46:04.765Z",
+          "delta": 30,
+          "reason": "recruitment",
+          "balance": -80
+        },
+        {
+          "timestamp": "2026-11-28T00:03:39.360Z",
+          "delta": 286,
+          "reason": "Tenure points",
+          "balance": 206
+        }
+      ]
     },
     {
       "rsn": "electrogim",
@@ -11806,22 +11868,84 @@
     {
       "rsn": "if stupid",
       "rsn_key": "ifstupid",
-      "bot_rank": null,
-      "progression_rank": null,
-      "join_date": null,
-      "points_total": 0,
-      "points_spent": 0,
-      "points_available": 0,
-      "months_in_clan": 0,
+      "bot_rank": "Emerald",
+      "progression_rank": "Emerald",
+      "join_date": "2026-02-15 19:07:31.438617+00",
+      "points_total": 506,
+      "points_spent": 300,
+      "points_available": 206,
+      "months_in_clan": 9,
       "next_rank": {
-        "name": "Gnome",
-        "point_cost": 0,
-        "min_months": 0,
+        "name": "Ruby",
+        "point_cost": 300,
+        "min_months": 3,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 94,
         "missing_months": 0,
-        "can_claim": true
-      }
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-03-09T07:54:24.660Z",
+          "delta": 30,
+          "reason": "BOTM 3rd to 6th place",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-04-14T19:59:28.922Z",
+          "delta": 5,
+          "reason": "Discord adjustment",
+          "balance": 35
+        },
+        {
+          "timestamp": "2026-04-14T20:05:21.642Z",
+          "delta": 20,
+          "reason": "Discord adjustment",
+          "balance": 55
+        },
+        {
+          "timestamp": "2026-08-29T19:26:55.256Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -45
+        },
+        {
+          "timestamp": "2026-09-14T23:54:36.388Z",
+          "delta": 75,
+          "reason": "Zammy bad rng",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-09-15T16:04:45.360Z",
+          "delta": -200,
+          "reason": "Rank upgrade: Emerald",
+          "balance": -170
+        },
+        {
+          "timestamp": "2026-09-20T11:53:52.852Z",
+          "delta": 15,
+          "reason": "Bounty: Mad Angel BOTW - Easy",
+          "balance": -155
+        },
+        {
+          "timestamp": "2026-09-20T11:54:07.760Z",
+          "delta": 45,
+          "reason": "Bounty: Mad Angel BOTW - Hard",
+          "balance": -110
+        },
+        {
+          "timestamp": "2026-10-10T19:46:04.765Z",
+          "delta": 30,
+          "reason": "recruitment",
+          "balance": -80
+        },
+        {
+          "timestamp": "2026-11-28T00:03:39.360Z",
+          "delta": 286,
+          "reason": "Tenure points",
+          "balance": 206
+        }
+      ]
     },
     {
       "rsn": "ImAtonomus",
@@ -25051,6 +25175,11 @@
         "missing_points": 0,
         "missing_months": 0,
         "can_claim": true
+      },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Ruby",
+        "created_at": "2026-11-28T21:36:01.852Z"
       },
       "points_history": [
         {
