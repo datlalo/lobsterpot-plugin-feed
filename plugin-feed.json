@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T19:24:28.777Z",
+  "generated_at": "2026-11-30T19:28:22.091Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -2526,34 +2526,23 @@
     {
       "rsn": "atrealz",
       "rsn_key": "atrealz",
-      "bot_rank": "Diamond",
-      "progression_rank": "Diamond",
+      "bot_rank": "Dragonstone",
+      "progression_rank": "Dragonstone",
       "join_date": "2025-11-30",
       "points_total": 1400,
-      "points_spent": 900,
-      "points_available": 500,
+      "points_spent": 1400,
+      "points_available": 0,
       "months_in_clan": 12,
       "next_rank": {
-        "name": "Dragonstone",
-        "point_cost": 500,
-        "min_months": 8,
+        "name": "Onyx",
+        "point_cost": 800,
+        "min_months": 12,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 800,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Dragonstone",
-        "created_at": "2026-11-30T19:24:26.530Z"
+        "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-04-18T22:15:31.009Z",
-          "delta": 5,
-          "reason": "99 thieving on leagues",
-          "balance": 170
-        },
         {
           "timestamp": "2026-04-18T22:17:52.335Z",
           "delta": 15,
@@ -2699,10 +2688,16 @@
           "balance": 135
         },
         {
+          "timestamp": "2026-11-30T19:28:20.579Z",
+          "delta": -500,
+          "reason": "Rank upgrade: Dragonstone",
+          "balance": -365
+        },
+        {
           "timestamp": "2026-11-30T00:03:42.504Z",
           "delta": 365,
           "reason": "Tenure points",
-          "balance": 500
+          "balance": 0
         }
       ]
     },
