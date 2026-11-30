@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T18:47:17.376Z",
+  "generated_at": "2026-11-30T18:50:20.266Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -714,6 +714,26 @@
           "balance": 74
         }
       ]
+    },
+    {
+      "rsn": "adios girl",
+      "rsn_key": "adiosgirl",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-11-30",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "Aerea",
@@ -1932,6 +1952,26 @@
           "balance": 217
         }
       ]
+    },
+    {
+      "rsn": "ark backpack",
+      "rsn_key": "arkbackpack",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-11-30",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "AshenaleFerg",
@@ -3914,34 +3954,6 @@
           "delta": 47,
           "reason": "Tenure points",
           "balance": 47
-        }
-      ]
-    },
-    {
-      "rsn": "BP1",
-      "rsn_key": "bp1",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-10-31",
-      "points_total": 30,
-      "points_spent": 0,
-      "points_available": 30,
-      "months_in_clan": 0,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 70,
-        "missing_months": 1,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-11-30T00:03:42.504Z",
-          "delta": 30,
-          "reason": "Tenure points",
-          "balance": 30
         }
       ]
     },
@@ -8142,6 +8154,18 @@
       ]
     },
     {
+      "rsn": "Feet Lover62",
+      "rsn_key": "feetlover62",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-11-30",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "fe evermoree",
       "rsn_key": "feevermoree",
       "bot_rank": "Gnome",
@@ -10034,34 +10058,6 @@
           "delta": 136,
           "reason": "Tenure points",
           "balance": 336
-        }
-      ]
-    },
-    {
-      "rsn": "grace based",
-      "rsn_key": "gracebased",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-11-09",
-      "points_total": 21,
-      "points_spent": 0,
-      "points_available": 21,
-      "months_in_clan": 0,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 79,
-        "missing_months": 1,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-11-30T00:03:42.504Z",
-          "delta": 21,
-          "reason": "Tenure points",
-          "balance": 21
         }
       ]
     },
@@ -12964,17 +12960,25 @@
     {
       "rsn": "JoeyStuart",
       "rsn_key": "joeystuart",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
       "join_date": "2026-11-23",
       "points_total": 7,
       "points_spent": 0,
       "points_available": 7,
       "months_in_clan": 0,
-      "next_rank": null,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 93,
+        "missing_months": 1,
+        "can_claim": false
+      },
       "points_history": [
         {
-          "timestamp": "2026-11-30T00:03:42.504Z",
+          "timestamp": "2026-11-30T18:47:51.162Z",
           "delta": 7,
           "reason": "Tenure points",
           "balance": 7
@@ -26152,7 +26156,7 @@
       },
       "points_history": [
         {
-          "timestamp": "2026-11-30T00:03:42.504Z",
+          "timestamp": "2026-11-30T18:47:51.162Z",
           "delta": 7,
           "reason": "Tenure points",
           "balance": 7
