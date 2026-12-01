@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T14:00:54.722Z",
+  "generated_at": "2026-12-01T14:54:46.691Z",
   "broadcasts": [],
   "events": [
     {
@@ -4510,26 +4510,21 @@
     {
       "rsn": "bronze wolfy",
       "rsn_key": "bronzewolfy",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
       "join_date": "2025-09-22",
       "points_total": 935,
-      "points_spent": 310,
-      "points_available": 625,
+      "points_spent": 710,
+      "points_available": 225,
       "months_in_clan": 14,
       "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 275,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Diamond",
-        "created_at": "2026-12-01T14:00:52.370Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -4629,10 +4624,16 @@
           "balance": 190
         },
         {
+          "timestamp": "2026-12-01T14:54:45.172Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -210
+        },
+        {
           "timestamp": "2026-12-01T00:03:43.997Z",
           "delta": 435,
           "reason": "Tenure points",
-          "balance": 625
+          "balance": 225
         }
       ]
     },
@@ -20287,26 +20288,21 @@
     {
       "rsn": "Runite Wolfy",
       "rsn_key": "runitewolfy",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
       "join_date": "2025-09-22",
       "points_total": 935,
-      "points_spent": 310,
-      "points_available": 625,
+      "points_spent": 710,
+      "points_available": 225,
       "months_in_clan": 14,
       "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 275,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Diamond",
-        "created_at": "2026-12-01T14:00:52.370Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -20406,10 +20402,16 @@
           "balance": 190
         },
         {
+          "timestamp": "2026-12-01T14:54:45.172Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -210
+        },
+        {
           "timestamp": "2026-12-01T00:03:43.997Z",
           "delta": 435,
           "reason": "Tenure points",
-          "balance": 625
+          "balance": 225
         }
       ]
     },
