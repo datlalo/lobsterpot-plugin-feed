@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T00:03:49.374Z",
+  "generated_at": "2026-12-01T07:42:25.057Z",
   "broadcasts": [],
-  "events": [],
+  "events": [
+    {
+      "id": "168552",
+      "type": "skill_competition",
+      "title": "Agility SOTW",
+      "metric": "agility",
+      "metric_label": "Agility",
+      "starts_at": "2026-12-02T12:00:00.000Z",
+      "ends_at": "2026-12-09T12:00:00.000Z",
+      "thread_id": "1577228359551684773",
+      "wom_id": 168552
+    }
+  ],
   "bounties": [],
   "members": [
     {
