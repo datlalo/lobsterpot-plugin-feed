@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T10:25:01.292Z",
+  "generated_at": "2026-12-02T10:37:29.017Z",
   "broadcasts": [],
   "events": [
     {
@@ -15,7 +15,16 @@
       "wom_id": 168552
     }
   ],
-  "bounties": [],
+  "bounties": [
+    {
+      "id": "90",
+      "name": "Agility Skill of the Week - Easy",
+      "active": true,
+      "points": 15,
+      "description": "Obtain a Brimhaven Ticket or 100k Agility XP",
+      "expires_at": "2026-12-10T00:00:00.000Z"
+    }
+  ],
   "members": [
     {
       "rsn": "0gass",
