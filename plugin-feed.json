@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T10:42:44.776Z",
+  "generated_at": "2026-12-02T10:45:47.288Z",
   "broadcasts": [],
   "events": [
     {
@@ -16,6 +16,30 @@
     }
   ],
   "bounties": [
+    {
+      "id": "94",
+      "name": "Agility Skill of the Week - Master",
+      "active": true,
+      "points": 75,
+      "description": "Squirrel",
+      "expires_at": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "93",
+      "name": "Agility Skill of the Week - Elite",
+      "active": true,
+      "points": 60,
+      "description": "Below 6 minutes overall time floor 5 Hallowed Sepulchre or 1m Agility XP",
+      "expires_at": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "92",
+      "name": "Agility Skill of the Week - Hard",
+      "active": true,
+      "points": 45,
+      "description": "Strange Old Lockpick from Hallowed Sepulchre or Fremennik Sail Fabric or 400k Agility XP",
+      "expires_at": "2026-12-10T00:00:00.000Z"
+    },
     {
       "id": "91",
       "name": "Agility Skill of the Week - Medium",
