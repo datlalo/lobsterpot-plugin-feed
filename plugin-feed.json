@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T12:37:37.153Z",
+  "generated_at": "2026-12-02T12:40:40.763Z",
   "broadcasts": [],
   "events": [
     {
@@ -29,7 +29,7 @@
       "name": "Agility Skill of the Week - Elite",
       "active": true,
       "points": 60,
-      "description": "Below 6 minutes overall time floor 5 Hallowed Sepulchre or 1m Agility XP",
+      "description": "Below 6:15 minutes overall time floor 5 Hallowed Sepulchre or 1m Agility XP",
       "expires_at": "2026-12-10T00:00:00.000Z"
     },
     {
