@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T22:54:13.935Z",
+  "generated_at": "2026-12-02T23:26:14.091Z",
   "broadcasts": [],
   "events": [
     {
@@ -259,7 +259,7 @@
       "points_total": 364,
       "points_spent": 100,
       "points_available": 264,
-      "months_in_clan": 11,
+      "months_in_clan": 12,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -1845,7 +1845,7 @@
       "points_total": 1319,
       "points_spent": 1100,
       "points_available": 219,
-      "months_in_clan": 12,
+      "months_in_clan": 13,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
@@ -7146,7 +7146,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -10924,14 +10924,14 @@
       "points_total": 2240,
       "points_spent": 2010,
       "points_available": 230,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
         "missing_points": 770,
-        "missing_months": 2,
+        "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
@@ -12358,7 +12358,7 @@
       "points_total": 408,
       "points_spent": 300,
       "points_available": 108,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -17153,7 +17153,7 @@
       "points_total": 878,
       "points_spent": 610,
       "points_available": 268,
-      "months_in_clan": 10,
+      "months_in_clan": 11,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -18247,14 +18247,14 @@
       "points_total": 2240,
       "points_spent": 2010,
       "points_available": 230,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
         "missing_points": 770,
-        "missing_months": 2,
+        "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
@@ -18764,7 +18764,7 @@
       "points_total": 299,
       "points_spent": 100,
       "points_available": 199,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -18902,14 +18902,14 @@
       "points_total": 1837,
       "points_spent": 1550,
       "points_available": 287,
-      "months_in_clan": 9,
+      "months_in_clan": 10,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
         "missing_points": 513,
-        "missing_months": 3,
+        "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
@@ -21893,7 +21893,7 @@
       "points_total": 408,
       "points_spent": 300,
       "points_available": 108,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -23163,6 +23163,22 @@
           "delta": 64,
           "reason": "Tenure points",
           "balance": 84
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-02T23:26:12.578Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-02T23:26:12.579Z"
         }
       ]
     },
@@ -25622,7 +25638,7 @@
       "points_total": 274,
       "points_spent": 0,
       "points_available": 274,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -26286,7 +26302,7 @@
       "points_total": 152,
       "points_spent": 100,
       "points_available": 52,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
