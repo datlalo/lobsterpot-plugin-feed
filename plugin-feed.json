@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T10:37:29.017Z",
+  "generated_at": "2026-12-02T10:42:44.776Z",
   "broadcasts": [],
   "events": [
     {
@@ -16,6 +16,14 @@
     }
   ],
   "bounties": [
+    {
+      "id": "91",
+      "name": "Agility Skill of the Week - Medium",
+      "active": true,
+      "points": 30,
+      "description": "Hallowed Sepulchre Floor 3 < 2.5 minutes total time or 200k XP",
+      "expires_at": "2026-12-10T00:00:00.000Z"
+    },
     {
       "id": "90",
       "name": "Agility Skill of the Week - Easy",
