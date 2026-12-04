@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T02:26:09.560Z",
+  "generated_at": "2026-12-04T03:43:22.126Z",
   "broadcasts": [],
   "events": [
     {
@@ -9645,26 +9645,21 @@
     {
       "rsn": "GhostFree",
       "rsn_key": "ghostfree",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
       "join_date": "2026-05-01",
       "points_total": 1005,
-      "points_spent": 600,
-      "points_available": 405,
+      "points_spent": 1000,
+      "points_available": 5,
       "months_in_clan": 7,
       "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Diamond",
-        "created_at": "2026-12-04T02:26:07.448Z"
+        "missing_points": 495,
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -9812,10 +9807,16 @@
           "balance": 188
         },
         {
+          "timestamp": "2026-12-04T03:43:20.604Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -212
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 217,
           "reason": "Tenure points",
-          "balance": 405
+          "balance": 5
         }
       ],
       "pending_bounties": [
