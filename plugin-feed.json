@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:30:59.564Z",
+  "generated_at": "2026-12-04T15:34:03.352Z",
   "broadcasts": [],
   "events": [
     {
@@ -16558,6 +16558,11 @@
         "missing_months": 0,
         "can_claim": true
       },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Sapphire",
+        "created_at": "2026-12-04T15:32:13.916Z"
+      },
       "points_history": [
         {
           "timestamp": "2026-12-04T00:03:48.600Z",
@@ -23391,6 +23396,11 @@
         "missing_months": 0,
         "can_claim": true
       },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Sapphire",
+        "created_at": "2026-12-04T15:31:47.240Z"
+      },
       "points_history": [
         {
           "timestamp": "2026-10-12T14:05:40.655Z",
@@ -24943,6 +24953,11 @@
         "missing_points": 0,
         "missing_months": 0,
         "can_claim": true
+      },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Sapphire",
+        "created_at": "2026-12-04T15:32:13.916Z"
       },
       "points_history": [
         {
