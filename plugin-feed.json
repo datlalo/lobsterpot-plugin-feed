@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:34:03.352Z",
+  "generated_at": "2026-12-04T15:37:05.929Z",
   "broadcasts": [],
   "events": [
     {
@@ -13739,26 +13739,21 @@
     {
       "rsn": "KelaKalevi",
       "rsn_key": "kelakalevi",
-      "bot_rank": "Emerald",
-      "progression_rank": "Emerald",
+      "bot_rank": "Ruby",
+      "progression_rank": "Ruby",
       "join_date": "2026-04-12",
       "points_total": 606,
-      "points_spent": 300,
-      "points_available": 306,
+      "points_spent": 600,
+      "points_available": 6,
       "months_in_clan": 7,
       "next_rank": {
-        "name": "Ruby",
-        "point_cost": 300,
-        "min_months": 3,
+        "name": "Diamond",
+        "point_cost": 400,
+        "min_months": 5,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 394,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Ruby",
-        "created_at": "2026-12-04T14:53:26.498Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -13852,10 +13847,16 @@
           "balance": 70
         },
         {
+          "timestamp": "2026-12-04T15:34:51.529Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": -230
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 236,
           "reason": "Tenure points",
-          "balance": 306
+          "balance": 6
         }
       ],
       "pending_bounties": [
@@ -16542,33 +16543,34 @@
     {
       "rsn": "mrtradie1997",
       "rsn_key": "mrtradie1997",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-06-27",
       "points_total": 160,
-      "points_spent": 0,
-      "points_available": 160,
+      "points_spent": 100,
+      "points_available": 60,
       "months_in_clan": 5,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 140,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-04T15:32:13.916Z"
+        "can_claim": false
       },
       "points_history": [
+        {
+          "timestamp": "2026-12-04T15:34:25.568Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -100
+        },
         {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 160,
           "reason": "Tenure points",
-          "balance": 160
+          "balance": 60
         }
       ]
     },
@@ -22099,26 +22101,21 @@
     {
       "rsn": "sir govar",
       "rsn_key": "sirgovar",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-08-24",
       "points_total": 117,
-      "points_spent": 0,
-      "points_available": 117,
+      "points_spent": 100,
+      "points_available": 17,
       "months_in_clan": 3,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 183,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-04T15:30:56.972Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -22128,10 +22125,16 @@
           "balance": 15
         },
         {
+          "timestamp": "2026-12-04T15:34:40.182Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -85
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 102,
           "reason": "Tenure points",
-          "balance": 117
+          "balance": 17
         }
       ]
     },
@@ -23380,26 +23383,21 @@
     {
       "rsn": "Sumise",
       "rsn_key": "sumise",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-09-29",
       "points_total": 176,
-      "points_spent": 0,
-      "points_available": 176,
+      "points_spent": 100,
+      "points_available": 76,
       "months_in_clan": 2,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 124,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-04T15:31:47.240Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -23433,10 +23431,16 @@
           "balance": 110
         },
         {
+          "timestamp": "2026-12-04T15:34:16.120Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": 10
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 66,
           "reason": "Tenure points",
-          "balance": 176
+          "balance": 76
         }
       ],
       "pending_bounties": [
@@ -24938,33 +24942,34 @@
     {
       "rsn": "tradiesaboob",
       "rsn_key": "tradiesaboob",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-06-27",
       "points_total": 160,
-      "points_spent": 0,
-      "points_available": 160,
+      "points_spent": 100,
+      "points_available": 60,
       "months_in_clan": 5,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 140,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-04T15:32:13.916Z"
+        "can_claim": false
       },
       "points_history": [
+        {
+          "timestamp": "2026-12-04T15:34:25.568Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -100
+        },
         {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 160,
           "reason": "Tenure points",
-          "balance": 160
+          "balance": 60
         }
       ]
     },
