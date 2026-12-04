@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:37:05.929Z",
+  "generated_at": "2026-12-04T15:40:08.703Z",
   "broadcasts": [],
   "events": [
     {
@@ -26301,21 +26301,21 @@
     {
       "rsn": "w00d fella",
       "rsn_key": "w00dfella",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-10-31",
       "points_total": 314,
-      "points_spent": 0,
-      "points_available": 314,
+      "points_spent": 100,
+      "points_available": 214,
       "months_in_clan": 1,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
         "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -26361,10 +26361,16 @@
           "balance": 280
         },
         {
+          "timestamp": "2026-12-04T15:38:24.910Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": 180
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 34,
           "reason": "Tenure points",
-          "balance": 314
+          "balance": 214
         }
       ]
     },
