@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T09:19:08.966Z",
+  "generated_at": "2026-12-04T09:36:30.365Z",
   "broadcasts": [],
   "events": [
     {
@@ -10363,26 +10363,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2026-01-08",
-      "points_total": 1670,
+      "points_total": 1700,
       "points_spent": 1520,
-      "points_available": 150,
+      "points_available": 180,
       "months_in_clan": 10,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 650,
+        "missing_points": 620,
         "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-14T23:54:36.387Z",
-          "delta": 75,
-          "reason": "Zammy bad rng",
-          "balance": 55
-        },
         {
           "timestamp": "2026-09-17T21:16:53.612Z",
           "delta": 60,
@@ -10528,10 +10522,16 @@
           "balance": -180
         },
         {
+          "timestamp": "2026-12-04T09:36:28.830Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": -150
+        },
+        {
           "timestamp": "2026-12-04T00:03:48.600Z",
           "delta": 330,
           "reason": "Tenure points",
-          "balance": 150
+          "balance": 180
         }
       ],
       "pending_bounties": [
@@ -10552,7 +10552,7 @@
         {
           "bounty_id": "91",
           "name": "Agility Skill of the Week - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-04T08:39:24.958Z"
         }
