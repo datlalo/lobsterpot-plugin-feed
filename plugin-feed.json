@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T14:33:34.159Z",
+  "generated_at": "2026-12-05T15:34:07.367Z",
   "broadcasts": [],
   "events": [
     {
@@ -22120,34 +22120,6 @@
       ]
     },
     {
-      "rsn": "ShyvanaTop",
-      "rsn_key": "shyvanatop",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-11-04",
-      "points_total": 31,
-      "points_spent": 0,
-      "points_available": 31,
-      "months_in_clan": 1,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 69,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-05T00:03:50.114Z",
-          "delta": 31,
-          "reason": "Tenure points",
-          "balance": 31
-        }
-      ]
-    },
-    {
       "rsn": "Silkscourge",
       "rsn_key": "silkscourge",
       "bot_rank": "Gnome",
@@ -23590,6 +23562,34 @@
           "delta": 130,
           "reason": "Tenure points",
           "balance": 130
+        }
+      ]
+    },
+    {
+      "rsn": "Straizo",
+      "rsn_key": "straizo",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-11-04",
+      "points_total": 31,
+      "points_spent": 0,
+      "points_available": 31,
+      "months_in_clan": 1,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 69,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-12-05T00:03:50.114Z",
+          "delta": 31,
+          "reason": "Tenure points",
+          "balance": 31
         }
       ]
     },
