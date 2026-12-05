@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T12:42:46.526Z",
+  "generated_at": "2026-12-05T14:33:34.159Z",
   "broadcasts": [],
   "events": [
     {
@@ -179,9 +179,9 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2025-12-07 18:36:22.184125+00",
-      "points_total": 668,
+      "points_total": 713,
       "points_spent": 300,
-      "points_available": 368,
+      "points_available": 413,
       "months_in_clan": 11,
       "next_rank": {
         "name": "Ruby",
@@ -266,10 +266,16 @@
           "balance": 5
         },
         {
+          "timestamp": "2026-12-05T14:33:32.637Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": 50
+        },
+        {
           "timestamp": "2026-12-05T00:03:50.114Z",
           "delta": 363,
           "reason": "Tenure points",
-          "balance": 368
+          "balance": 413
         }
       ],
       "pending_bounties": [
@@ -290,7 +296,7 @@
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T12:42:45.004Z"
         }
