@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T10:09:25.194Z",
+  "generated_at": "2026-12-05T10:42:00.115Z",
   "broadcasts": [],
   "events": [
     {
@@ -8474,20 +8474,159 @@
     {
       "rsn": "Feet Lover62",
       "rsn_key": "feetlover62",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-11-30",
-      "points_total": 5,
-      "points_spent": 0,
-      "points_available": 5,
-      "months_in_clan": 0,
-      "next_rank": null,
+      "bot_rank": "Ruby",
+      "progression_rank": "Ruby",
+      "join_date": "2026-04-12",
+      "points_total": 652,
+      "points_spent": 600,
+      "points_available": 52,
+      "months_in_clan": 7,
+      "next_rank": {
+        "name": "Diamond",
+        "point_cost": 400,
+        "min_months": 5,
+        "requirements": null,
+        "missing_points": 348,
+        "missing_months": 0,
+        "can_claim": false
+      },
       "points_history": [
         {
-          "timestamp": "2026-12-05T00:03:50.114Z",
+          "timestamp": "2026-06-16T19:39:01.877Z",
+          "delta": 30,
+          "reason": "Event Participation",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-07-16T20:38:14.224Z",
+          "delta": 30,
+          "reason": "Bounty: Duke Sucellus - Medium",
+          "balance": 60
+        },
+        {
+          "timestamp": "2026-07-16T20:38:28.878Z",
+          "delta": 15,
+          "reason": "Bounty: Duke Sucellus - Easy",
+          "balance": 75
+        },
+        {
+          "timestamp": "2026-07-16T21:13:11.379Z",
+          "delta": 20,
+          "reason": "Thanks for joining Giants' Foundry",
+          "balance": 95
+        },
+        {
+          "timestamp": "2026-07-17T13:56:53.904Z",
+          "delta": 45,
+          "reason": "Bounty: Duke Sucellus - Hard",
+          "balance": 140
+        },
+        {
+          "timestamp": "2026-07-19T19:58:52.080Z",
+          "delta": 60,
+          "reason": "Bounty: Duke Sucellus - Elite",
+          "balance": 200
+        },
+        {
+          "timestamp": "2026-07-28T02:06:59.821Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": 100
+        },
+        {
+          "timestamp": "2026-07-28T07:15:31.905Z",
+          "delta": -200,
+          "reason": "Rank upgrade: Emerald",
+          "balance": -100
+        },
+        {
+          "timestamp": "2026-11-07T22:14:08.351Z",
+          "delta": 15,
+          "reason": "Herbi Hidden Bingo",
+          "balance": -85
+        },
+        {
+          "timestamp": "2026-11-19T07:02:43.101Z",
           "delta": 5,
+          "reason": "Bounty: Royal TItans BOTW - Beginner",
+          "balance": -80
+        },
+        {
+          "timestamp": "2026-11-19T07:03:50.052Z",
+          "delta": 15,
+          "reason": "Bounty: Royal Titans BOTW - Easy",
+          "balance": -65
+        },
+        {
+          "timestamp": "2026-11-19T07:09:34.999Z",
+          "delta": 30,
+          "reason": "Bounty: Royal Titans BOTW - Medium",
+          "balance": -35
+        },
+        {
+          "timestamp": "2026-11-25T15:53:01.477Z",
+          "delta": 15,
+          "reason": "botw royal titans 4th to 6th place",
+          "balance": -20
+        },
+        {
+          "timestamp": "2026-11-25T17:30:41.766Z",
+          "delta": 45,
+          "reason": "Bounty: Royal Titans BOTW - Hard",
+          "balance": 25
+        },
+        {
+          "timestamp": "2026-12-04T01:53:20.346Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": 70
+        },
+        {
+          "timestamp": "2026-12-04T15:34:51.529Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": -230
+        },
+        {
+          "timestamp": "2026-12-04T18:58:50.501Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": -215
+        },
+        {
+          "timestamp": "2026-12-04T18:58:52.962Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": -185
+        },
+        {
+          "timestamp": "2026-12-05T10:41:58.577Z",
+          "delta": 237,
           "reason": "Tenure points",
-          "balance": 5
+          "balance": 52
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "92",
+          "name": "Agility Skill of the Week - Hard",
+          "status": "approved",
+          "reason": null,
+          "created_at": "2026-12-02T15:53:24.623Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "approved",
+          "reason": null,
+          "created_at": "2026-12-04T14:52:47.899Z"
+        },
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "approved",
+          "reason": null,
+          "created_at": "2026-12-04T14:52:56.211Z"
         }
       ]
     },
@@ -14055,7 +14194,7 @@
           "balance": -185
         },
         {
-          "timestamp": "2026-12-05T00:03:50.114Z",
+          "timestamp": "2026-12-05T10:41:58.577Z",
           "delta": 237,
           "reason": "Tenure points",
           "balance": 52
