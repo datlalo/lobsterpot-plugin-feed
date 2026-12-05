@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T04:37:49.248Z",
+  "generated_at": "2026-12-05T04:59:34.619Z",
   "broadcasts": [],
   "events": [
     {
@@ -18402,6 +18402,15 @@
           "delta": 207,
           "reason": "Tenure points",
           "balance": 12
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-05T04:59:33.095Z"
         }
       ]
     },
