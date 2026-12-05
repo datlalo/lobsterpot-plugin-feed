@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T22:54:30.941Z",
+  "generated_at": "2026-12-05T23:59:05.348Z",
   "broadcasts": [],
   "events": [
     {
@@ -806,14 +806,14 @@
       "points_total": 94,
       "points_spent": 0,
       "points_available": 94,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 6,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -1913,7 +1913,7 @@
       "points_total": 806,
       "points_spent": 300,
       "points_available": 506,
-      "months_in_clan": 15,
+      "months_in_clan": 16,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -2461,7 +2461,7 @@
       "points_total": 484,
       "points_spent": 200,
       "points_available": 284,
-      "months_in_clan": 12,
+      "months_in_clan": 13,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -5506,7 +5506,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -5730,7 +5730,7 @@
       "points_total": 213,
       "points_spent": 0,
       "points_available": 213,
-      "months_in_clan": 6,
+      "months_in_clan": 7,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -7415,7 +7415,7 @@
       "points_total": 634,
       "points_spent": 500,
       "points_available": 134,
-      "months_in_clan": 12,
+      "months_in_clan": 13,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -8679,6 +8679,13 @@
           "status": "approved",
           "reason": null,
           "created_at": "2026-12-04T14:52:56.211Z"
+        },
+        {
+          "bounty_id": "93",
+          "name": "Agility Skill of the Week - Elite",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-05T23:59:03.831Z"
         }
       ]
     },
@@ -11792,7 +11799,7 @@
       "points_total": 805,
       "points_spent": 500,
       "points_available": 305,
-      "months_in_clan": 13,
+      "months_in_clan": 14,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -11874,14 +11881,14 @@
       "points_total": 29,
       "points_spent": 0,
       "points_available": 29,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 71,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -13459,7 +13466,7 @@
       "points_total": 213,
       "points_spent": 0,
       "points_available": 213,
-      "months_in_clan": 6,
+      "months_in_clan": 7,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -14280,6 +14287,13 @@
           "status": "approved",
           "reason": null,
           "created_at": "2026-12-04T14:52:56.211Z"
+        },
+        {
+          "bounty_id": "93",
+          "name": "Agility Skill of the Week - Elite",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-05T23:59:03.831Z"
         }
       ]
     },
@@ -16066,7 +16080,7 @@
       "points_total": 182,
       "points_spent": 0,
       "points_available": 182,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -17216,7 +17230,7 @@
       "points_total": 455,
       "points_spent": 300,
       "points_available": 155,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -17552,7 +17566,7 @@
       "points_total": 780,
       "points_spent": 300,
       "points_available": 480,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -22194,14 +22208,14 @@
       "points_total": 29,
       "points_spent": 0,
       "points_available": 29,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 71,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
