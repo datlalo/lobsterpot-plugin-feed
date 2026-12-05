@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T01:15:00.020Z",
+  "generated_at": "2026-12-05T01:18:02.890Z",
   "broadcasts": [],
   "events": [
     {
@@ -15388,26 +15388,21 @@
     {
       "rsn": "maelle 33",
       "rsn_key": "maelle33",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-10-31",
       "points_total": 130,
-      "points_spent": 0,
-      "points_available": 130,
+      "points_spent": 100,
+      "points_available": 30,
       "months_in_clan": 1,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-05T01:14:57.891Z"
+        "missing_points": 170,
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -15441,10 +15436,16 @@
           "balance": 95
         },
         {
+          "timestamp": "2026-12-05T01:17:52.491Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -5
+        },
+        {
           "timestamp": "2026-12-05T00:03:50.114Z",
           "delta": 35,
           "reason": "Tenure points",
-          "balance": 130
+          "balance": 30
         }
       ]
     },
