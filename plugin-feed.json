@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T15:28:02.740Z",
+  "generated_at": "2026-12-06T16:01:54.977Z",
   "broadcasts": [],
   "events": [
     {
@@ -13848,46 +13848,6 @@
           "delta": 157,
           "reason": "Tenure points",
           "balance": 242
-        }
-      ]
-    },
-    {
-      "rsn": "J4ck",
-      "rsn_key": "j4ck",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-07-12",
-      "points_total": 147,
-      "points_spent": 0,
-      "points_available": 147,
-      "months_in_clan": 4,
-      "next_rank": null,
-      "points_history": [
-        {
-          "timestamp": "2026-12-06T00:16:46.931Z",
-          "delta": 147,
-          "reason": "Tenure points",
-          "balance": 147
-        }
-      ]
-    },
-    {
-      "rsn": "j4qk",
-      "rsn_key": "j4qk",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-07-12",
-      "points_total": 147,
-      "points_spent": 0,
-      "points_available": 147,
-      "months_in_clan": 4,
-      "next_rank": null,
-      "points_history": [
-        {
-          "timestamp": "2026-12-06T00:16:46.931Z",
-          "delta": 147,
-          "reason": "Tenure points",
-          "balance": 147
         }
       ]
     },
