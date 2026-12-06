@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T21:52:36.472Z",
+  "generated_at": "2026-12-06T22:07:14.630Z",
   "broadcasts": [],
   "events": [
     {
@@ -24,6 +24,16 @@
       "ends_at": "2026-12-07T05:00:00.000Z",
       "thread_id": "1522561512089194536",
       "wom_id": 168910
+    },
+    {
+      "id": "b72d1d73-7cf3-4744-bd11-a543cc6c461c",
+      "type": "event",
+      "title": "Callisto Mass with Misa!",
+      "location": "IN WILDY AAAAAAH",
+      "starts_at": "2026-12-10T19:30:00.000Z",
+      "ends_at": null,
+      "description": "Come join us and get some CAs, or maybe a piece for the voidwaker?",
+      "thread_id": "1579257907860738060"
     }
   ],
   "bounties": [
