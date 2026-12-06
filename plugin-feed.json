@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T21:12:11.020Z",
+  "generated_at": "2026-12-06T21:49:33.709Z",
   "broadcasts": [],
   "events": [
     {
@@ -25107,6 +25107,11 @@
         "missing_points": 0,
         "missing_months": 0,
         "can_claim": true
+      },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Sapphire",
+        "created_at": "2026-12-06T21:49:31.620Z"
       },
       "points_history": [
         {
