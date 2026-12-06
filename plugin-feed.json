@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T15:24:59.723Z",
+  "generated_at": "2026-12-06T15:28:02.740Z",
   "broadcasts": [],
   "events": [
     {
@@ -9137,6 +9137,22 @@
           "reason": "Tenure points",
           "balance": 336
         }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T15:25:49.258Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T15:25:56.112Z"
+        }
       ]
     },
     {
@@ -9314,6 +9330,22 @@
           "delta": 441,
           "reason": "Tenure points",
           "balance": 336
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T15:25:49.258Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T15:25:56.112Z"
         }
       ]
     },
@@ -11226,34 +11258,23 @@
     {
       "rsn": "hawking456",
       "rsn_key": "hawking456",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
       "join_date": "2025-12-16 18:05:33.310017+00",
       "points_total": 1235,
-      "points_spent": 800,
-      "points_available": 435,
+      "points_spent": 1200,
+      "points_available": 35,
       "months_in_clan": 11,
       "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 465,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Diamond",
-        "created_at": "2026-12-06T15:24:57.575Z"
+        "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-06-24T12:11:37.905Z",
-          "delta": 100,
-          "reason": "refund for double sapphire rank claim",
-          "balance": -45
-        },
         {
           "timestamp": "2026-06-24T13:02:25.352Z",
           "delta": -100,
@@ -11399,10 +11420,16 @@
           "balance": 80
         },
         {
+          "timestamp": "2026-12-06T15:25:18.344Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -320
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 355,
           "reason": "Tenure points",
-          "balance": 435
+          "balance": 35
         }
       ],
       "pending_bounties": [
@@ -26365,34 +26392,23 @@
     {
       "rsn": "Uncharted Rs",
       "rsn_key": "unchartedrs",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
       "join_date": "2025-12-16 18:05:33.310017+00",
       "points_total": 1235,
-      "points_spent": 800,
-      "points_available": 435,
+      "points_spent": 1200,
+      "points_available": 35,
       "months_in_clan": 11,
       "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 465,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Diamond",
-        "created_at": "2026-12-06T15:24:57.575Z"
+        "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-06-24T12:11:37.905Z",
-          "delta": 100,
-          "reason": "refund for double sapphire rank claim",
-          "balance": -45
-        },
         {
           "timestamp": "2026-06-24T13:02:25.352Z",
           "delta": -100,
@@ -26538,10 +26554,16 @@
           "balance": 80
         },
         {
+          "timestamp": "2026-12-06T15:25:18.344Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -320
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 355,
           "reason": "Tenure points",
-          "balance": 435
+          "balance": 35
         }
       ],
       "pending_bounties": [
