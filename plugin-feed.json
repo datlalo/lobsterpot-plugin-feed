@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T12:09:59.399Z",
+  "generated_at": "2026-12-06T14:16:31.512Z",
   "broadcasts": [],
   "events": [
     {
@@ -2490,6 +2490,15 @@
           "reason": "Tenure points",
           "balance": 203
         }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T14:16:29.989Z"
+        }
       ]
     },
     {
@@ -4183,6 +4192,15 @@
           "delta": 263,
           "reason": "Tenure points",
           "balance": 203
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T14:16:29.989Z"
         }
       ]
     },
