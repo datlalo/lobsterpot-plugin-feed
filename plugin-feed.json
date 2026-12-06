@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T18:11:46.601Z",
+  "generated_at": "2026-12-06T19:15:27.726Z",
   "broadcasts": [],
   "events": [
     {
@@ -11096,6 +11096,13 @@
           "status": "approved",
           "reason": null,
           "created_at": "2026-12-04T08:39:24.958Z"
+        },
+        {
+          "bounty_id": "93",
+          "name": "Agility Skill of the Week - Elite",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T19:15:26.204Z"
         }
       ]
     },
