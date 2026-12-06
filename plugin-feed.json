@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T10:34:54.482Z",
+  "generated_at": "2026-12-06T10:37:57.812Z",
   "broadcasts": [],
   "events": [
     {
@@ -4586,16 +4586,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-07-02",
-      "points_total": 307,
+      "points_total": 352,
       "points_spent": 300,
-      "points_available": 7,
+      "points_available": 52,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 293,
+        "missing_points": 248,
         "missing_months": 0,
         "can_claim": false
       },
@@ -4649,10 +4649,16 @@
           "balance": -150
         },
         {
+          "timestamp": "2026-12-06T10:36:47.453Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": -105
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 157,
           "reason": "Tenure points",
-          "balance": 7
+          "balance": 52
         }
       ],
       "pending_bounties": [
@@ -4673,7 +4679,7 @@
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T09:26:50.171Z"
         }
@@ -4783,16 +4789,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 940,
+      "points_total": 955,
       "points_spent": 710,
-      "points_available": 230,
+      "points_available": 245,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 270,
+        "missing_points": 255,
         "missing_months": 0,
         "can_claim": false
       },
@@ -4900,17 +4906,23 @@
           "balance": -210
         },
         {
+          "timestamp": "2026-12-06T10:35:45.541Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": -195
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 440,
           "reason": "Tenure points",
-          "balance": 230
+          "balance": 245
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "90",
           "name": "Agility Skill of the Week - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T22:54:29.430Z"
         }
@@ -7331,16 +7343,16 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-10-25",
-      "points_total": 252,
+      "points_total": 312,
       "points_spent": 100,
-      "points_available": 152,
+      "points_available": 212,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
         "min_months": 2,
         "requirements": null,
-        "missing_points": 48,
+        "missing_points": 0,
         "missing_months": 1,
         "can_claim": false
       },
@@ -7388,10 +7400,16 @@
           "balance": 110
         },
         {
+          "timestamp": "2026-12-06T10:35:10.894Z",
+          "delta": 60,
+          "reason": "Bounty: Agility Skill of the Week - Elite",
+          "balance": 170
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 42,
           "reason": "Tenure points",
-          "balance": 152
+          "balance": 212
         }
       ],
       "pending_bounties": [
@@ -7419,7 +7437,7 @@
         {
           "bounty_id": "93",
           "name": "Agility Skill of the Week - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T22:43:54.392Z"
         }
@@ -7946,16 +7964,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-02-15 19:07:31.438617+00",
-      "points_total": 514,
+      "points_total": 559,
       "points_spent": 300,
-      "points_available": 214,
+      "points_available": 259,
       "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 86,
+        "missing_points": 41,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8015,17 +8033,23 @@
           "balance": -80
         },
         {
+          "timestamp": "2026-12-06T10:36:13.274Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": -35
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 294,
           "reason": "Tenure points",
-          "balance": 214
+          "balance": 259
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T05:19:03.433Z"
         }
@@ -8585,16 +8609,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 653,
+      "points_total": 788,
       "points_spent": 600,
-      "points_available": 53,
+      "points_available": 188,
       "months_in_clan": 7,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 347,
+        "missing_points": 212,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8708,10 +8732,22 @@
           "balance": -185
         },
         {
+          "timestamp": "2026-12-06T10:35:57.768Z",
+          "delta": 60,
+          "reason": "Bounty: Agility Skill of the Week - Elite",
+          "balance": -125
+        },
+        {
+          "timestamp": "2026-12-06T10:36:06.712Z",
+          "delta": 75,
+          "reason": "Bounty: Agility Skill of the Week - Master",
+          "balance": -50
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 238,
           "reason": "Tenure points",
-          "balance": 53
+          "balance": 188
         }
       ],
       "pending_bounties": [
@@ -8739,14 +8775,14 @@
         {
           "bounty_id": "93",
           "name": "Agility Skill of the Week - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T23:59:03.831Z"
         },
         {
           "bounty_id": "94",
           "name": "Agility Skill of the Week - Master",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T00:12:15.251Z"
         }
@@ -12610,16 +12646,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-02-15 19:07:31.438617+00",
-      "points_total": 514,
+      "points_total": 559,
       "points_spent": 300,
-      "points_available": 214,
+      "points_available": 259,
       "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 86,
+        "missing_points": 41,
         "missing_months": 0,
         "can_claim": false
       },
@@ -12679,17 +12715,23 @@
           "balance": -80
         },
         {
+          "timestamp": "2026-12-06T10:36:13.274Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": -35
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 294,
           "reason": "Tenure points",
-          "balance": 214
+          "balance": 259
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T05:19:03.433Z"
         }
@@ -14229,16 +14271,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 653,
+      "points_total": 788,
       "points_spent": 600,
-      "points_available": 53,
+      "points_available": 188,
       "months_in_clan": 7,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 347,
+        "missing_points": 212,
         "missing_months": 0,
         "can_claim": false
       },
@@ -14352,10 +14394,22 @@
           "balance": -185
         },
         {
+          "timestamp": "2026-12-06T10:35:57.768Z",
+          "delta": 60,
+          "reason": "Bounty: Agility Skill of the Week - Elite",
+          "balance": -125
+        },
+        {
+          "timestamp": "2026-12-06T10:36:06.712Z",
+          "delta": 75,
+          "reason": "Bounty: Agility Skill of the Week - Master",
+          "balance": -50
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 238,
           "reason": "Tenure points",
-          "balance": 53
+          "balance": 188
         }
       ],
       "pending_bounties": [
@@ -14383,14 +14437,14 @@
         {
           "bounty_id": "93",
           "name": "Agility Skill of the Week - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T23:59:03.831Z"
         },
         {
           "bounty_id": "94",
           "name": "Agility Skill of the Week - Master",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T00:12:15.251Z"
         }
@@ -19736,32 +19790,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2026-02-03",
-      "points_total": 1841,
+      "points_total": 1931,
       "points_spent": 1550,
-      "points_available": 291,
+      "points_available": 381,
       "months_in_clan": 10,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 509,
+        "missing_points": 419,
         "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-17T14:16:52.883Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": -150
-        },
-        {
-          "timestamp": "2026-07-17T14:26:02.551Z",
-          "delta": 15,
-          "reason": "Bounty: Duke Sucellus - Easy",
-          "balance": -135
-        },
         {
           "timestamp": "2026-08-05T16:34:41.212Z",
           "delta": 15,
@@ -19901,24 +19943,36 @@
           "balance": -15
         },
         {
+          "timestamp": "2026-12-06T10:34:57.998Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": 0
+        },
+        {
+          "timestamp": "2026-12-06T10:35:04.094Z",
+          "delta": 75,
+          "reason": "Bounty: Agility Skill of the Week - Master",
+          "balance": 75
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 306,
           "reason": "Tenure points",
-          "balance": 291
+          "balance": 381
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "90",
           "name": "Agility Skill of the Week - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T22:19:53.737Z"
         },
         {
           "bounty_id": "94",
           "name": "Agility Skill of the Week - Master",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T22:20:40.911Z"
         }
@@ -20791,16 +20845,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-07-29",
-      "points_total": 340,
+      "points_total": 430,
       "points_spent": 300,
-      "points_available": 40,
+      "points_available": 130,
       "months_in_clan": 4,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 260,
+        "missing_points": 170,
         "missing_months": 0,
         "can_claim": false
       },
@@ -20860,31 +20914,49 @@
           "balance": -90
         },
         {
+          "timestamp": "2026-12-06T10:36:32.204Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": -45
+        },
+        {
+          "timestamp": "2026-12-06T10:36:35.192Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": -15
+        },
+        {
+          "timestamp": "2026-12-06T10:36:37.780Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": 0
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 130,
           "reason": "Tenure points",
-          "balance": 40
+          "balance": 130
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T08:42:10.063Z"
         },
         {
           "bounty_id": "91",
           "name": "Agility Skill of the Week - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T08:42:17.166Z"
         },
         {
           "bounty_id": "90",
           "name": "Agility Skill of the Week - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T08:42:24.420Z"
         }
@@ -21250,16 +21322,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 940,
+      "points_total": 955,
       "points_spent": 710,
-      "points_available": 230,
+      "points_available": 245,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 270,
+        "missing_points": 255,
         "missing_months": 0,
         "can_claim": false
       },
@@ -21367,17 +21439,23 @@
           "balance": -210
         },
         {
+          "timestamp": "2026-12-06T10:35:45.541Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": -195
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 440,
           "reason": "Tenure points",
-          "balance": 230
+          "balance": 245
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "90",
           "name": "Agility Skill of the Week - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-05T22:54:29.430Z"
         }
@@ -27947,32 +28025,20 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-06-22",
-      "points_total": 737,
+      "points_total": 887,
       "points_spent": 600,
-      "points_available": 137,
+      "points_available": 287,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 263,
+        "missing_points": 113,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-07T18:11:11.643Z",
-          "delta": 45,
-          "reason": "Bounty: Crafting SOTW - Hard",
-          "balance": 45
-        },
-        {
-          "timestamp": "2026-09-08T20:02:29.810Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -55
-        },
         {
           "timestamp": "2026-09-09T21:05:26.260Z",
           "delta": 15,
@@ -28100,38 +28166,62 @@
           "balance": -30
         },
         {
+          "timestamp": "2026-12-06T10:36:56.549Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": -15
+        },
+        {
+          "timestamp": "2026-12-06T10:36:58.902Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": 15
+        },
+        {
+          "timestamp": "2026-12-06T10:37:00.948Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": 60
+        },
+        {
+          "timestamp": "2026-12-06T10:37:03.418Z",
+          "delta": 60,
+          "reason": "Bounty: Agility Skill of the Week - Elite",
+          "balance": 120
+        },
+        {
           "timestamp": "2026-12-06T00:16:46.931Z",
           "delta": 167,
           "reason": "Tenure points",
-          "balance": 137
+          "balance": 287
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "90",
           "name": "Agility Skill of the Week - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T09:28:41.135Z"
         },
         {
           "bounty_id": "91",
           "name": "Agility Skill of the Week - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T09:28:50.048Z"
         },
         {
           "bounty_id": "92",
           "name": "Agility Skill of the Week - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T09:29:00.242Z"
         },
         {
           "bounty_id": "93",
           "name": "Agility Skill of the Week - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-06T09:29:09.500Z"
         }
