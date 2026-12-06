@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T08:42:11.596Z",
+  "generated_at": "2026-12-06T08:45:15.439Z",
   "broadcasts": [],
   "events": [
     {
@@ -20906,6 +20906,20 @@
           "status": "pending",
           "reason": null,
           "created_at": "2026-12-06T08:42:10.063Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T08:42:17.166Z"
+        },
+        {
+          "bounty_id": "90",
+          "name": "Agility Skill of the Week - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-06T08:42:24.420Z"
         }
       ]
     },
