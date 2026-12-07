@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T20:08:15.509Z",
+  "generated_at": "2026-12-07T23:53:51.348Z",
   "broadcasts": [],
   "events": [
     {
@@ -97,7 +97,7 @@
       "points_total": 770,
       "points_spent": 300,
       "points_available": 470,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -2635,7 +2635,7 @@
       "points_total": 90,
       "points_spent": 0,
       "points_available": 90,
-      "months_in_clan": 2,
+      "months_in_clan": 3,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -3147,7 +3147,7 @@
       "points_total": 227,
       "points_spent": 100,
       "points_available": 127,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -5786,14 +5786,14 @@
       "points_total": 29,
       "points_spent": 0,
       "points_available": 29,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 71,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -7161,7 +7161,7 @@
       "points_total": 227,
       "points_spent": 100,
       "points_available": 127,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -8669,7 +8669,7 @@
       "points_total": 403,
       "points_spent": 300,
       "points_available": 103,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -10120,14 +10120,14 @@
       "points_total": 29,
       "points_spent": 0,
       "points_available": 29,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 71,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -10502,6 +10502,13 @@
           "status": "pending",
           "reason": null,
           "created_at": "2026-12-07T18:38:05.891Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-07T23:53:49.823Z"
         }
       ]
     },
@@ -10848,7 +10855,7 @@
       "points_total": 339,
       "points_spent": 200,
       "points_available": 139,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -11026,14 +11033,14 @@
       "points_total": 1778,
       "points_spent": 1520,
       "points_available": 258,
-      "months_in_clan": 10,
+      "months_in_clan": 11,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
         "missing_points": 542,
-        "missing_months": 2,
+        "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
@@ -16089,7 +16096,7 @@
       "points_total": 455,
       "points_spent": 0,
       "points_available": 455,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -22616,7 +22623,7 @@
       "points_total": 152,
       "points_spent": 0,
       "points_available": 152,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -22886,7 +22893,7 @@
       "points_total": 307,
       "points_spent": 0,
       "points_available": 307,
-      "months_in_clan": 9,
+      "months_in_clan": 10,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -25096,7 +25103,7 @@
       "points_total": 584,
       "points_spent": 300,
       "points_available": 284,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -25425,7 +25432,7 @@
       "points_total": 293,
       "points_spent": 0,
       "points_available": 293,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -25459,7 +25466,7 @@
       "points_total": 339,
       "points_spent": 200,
       "points_available": 139,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -27876,7 +27883,7 @@
       "points_total": 197,
       "points_spent": 0,
       "points_available": 197,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
