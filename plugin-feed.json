@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:28:03.495Z",
+  "generated_at": "2026-12-08T15:58:54.775Z",
   "broadcasts": [],
   "events": [
     {
@@ -812,26 +812,21 @@
     {
       "rsn": "a deergirl",
       "rsn_key": "adeergirl",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-11-06",
       "points_total": 127,
-      "points_spent": 0,
-      "points_available": 127,
+      "points_spent": 100,
+      "points_available": 27,
       "months_in_clan": 1,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-08T11:37:06.488Z"
+        "missing_points": 173,
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -865,10 +860,16 @@
           "balance": 95
         },
         {
+          "timestamp": "2026-12-08T15:58:53.260Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -5
+        },
+        {
           "timestamp": "2026-12-08T00:16:50.234Z",
           "delta": 32,
           "reason": "Tenure points",
-          "balance": 127
+          "balance": 27
         }
       ],
       "pending_bounties": [
