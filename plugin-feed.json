@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:58:54.775Z",
+  "generated_at": "2026-12-08T19:31:57.780Z",
   "broadcasts": [],
   "events": [
     {
@@ -453,40 +453,6 @@
           "delta": 121,
           "reason": "Tenure points",
           "balance": 121
-        }
-      ]
-    },
-    {
-      "rsn": "7 karolis",
-      "rsn_key": "7karolis",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-07-17",
-      "points_total": 144,
-      "points_spent": 100,
-      "points_available": 44,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 156,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-11-04T10:49:52.908Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -100
-        },
-        {
-          "timestamp": "2026-12-08T00:16:50.234Z",
-          "delta": 144,
-          "reason": "Tenure points",
-          "balance": 44
         }
       ]
     },
@@ -13235,6 +13201,18 @@
       ]
     },
     {
+      "rsn": "IM_Rogues",
+      "rsn_key": "imrogues",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-08",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "IM Stolberg",
       "rsn_key": "imstolberg",
       "bot_rank": "Gnome",
@@ -14299,6 +14277,40 @@
           "delta": 37,
           "reason": "Tenure points",
           "balance": 37
+        }
+      ]
+    },
+    {
+      "rsn": "Karol1s",
+      "rsn_key": "karol1s",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
+      "join_date": "2026-07-17",
+      "points_total": 144,
+      "points_spent": 100,
+      "points_available": 44,
+      "months_in_clan": 4,
+      "next_rank": {
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
+        "requirements": null,
+        "missing_points": 156,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-11-04T10:49:52.908Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -100
+        },
+        {
+          "timestamp": "2026-12-08T00:16:50.234Z",
+          "delta": 144,
+          "reason": "Tenure points",
+          "balance": 44
         }
       ]
     },
@@ -20824,6 +20836,26 @@
       ]
     },
     {
+      "rsn": "r00ster",
+      "rsn_key": "r00ster",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-08",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "Radicafire",
       "rsn_key": "radicafire",
       "bot_rank": "",
@@ -21578,34 +21610,6 @@
           "delta": 118,
           "reason": "Tenure points",
           "balance": 118
-        }
-      ]
-    },
-    {
-      "rsn": "Roo 113",
-      "rsn_key": "roo113",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-10-14",
-      "points_total": 55,
-      "points_spent": 0,
-      "points_available": 55,
-      "months_in_clan": 1,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 45,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-08T00:16:50.234Z",
-          "delta": 55,
-          "reason": "Tenure points",
-          "balance": 55
         }
       ]
     },
