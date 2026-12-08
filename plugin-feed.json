@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T00:16:54.214Z",
+  "generated_at": "2026-12-08T06:46:56.894Z",
   "broadcasts": [],
   "events": [
     {
@@ -5550,58 +5550,6 @@
       ]
     },
     {
-      "rsn": "chef ed up",
-      "rsn_key": "chefedup",
-      "bot_rank": "Diamond",
-      "progression_rank": "Diamond",
-      "join_date": "2025-09-09",
-      "points_total": 743,
-      "points_spent": 700,
-      "points_available": 43,
-      "months_in_clan": 14,
-      "next_rank": {
-        "name": "Dragonstone",
-        "point_cost": 500,
-        "min_months": 8,
-        "requirements": null,
-        "missing_points": 457,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-07-03T05:57:55.206Z",
-          "delta": 118,
-          "reason": "Slayer",
-          "balance": 268
-        },
-        {
-          "timestamp": "2026-07-07T15:22:46.498Z",
-          "delta": -300,
-          "reason": "Rank upgrade: Ruby",
-          "balance": -32
-        },
-        {
-          "timestamp": "2026-08-04T00:17:54.186Z",
-          "delta": 20,
-          "reason": "Thank you for participating in PVM Map Sweep event.",
-          "balance": -12
-        },
-        {
-          "timestamp": "2026-11-08T18:41:56.377Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": -412
-        },
-        {
-          "timestamp": "2026-12-08T00:16:50.234Z",
-          "delta": 455,
-          "reason": "Tenure points",
-          "balance": 43
-        }
-      ]
-    },
-    {
       "rsn": "chef pumpkin",
       "rsn_key": "chefpumpkin",
       "bot_rank": "Emerald",
@@ -5802,6 +5750,58 @@
           "delta": 30,
           "reason": "Tenure points",
           "balance": 30
+        }
+      ]
+    },
+    {
+      "rsn": "Cooking99IRL",
+      "rsn_key": "cooking99irl",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
+      "join_date": "2025-09-09",
+      "points_total": 743,
+      "points_spent": 700,
+      "points_available": 43,
+      "months_in_clan": 14,
+      "next_rank": {
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
+        "requirements": null,
+        "missing_points": 457,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-07-03T05:57:55.206Z",
+          "delta": 118,
+          "reason": "Slayer",
+          "balance": 268
+        },
+        {
+          "timestamp": "2026-07-07T15:22:46.498Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": -32
+        },
+        {
+          "timestamp": "2026-08-04T00:17:54.186Z",
+          "delta": 20,
+          "reason": "Thank you for participating in PVM Map Sweep event.",
+          "balance": -12
+        },
+        {
+          "timestamp": "2026-11-08T18:41:56.377Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -412
+        },
+        {
+          "timestamp": "2026-12-08T00:16:50.234Z",
+          "delta": 455,
+          "reason": "Tenure points",
+          "balance": 43
         }
       ]
     },
