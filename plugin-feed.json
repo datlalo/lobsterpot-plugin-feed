@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T14:47:30.203Z",
+  "generated_at": "2026-12-09T15:37:32.481Z",
   "broadcasts": [],
   "events": [
     {
@@ -851,30 +851,30 @@
       ]
     },
     {
-      "rsn": "adios girl",
+      "rsn": "Adios Girl",
       "rsn_key": "adiosgirl",
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
-      "join_date": "2026-11-30",
-      "points_total": 9,
+      "join_date": "2026-11-09",
+      "points_total": 21,
       "points_spent": 0,
-      "points_available": 9,
-      "months_in_clan": 0,
+      "points_available": 21,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 91,
-        "missing_months": 1,
+        "missing_points": 79,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
         {
-          "timestamp": "2026-12-09T00:16:51.717Z",
-          "delta": 9,
+          "timestamp": "2026-11-30T00:03:42.504Z",
+          "delta": 21,
           "reason": "Tenure points",
-          "balance": 9
+          "balance": 21
         }
       ]
     },
@@ -20872,30 +20872,30 @@
       ]
     },
     {
-      "rsn": "r00ster",
+      "rsn": "R00STER",
       "rsn_key": "r00ster",
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
-      "join_date": "2026-12-08",
-      "points_total": 1,
+      "join_date": "2026-10-14",
+      "points_total": 55,
       "points_spent": 0,
-      "points_available": 1,
-      "months_in_clan": 0,
+      "points_available": 55,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 99,
-        "missing_months": 1,
+        "missing_points": 45,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
         {
-          "timestamp": "2026-12-09T00:16:51.717Z",
-          "delta": 1,
+          "timestamp": "2026-12-08T00:16:50.234Z",
+          "delta": 55,
           "reason": "Tenure points",
-          "balance": 1
+          "balance": 55
         }
       ]
     },
