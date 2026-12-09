@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T17:06:12.195Z",
+  "generated_at": "2026-12-09T19:09:57.508Z",
   "broadcasts": [],
   "events": [
     {
@@ -5791,9 +5791,9 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-10-09",
-      "points_total": 391,
+      "points_total": 421,
       "points_spent": 100,
-      "points_available": 291,
+      "points_available": 321,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Emerald",
@@ -5883,10 +5883,16 @@
           "balance": 230
         },
         {
+          "timestamp": "2026-12-09T19:09:55.989Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": 260
+        },
+        {
           "timestamp": "2026-12-09T00:16:51.717Z",
           "delta": 61,
           "reason": "Tenure points",
-          "balance": 291
+          "balance": 321
         }
       ],
       "pending_bounties": [
@@ -5900,7 +5906,7 @@
         {
           "bounty_id": "91",
           "name": "Agility Skill of the Week - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-09T17:03:19.290Z"
         }
