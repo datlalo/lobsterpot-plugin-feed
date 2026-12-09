@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T17:03:08.893Z",
+  "generated_at": "2026-12-09T17:06:12.195Z",
   "broadcasts": [],
   "events": [
     {
@@ -5804,6 +5804,11 @@
         "missing_months": 0,
         "can_claim": true
       },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Emerald",
+        "created_at": "2026-12-09T17:03:36.105Z"
+      },
       "points_history": [
         {
           "timestamp": "2026-10-11T04:49:01.358Z",
@@ -5891,6 +5896,13 @@
           "status": "pending",
           "reason": null,
           "created_at": "2026-12-09T17:03:07.386Z"
+        },
+        {
+          "bounty_id": "91",
+          "name": "Agility Skill of the Week - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-09T17:03:19.290Z"
         }
       ]
     },
