@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T12:08:57.830Z",
+  "generated_at": "2026-12-10T12:12:00.681Z",
   "broadcasts": [],
   "events": [
     {
@@ -1594,26 +1594,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-12-24",
-      "points_total": 1941,
+      "points_total": 2001,
       "points_spent": 1510,
-      "points_available": 431,
+      "points_available": 491,
       "months_in_clan": 11,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 369,
+        "missing_points": 309,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-18T09:54:33.276Z",
-          "delta": 15,
-          "reason": "Bounty: Duke Sucellus - Easy",
-          "balance": 330
-        },
         {
           "timestamp": "2026-07-18T22:01:57.736Z",
           "delta": 45,
@@ -1759,10 +1753,16 @@
           "balance": 80
         },
         {
+          "timestamp": "2026-12-10T12:10:18.898Z",
+          "delta": 60,
+          "reason": "Agility SOTW 1st place",
+          "balance": 140
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 351,
           "reason": "Tenure points",
-          "balance": 431
+          "balance": 491
         }
       ]
     },
@@ -7210,9 +7210,9 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-10-25",
-      "points_total": 316,
+      "points_total": 331,
       "points_spent": 100,
-      "points_available": 216,
+      "points_available": 231,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Emerald",
@@ -7273,10 +7273,16 @@
           "balance": 170
         },
         {
+          "timestamp": "2026-12-10T12:09:54.263Z",
+          "delta": 15,
+          "reason": "agility sotw - 4th to 6th place",
+          "balance": 185
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 46,
           "reason": "Tenure points",
-          "balance": 216
+          "balance": 231
         }
       ]
     },
@@ -8446,16 +8452,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 792,
+      "points_total": 807,
       "points_spent": 600,
-      "points_available": 192,
+      "points_available": 207,
       "months_in_clan": 7,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 208,
+        "missing_points": 193,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8581,10 +8587,16 @@
           "balance": -50
         },
         {
+          "timestamp": "2026-12-10T12:09:54.251Z",
+          "delta": 15,
+          "reason": "agility sotw - 4th to 6th place",
+          "balance": -35
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 242,
           "reason": "Tenure points",
-          "balance": 192
+          "balance": 207
         }
       ]
     },
@@ -12644,9 +12656,9 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-08-30",
-      "points_total": 132,
+      "points_total": 147,
       "points_spent": 0,
-      "points_available": 132,
+      "points_available": 147,
       "months_in_clan": 3,
       "next_rank": {
         "name": "Sapphire",
@@ -12665,10 +12677,16 @@
           "balance": 30
         },
         {
+          "timestamp": "2026-12-10T12:09:54.264Z",
+          "delta": 15,
+          "reason": "agility sotw - 4th to 6th place",
+          "balance": 45
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 102,
           "reason": "Tenure points",
-          "balance": 132
+          "balance": 147
         }
       ]
     },
@@ -13972,16 +13990,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 792,
+      "points_total": 807,
       "points_spent": 600,
-      "points_available": 192,
+      "points_available": 207,
       "months_in_clan": 7,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 208,
+        "missing_points": 193,
         "missing_months": 0,
         "can_claim": false
       },
@@ -14107,10 +14125,16 @@
           "balance": -50
         },
         {
+          "timestamp": "2026-12-10T12:09:54.251Z",
+          "delta": 15,
+          "reason": "agility sotw - 4th to 6th place",
+          "balance": -35
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 242,
           "reason": "Tenure points",
-          "balance": 192
+          "balance": 207
         }
       ]
     },
@@ -23540,16 +23564,16 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-09-29",
-      "points_total": 242,
+      "points_total": 272,
       "points_spent": 100,
-      "points_available": 142,
+      "points_available": 172,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
         "min_months": 2,
         "requirements": null,
-        "missing_points": 58,
+        "missing_points": 28,
         "missing_months": 0,
         "can_claim": false
       },
@@ -23597,10 +23621,16 @@
           "balance": 70
         },
         {
+          "timestamp": "2026-12-10T12:11:14.385Z",
+          "delta": 30,
+          "reason": "Agility SOTW - 3rd place",
+          "balance": 100
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 72,
           "reason": "Tenure points",
-          "balance": 142
+          "balance": 172
         }
       ]
     },
@@ -27226,16 +27256,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-07-10",
-      "points_total": 543,
+      "points_total": 593,
       "points_spent": 300,
-      "points_available": 243,
+      "points_available": 293,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 57,
+        "missing_points": 7,
         "missing_months": 0,
         "can_claim": false
       },
@@ -27319,10 +27349,16 @@
           "balance": 90
         },
         {
+          "timestamp": "2026-12-10T12:10:46.573Z",
+          "delta": 50,
+          "reason": "Agility SOTW - 2nd place",
+          "balance": 140
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 153,
           "reason": "Tenure points",
-          "balance": 243
+          "balance": 293
         }
       ]
     },
