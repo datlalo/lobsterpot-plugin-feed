@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T04:41:46.610Z",
+  "generated_at": "2026-12-10T12:08:57.830Z",
   "broadcasts": [],
   "events": [
     {
@@ -12,6 +12,16 @@
       "ends_at": null,
       "description": "Come join us and get some CAs, or maybe a piece for the voidwaker?",
       "thread_id": "1579257907860738060"
+    },
+    {
+      "id": "8af81875-c4ea-452e-bac9-24b2d640a34b",
+      "type": "event",
+      "title": "Bravo_boogies Banter Bonanza",
+      "location": null,
+      "starts_at": "2026-12-14T07:00:00.000Z",
+      "ends_at": "2026-12-20T19:00:00.000Z",
+      "description": "Time to bring some laughter to the clan!\n\nThanks to Bravo_Boogie for the event idea and a donation of 5m GP! We will be matching his donation with another 5m from the clan bank.\n\nWe're looking for the funniest moments happening in the Lobster Pot. Whether it's a terrible dad joke, Lalo getting bullied or a ridiculous misunderstanding, we want to see it.\n\nThere will be two categories:\n\nFunniest clan screenshot (5m reward)\nPleae\n\nFunniest Clan Chat Moment (5m reward)\nThis category is all about the unexpected. Screenshot something funny that happens in clan chat, whether it's a hilarious exchange, an unfortunate typo, a ridiculous comment or a conversation that takes a turn nobody expected.\n\nHow to participate:\n\nKeep an eye out for funny moments in clan chat throughout December or post an old screenshot\n\nTake a screenshot of the moment you want to nominate.\n\nPost it in this thread and specify which category you're entering.\n\nFeel free to submit multiple nominations throughout the week! Post as many as you want! We will gather them all for a vote at the end.",
+      "thread_id": "1580556908316590161"
     }
   ],
   "bounties": [],
