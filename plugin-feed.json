@@ -1,18 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T12:12:00.681Z",
+  "generated_at": "2026-12-10T21:10:46.349Z",
   "broadcasts": [],
   "events": [
-    {
-      "id": "b72d1d73-7cf3-4744-bd11-a543cc6c461c",
-      "type": "event",
-      "title": "Callisto Mass with Misa!",
-      "location": "IN WILDY AAAAAAH",
-      "starts_at": "2026-12-10T19:30:00.000Z",
-      "ends_at": null,
-      "description": "Come join us and get some CAs, or maybe a piece for the voidwaker?",
-      "thread_id": "1579257907860738060"
-    },
     {
       "id": "8af81875-c4ea-452e-bac9-24b2d640a34b",
       "type": "event",
@@ -812,26 +802,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-11-24",
-      "points_total": 1946,
+      "points_total": 1961,
       "points_spent": 1400,
-      "points_available": 546,
+      "points_available": 561,
       "months_in_clan": 12,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 254,
+        "missing_points": 239,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-03-03T07:47:12.025Z",
-          "delta": 40,
-          "reason": "Bounty reward: Hard Tier Bounty - Zulrah",
-          "balance": 155
-        },
         {
           "timestamp": "2026-03-04T17:30:22.944Z",
           "delta": 150,
@@ -977,10 +961,16 @@
           "balance": 165
         },
         {
+          "timestamp": "2026-12-10T21:10:44.827Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 180
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 381,
           "reason": "Tenure points",
-          "balance": 546
+          "balance": 561
         }
       ]
     },
@@ -2030,25 +2020,31 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-12-06",
-      "points_total": 4,
+      "points_total": 19,
       "points_spent": 0,
-      "points_available": 4,
+      "points_available": 19,
       "months_in_clan": 0,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 96,
+        "missing_points": 81,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
         {
+          "timestamp": "2026-12-10T21:10:44.828Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 15
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 4,
           "reason": "Tenure points",
-          "balance": 4
+          "balance": 19
         }
       ]
     },
@@ -4664,16 +4660,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 989,
+      "points_total": 1004,
       "points_spent": 710,
-      "points_available": 279,
+      "points_available": 294,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 221,
+        "missing_points": 206,
         "missing_months": 0,
         "can_claim": false
       },
@@ -4793,10 +4789,16 @@
           "balance": -165
         },
         {
+          "timestamp": "2026-12-10T21:10:44.829Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -150
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 444,
           "reason": "Tenure points",
-          "balance": 279
+          "balance": 294
         }
       ]
     },
@@ -4948,16 +4950,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-06-24",
-      "points_total": 504,
+      "points_total": 519,
       "points_spent": 300,
-      "points_available": 204,
+      "points_available": 219,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 96,
+        "missing_points": 81,
         "missing_months": 0,
         "can_claim": false
       },
@@ -5029,10 +5031,16 @@
           "balance": 35
         },
         {
+          "timestamp": "2026-12-10T21:10:44.829Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 50
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 169,
           "reason": "Tenure points",
-          "balance": 204
+          "balance": 219
         }
       ]
     },
@@ -9132,26 +9140,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-11-02",
-      "points_total": 2342,
+      "points_total": 2357,
       "points_spent": 2200,
-      "points_available": 142,
+      "points_available": 157,
       "months_in_clan": 13,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 858,
+        "missing_points": 843,
         "missing_months": 3,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-17T12:54:09.695Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": 224
-        },
         {
           "timestamp": "2026-09-17T12:54:42.240Z",
           "delta": -500,
@@ -9297,10 +9299,16 @@
           "balance": -261
         },
         {
+          "timestamp": "2026-12-10T21:10:44.832Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -246
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 403,
           "reason": "Tenure points",
-          "balance": 142
+          "balance": 157
         }
       ]
     },
@@ -11246,26 +11254,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-03",
-      "points_total": 2338,
+      "points_total": 2353,
       "points_spent": 2010,
-      "points_available": 328,
+      "points_available": 343,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 672,
+        "missing_points": 657,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-07T02:01:28.096Z",
-          "delta": 45,
-          "reason": "Bounty: Crafting SOTW - Hard",
-          "balance": -130
-        },
         {
           "timestamp": "2026-09-07T02:01:30.466Z",
           "delta": 60,
@@ -11411,10 +11413,16 @@
           "balance": -135
         },
         {
+          "timestamp": "2026-12-10T21:10:44.831Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -120
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 463,
           "reason": "Tenure points",
-          "balance": 328
+          "balance": 343
         }
       ]
     },
@@ -12438,18 +12446,18 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-10-31",
-      "points_total": 95,
+      "points_total": 110,
       "points_spent": 0,
-      "points_available": 95,
+      "points_available": 110,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 5,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
         {
@@ -12471,10 +12479,16 @@
           "balance": 55
         },
         {
+          "timestamp": "2026-12-10T21:10:44.832Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 70
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 40,
           "reason": "Tenure points",
-          "balance": 95
+          "balance": 110
         }
       ]
     },
@@ -12582,25 +12596,31 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-12-06",
-      "points_total": 4,
+      "points_total": 19,
       "points_spent": 0,
-      "points_available": 4,
+      "points_available": 19,
       "months_in_clan": 0,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 96,
+        "missing_points": 81,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
         {
+          "timestamp": "2026-12-10T21:10:44.831Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 15
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 4,
           "reason": "Tenure points",
-          "balance": 4
+          "balance": 19
         }
       ]
     },
@@ -15314,16 +15334,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-06-17",
-      "points_total": 791,
+      "points_total": 806,
       "points_spent": 600,
-      "points_available": 191,
+      "points_available": 206,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 209,
+        "missing_points": 194,
         "missing_months": 0,
         "can_claim": false
       },
@@ -15467,10 +15487,16 @@
           "balance": 15
         },
         {
+          "timestamp": "2026-12-10T21:10:44.832Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 30
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 176,
           "reason": "Tenure points",
-          "balance": 191
+          "balance": 206
         }
       ]
     },
@@ -16234,9 +16260,9 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2025-09-05",
-      "points_total": 1756,
+      "points_total": 1771,
       "points_spent": 650,
-      "points_available": 1106,
+      "points_available": 1121,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Diamond",
@@ -16248,12 +16274,6 @@
         "can_claim": true
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-05T16:24:31.315Z",
-          "delta": 15,
-          "reason": "Bounty: Farming - Easy",
-          "balance": 435
-        },
         {
           "timestamp": "2026-07-06T15:52:57.320Z",
           "delta": 30,
@@ -16399,10 +16419,16 @@
           "balance": 645
         },
         {
+          "timestamp": "2026-12-10T21:10:44.816Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 660
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 461,
           "reason": "Tenure points",
-          "balance": 1106
+          "balance": 1121
         }
       ]
     },
@@ -18776,26 +18802,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-03",
-      "points_total": 2338,
+      "points_total": 2353,
       "points_spent": 2010,
-      "points_available": 328,
+      "points_available": 343,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 672,
+        "missing_points": 657,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-07T02:01:28.096Z",
-          "delta": 45,
-          "reason": "Bounty: Crafting SOTW - Hard",
-          "balance": -130
-        },
         {
           "timestamp": "2026-09-07T02:01:30.466Z",
           "delta": 60,
@@ -18941,10 +18961,16 @@
           "balance": -135
         },
         {
+          "timestamp": "2026-12-10T21:10:44.831Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -120
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 463,
           "reason": "Tenure points",
-          "balance": 328
+          "balance": 343
         }
       ]
     },
@@ -20892,16 +20918,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 989,
+      "points_total": 1004,
       "points_spent": 710,
-      "points_available": 279,
+      "points_available": 294,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 221,
+        "missing_points": 206,
         "missing_months": 0,
         "can_claim": false
       },
@@ -21021,10 +21047,16 @@
           "balance": -165
         },
         {
+          "timestamp": "2026-12-10T21:10:44.829Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -150
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 444,
           "reason": "Tenure points",
-          "balance": 279
+          "balance": 294
         }
       ]
     },
@@ -23358,25 +23390,31 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-11-04",
-      "points_total": 36,
+      "points_total": 51,
       "points_spent": 0,
-      "points_available": 36,
+      "points_available": 51,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 64,
+        "missing_points": 49,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
         {
+          "timestamp": "2026-12-10T21:10:44.833Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 15
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 36,
           "reason": "Tenure points",
-          "balance": 36
+          "balance": 51
         }
       ]
     },
@@ -25610,26 +25648,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-11-02",
-      "points_total": 2342,
+      "points_total": 2357,
       "points_spent": 2200,
-      "points_available": 142,
+      "points_available": 157,
       "months_in_clan": 13,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 858,
+        "missing_points": 843,
         "missing_months": 3,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-17T12:54:09.695Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": 224
-        },
         {
           "timestamp": "2026-09-17T12:54:42.240Z",
           "delta": -500,
@@ -25775,10 +25807,16 @@
           "balance": -261
         },
         {
+          "timestamp": "2026-12-10T21:10:44.832Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": -246
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 403,
           "reason": "Tenure points",
-          "balance": 142
+          "balance": 157
         }
       ]
     },
