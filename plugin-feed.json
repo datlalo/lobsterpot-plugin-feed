@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T00:07:32.251Z",
+  "generated_at": "2026-12-10T04:41:46.610Z",
   "broadcasts": [],
   "events": [
     {
@@ -5517,26 +5517,21 @@
     {
       "rsn": "Coolguy69",
       "rsn_key": "coolguy69",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
+      "bot_rank": "Emerald",
+      "progression_rank": "Emerald",
       "join_date": "2026-10-09",
       "points_total": 437,
-      "points_spent": 100,
-      "points_available": 337,
+      "points_spent": 300,
+      "points_available": 137,
       "months_in_clan": 2,
       "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
+        "name": "Ruby",
+        "point_cost": 300,
+        "min_months": 3,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Emerald",
-        "created_at": "2026-12-09T17:03:36.105Z"
+        "missing_points": 163,
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -5624,10 +5619,16 @@
           "balance": 275
         },
         {
+          "timestamp": "2026-12-10T04:41:45.088Z",
+          "delta": -200,
+          "reason": "Rank upgrade: Emerald",
+          "balance": 75
+        },
+        {
           "timestamp": "2026-12-10T00:07:27.276Z",
           "delta": 62,
           "reason": "Tenure points",
-          "balance": 337
+          "balance": 137
         }
       ]
     },
