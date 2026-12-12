@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T00:45:39.149Z",
+  "generated_at": "2026-12-12T13:20:12.392Z",
   "broadcasts": [],
   "events": [
+    {
+      "id": "6edb7281-ded0-43a2-9b65-a644c7513d7a",
+      "type": "event",
+      "title": "Zulrah Zunday",
+      "location": null,
+      "starts_at": "2026-12-12T17:00:00.000Z",
+      "ends_at": "2026-12-14T05:00:00.000Z",
+      "description": "",
+      "thread_id": "1522561512089194536"
+    },
     {
       "id": "8af81875-c4ea-452e-bac9-24b2d640a34b",
       "type": "event",
