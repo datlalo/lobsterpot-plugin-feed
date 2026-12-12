@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T21:30:43.361Z",
+  "generated_at": "2026-12-12T23:08:38.967Z",
   "broadcasts": [],
   "events": [
     {
@@ -4127,7 +4127,7 @@
       "points_total": 243,
       "points_spent": 0,
       "points_available": 243,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -7465,7 +7465,7 @@
       "points_total": 90,
       "points_spent": 0,
       "points_available": 90,
-      "months_in_clan": 2,
+      "months_in_clan": 3,
       "next_rank": null,
       "points_history": [
         {
@@ -8289,7 +8289,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -10795,7 +10795,7 @@
       "points_total": 202,
       "points_spent": 100,
       "points_available": 102,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -19079,7 +19079,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -20397,7 +20397,7 @@
       "points_total": 690,
       "points_spent": 0,
       "points_available": 690,
-      "months_in_clan": 13,
+      "months_in_clan": 14,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -21439,7 +21439,7 @@
       "points_total": 152,
       "points_spent": 0,
       "points_available": 152,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -24649,7 +24649,7 @@
       "points_total": 243,
       "points_spent": 0,
       "points_available": 243,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
