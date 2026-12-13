@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T15:31:51.791Z",
+  "generated_at": "2026-12-13T16:33:42.963Z",
   "broadcasts": [],
   "events": [
     {
@@ -6132,9 +6132,9 @@
       "bot_rank": "Owner",
       "progression_rank": "Owner",
       "join_date": "2024-08-01",
-      "points_total": 6526,
+      "points_total": 6536,
       "points_spent": 1140,
-      "points_available": 5386,
+      "points_available": 5396,
       "months_in_clan": 28,
       "next_rank": null,
       "points_history": [
@@ -6229,10 +6229,16 @@
           "balance": 4522
         },
         {
+          "timestamp": "2026-12-13T16:33:41.438Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 4532
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 864,
           "reason": "Tenure points",
-          "balance": 5386
+          "balance": 5396
         }
       ]
     },
@@ -7510,26 +7516,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2026-02-14",
-      "points_total": 1697,
+      "points_total": 1707,
       "points_spent": 1300,
-      "points_available": 397,
+      "points_available": 407,
       "months_in_clan": 9,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 403,
+        "missing_points": 393,
         "missing_months": 3,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-05T18:28:55.670Z",
-          "delta": 15,
-          "reason": "Bounty: Farming - Easy",
-          "balance": 195
-        },
         {
           "timestamp": "2026-07-05T18:28:59.406Z",
           "delta": 30,
@@ -7675,10 +7675,16 @@
           "balance": 95
         },
         {
+          "timestamp": "2026-12-13T16:33:41.440Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 105
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 302,
           "reason": "Tenure points",
-          "balance": 397
+          "balance": 407
         }
       ]
     },
@@ -8470,16 +8476,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 810,
+      "points_total": 820,
       "points_spent": 600,
-      "points_available": 210,
+      "points_available": 220,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 190,
+        "missing_points": 180,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8611,10 +8617,16 @@
           "balance": -35
         },
         {
+          "timestamp": "2026-12-13T16:33:41.442Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": -25
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 245,
           "reason": "Tenure points",
-          "balance": 210
+          "balance": 220
         }
       ]
     },
@@ -11114,16 +11126,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-05-05",
-      "points_total": 552,
+      "points_total": 562,
       "points_spent": 500,
-      "points_available": 52,
+      "points_available": 62,
       "months_in_clan": 7,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 348,
+        "missing_points": 338,
         "missing_months": 0,
         "can_claim": false
       },
@@ -11189,10 +11201,16 @@
           "balance": -170
         },
         {
+          "timestamp": "2026-12-13T16:33:41.441Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": -160
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 222,
           "reason": "Tenure points",
-          "balance": 52
+          "balance": 62
         }
       ]
     },
@@ -12150,16 +12168,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-03-18",
-      "points_total": 970,
+      "points_total": 980,
       "points_spent": 600,
-      "points_available": 370,
+      "points_available": 380,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 30,
+        "missing_points": 20,
         "missing_months": 0,
         "can_claim": false
       },
@@ -12309,10 +12327,16 @@
           "balance": 100
         },
         {
+          "timestamp": "2026-12-13T16:33:41.442Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 110
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 270,
           "reason": "Tenure points",
-          "balance": 370
+          "balance": 380
         }
       ]
     },
@@ -14020,16 +14044,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 810,
+      "points_total": 820,
       "points_spent": 600,
-      "points_available": 210,
+      "points_available": 220,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 190,
+        "missing_points": 180,
         "missing_months": 0,
         "can_claim": false
       },
@@ -14161,10 +14185,16 @@
           "balance": -35
         },
         {
+          "timestamp": "2026-12-13T16:33:41.442Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": -25
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 245,
           "reason": "Tenure points",
-          "balance": 210
+          "balance": 220
         }
       ]
     },
@@ -14596,16 +14626,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-07-05",
-      "points_total": 571,
+      "points_total": 581,
       "points_spent": 300,
-      "points_available": 271,
+      "points_available": 281,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 29,
+        "missing_points": 19,
         "missing_months": 0,
         "can_claim": false
       },
@@ -14671,10 +14701,16 @@
           "balance": 110
         },
         {
+          "timestamp": "2026-12-13T16:33:41.443Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 120
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 161,
           "reason": "Tenure points",
-          "balance": 271
+          "balance": 281
         }
       ]
     },
@@ -15682,9 +15718,9 @@
       "bot_rank": "Owner",
       "progression_rank": "Owner",
       "join_date": "2024-08-01",
-      "points_total": 6526,
+      "points_total": 6536,
       "points_spent": 1140,
-      "points_available": 5386,
+      "points_available": 5396,
       "months_in_clan": 28,
       "next_rank": null,
       "points_history": [
@@ -15779,10 +15815,16 @@
           "balance": 4522
         },
         {
+          "timestamp": "2026-12-13T16:33:41.438Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 4532
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 864,
           "reason": "Tenure points",
-          "balance": 5386
+          "balance": 5396
         }
       ]
     },
@@ -16172,9 +16214,9 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2025-09-05",
-      "points_total": 1774,
+      "points_total": 1784,
       "points_spent": 650,
-      "points_available": 1124,
+      "points_available": 1134,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Diamond",
@@ -16186,12 +16228,6 @@
         "can_claim": true
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-06T15:52:57.320Z",
-          "delta": 30,
-          "reason": "Bounty: Farming - Medium",
-          "balance": 465
-        },
         {
           "timestamp": "2026-07-06T15:52:59.768Z",
           "delta": 40,
@@ -16337,10 +16373,16 @@
           "balance": 660
         },
         {
+          "timestamp": "2026-12-13T16:33:41.444Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 670
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 464,
           "reason": "Tenure points",
-          "balance": 1124
+          "balance": 1134
         }
       ]
     },
@@ -18078,16 +18120,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-08-17",
-      "points_total": 458,
+      "points_total": 468,
       "points_spent": 300,
-      "points_available": 158,
+      "points_available": 168,
       "months_in_clan": 3,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 142,
+        "missing_points": 132,
         "missing_months": 0,
         "can_claim": false
       },
@@ -18177,10 +18219,16 @@
           "balance": 40
         },
         {
+          "timestamp": "2026-12-13T16:33:41.444Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 50
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 118,
           "reason": "Tenure points",
-          "balance": 158
+          "balance": 168
         }
       ]
     },
@@ -19614,26 +19662,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-30",
-      "points_total": 2132,
+      "points_total": 2142,
       "points_spent": 2000,
-      "points_available": 132,
+      "points_available": 142,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 868,
+        "missing_points": 858,
         "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-17T22:54:47.056Z",
-          "delta": 30,
-          "reason": "callisto mass + freezer",
-          "balance": -202
-        },
         {
           "timestamp": "2026-07-18T03:54:26.972Z",
           "delta": 45,
@@ -19779,10 +19821,16 @@
           "balance": -307
         },
         {
+          "timestamp": "2026-12-13T16:33:41.444Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": -297
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 439,
           "reason": "Tenure points",
-          "balance": 132
+          "balance": 142
         }
       ]
     },
@@ -23304,16 +23352,16 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-11-04",
-      "points_total": 54,
+      "points_total": 64,
       "points_spent": 0,
-      "points_available": 54,
+      "points_available": 64,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 46,
+        "missing_points": 36,
         "missing_months": 0,
         "can_claim": false
       },
@@ -23325,10 +23373,16 @@
           "balance": 15
         },
         {
+          "timestamp": "2026-12-13T16:33:41.445Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 25
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 39,
           "reason": "Tenure points",
-          "balance": 54
+          "balance": 64
         }
       ]
     },
@@ -24058,26 +24112,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-30",
-      "points_total": 2132,
+      "points_total": 2142,
       "points_spent": 2000,
-      "points_available": 132,
+      "points_available": 142,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 868,
+        "missing_points": 858,
         "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-17T22:54:47.056Z",
-          "delta": 30,
-          "reason": "callisto mass + freezer",
-          "balance": -202
-        },
         {
           "timestamp": "2026-07-18T03:54:26.972Z",
           "delta": 45,
@@ -24223,10 +24271,16 @@
           "balance": -307
         },
         {
+          "timestamp": "2026-12-13T16:33:41.444Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": -297
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 439,
           "reason": "Tenure points",
-          "balance": 132
+          "balance": 142
         }
       ]
     },
