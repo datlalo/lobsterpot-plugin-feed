@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T16:36:45.712Z",
+  "generated_at": "2026-12-13T16:39:48.992Z",
   "broadcasts": [],
   "events": [
     {
@@ -812,26 +812,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-11-24",
-      "points_total": 1964,
+      "points_total": 2014,
       "points_spent": 1400,
-      "points_available": 564,
+      "points_available": 614,
       "months_in_clan": 12,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 236,
+        "missing_points": 186,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-03-04T17:30:22.944Z",
-          "delta": 150,
-          "reason": "January Donor Raffle Winner x3",
-          "balance": 305
-        },
         {
           "timestamp": "2026-03-06T19:15:11.871Z",
           "delta": 60,
@@ -977,10 +971,16 @@
           "balance": 180
         },
         {
+          "timestamp": "2026-12-13T16:37:51.517Z",
+          "delta": 50,
+          "reason": "250kc Zulrah Zunday",
+          "balance": 230
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 384,
           "reason": "Tenure points",
-          "balance": 564
+          "balance": 614
         }
       ]
     },
@@ -4312,26 +4312,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2026-03-20 22:12:14.780985+00",
-      "points_total": 1783,
+      "points_total": 1843,
       "points_spent": 1500,
-      "points_available": 283,
+      "points_available": 343,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 517,
+        "missing_points": 457,
         "missing_months": 4,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-10-01T13:08:57.607Z",
-          "delta": -10,
-          "reason": "Being a separtist scum",
-          "balance": -110
-        },
         {
           "timestamp": "2026-10-01T13:10:05.188Z",
           "delta": 10,
@@ -4477,10 +4471,16 @@
           "balance": 15
         },
         {
+          "timestamp": "2026-12-13T16:38:36.969Z",
+          "delta": 60,
+          "reason": "300kc Zulrah Zunday",
+          "balance": 75
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 268,
           "reason": "Tenure points",
-          "balance": 283
+          "balance": 343
         }
       ]
     },
@@ -9352,26 +9352,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-08-25",
-      "points_total": 1885,
+      "points_total": 1945,
       "points_spent": 1200,
-      "points_available": 685,
+      "points_available": 745,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 115,
+        "missing_points": 55,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-02T05:04:43.702Z",
-          "delta": 40,
-          "reason": "Bounty: Farming - Hard",
-          "balance": 215
-        },
         {
           "timestamp": "2026-07-02T06:57:05.216Z",
           "delta": 15,
@@ -9517,10 +9511,16 @@
           "balance": 210
         },
         {
+          "timestamp": "2026-12-13T16:38:36.970Z",
+          "delta": 60,
+          "reason": "300kc Zulrah Zunday",
+          "balance": 270
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 475,
           "reason": "Tenure points",
-          "balance": 685
+          "balance": 745
         }
       ]
     },
@@ -10612,26 +10612,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2026-01-08",
-      "points_total": 1784,
+      "points_total": 1874,
       "points_spent": 1520,
-      "points_available": 264,
+      "points_available": 354,
       "months_in_clan": 11,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 536,
+        "missing_points": 446,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-17T21:16:58.815Z",
-          "delta": 15,
-          "reason": "Bounty: Mad Angel BOTW - Easy",
-          "balance": 160
-        },
         {
           "timestamp": "2026-09-17T21:24:57.960Z",
           "delta": -400,
@@ -10777,10 +10771,16 @@
           "balance": -75
         },
         {
+          "timestamp": "2026-12-13T16:39:46.210Z",
+          "delta": 90,
+          "reason": "450kc Zulrah Zunday",
+          "balance": 15
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 339,
           "reason": "Tenure points",
-          "balance": 264
+          "balance": 354
         }
       ]
     },
@@ -18586,26 +18586,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2727,
+      "points_total": 2747,
       "points_spent": 2070,
-      "points_available": 657,
+      "points_available": 677,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 343,
+        "missing_points": 323,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-07-29T19:05:55.090Z",
-          "delta": 60,
-          "reason": "Elite bounty",
-          "balance": 370
-        },
         {
           "timestamp": "2026-08-04T00:20:41.409Z",
           "delta": 75,
@@ -18751,10 +18745,16 @@
           "balance": 200
         },
         {
+          "timestamp": "2026-12-13T16:37:08.356Z",
+          "delta": 20,
+          "reason": "100kc Zulrah Zunday",
+          "balance": 220
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 457,
           "reason": "Tenure points",
-          "balance": 657
+          "balance": 677
         }
       ]
     },
@@ -20094,9 +20094,9 @@
       "bot_rank": "",
       "progression_rank": "",
       "join_date": "2026-03-14",
-      "points_total": 109,
+      "points_total": 169,
       "points_spent": 0,
-      "points_available": 109,
+      "points_available": 169,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Gnome",
@@ -20108,12 +20108,6 @@
         "can_claim": true
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-04T02:28:24.567Z",
-          "delta": 30,
-          "reason": "Bounty: Crafting SOTW - Medium",
-          "balance": 75
-        },
         {
           "timestamp": "2026-09-14T23:56:10.137Z",
           "delta": 50,
@@ -20259,10 +20253,16 @@
           "balance": -165
         },
         {
+          "timestamp": "2026-12-13T16:38:36.970Z",
+          "delta": 60,
+          "reason": "300kc Zulrah Zunday",
+          "balance": -105
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 274,
           "reason": "Tenure points",
-          "balance": 109
+          "balance": 169
         }
       ]
     },
@@ -21270,26 +21270,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-10-11",
-      "points_total": 3027,
+      "points_total": 3097,
       "points_spent": 2200,
-      "points_available": 827,
+      "points_available": 897,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 173,
+        "missing_points": 103,
         "missing_months": 2,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-26T12:59:45.111Z",
-          "delta": 30,
-          "reason": "Bounty: Vardorvis BOTW - Medium",
-          "balance": 404
-        },
         {
           "timestamp": "2026-08-26T14:17:17.348Z",
           "delta": 15,
@@ -21435,10 +21429,16 @@
           "balance": 399
         },
         {
+          "timestamp": "2026-12-13T16:39:16.673Z",
+          "delta": 70,
+          "reason": "350kc Zulrah Zunday",
+          "balance": 469
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 428,
           "reason": "Tenure points",
-          "balance": 827
+          "balance": 897
         }
       ]
     },
@@ -25298,18 +25298,18 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-11-02",
-      "points_total": 41,
+      "points_total": 101,
       "points_spent": 0,
-      "points_available": 41,
+      "points_available": 101,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 59,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
         {
@@ -25325,10 +25325,16 @@
           "balance": 0
         },
         {
+          "timestamp": "2026-12-13T16:38:36.980Z",
+          "delta": 60,
+          "reason": "300kc Zulrah Zunday",
+          "balance": 60
+        },
+        {
           "timestamp": "2026-12-13T00:45:36.415Z",
           "delta": 41,
           "reason": "Tenure points",
-          "balance": 41
+          "balance": 101
         }
       ]
     },
