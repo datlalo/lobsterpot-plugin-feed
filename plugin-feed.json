@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T17:34:27.264Z",
+  "generated_at": "2026-12-14T17:42:54.228Z",
   "broadcasts": [],
   "events": [
     {
@@ -16,26 +16,6 @@
   ],
   "bounties": [],
   "members": [
-    {
-      "rsn": "0gass",
-      "rsn_key": "0gass",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-08-14",
-      "points_total": 122,
-      "points_spent": 0,
-      "points_available": 122,
-      "months_in_clan": 4,
-      "next_rank": null,
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 122,
-          "reason": "Tenure points",
-          "balance": 122
-        }
-      ]
-    },
     {
       "rsn": "0jack black0",
       "rsn_key": "0jackblack0",
@@ -3997,34 +3977,6 @@
       ]
     },
     {
-      "rsn": "br1tneyspear",
-      "rsn_key": "br1tneyspear",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-04-13",
-      "points_total": 245,
-      "points_spent": 0,
-      "points_available": 245,
-      "months_in_clan": 8,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 245,
-          "reason": "Tenure points",
-          "balance": 245
-        }
-      ]
-    },
-    {
       "rsn": "Bradley ofc",
       "rsn_key": "bradleyofc",
       "bot_rank": "Ruby",
@@ -4811,34 +4763,6 @@
       ]
     },
     {
-      "rsn": "callmetowel",
-      "rsn_key": "callmetowel",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-05-04",
-      "points_total": 224,
-      "points_spent": 0,
-      "points_available": 224,
-      "months_in_clan": 7,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 224,
-          "reason": "Tenure points",
-          "balance": 224
-        }
-      ]
-    },
-    {
       "rsn": "Capt Dabbin",
       "rsn_key": "captdabbin",
       "bot_rank": "Emerald",
@@ -5005,34 +4929,6 @@
           "delta": 428,
           "reason": "Tenure points",
           "balance": 218
-        }
-      ]
-    },
-    {
-      "rsn": "Ceramiq",
-      "rsn_key": "ceramiq",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-25",
-      "points_total": 172,
-      "points_spent": 0,
-      "points_available": 172,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 172,
-          "reason": "Tenure points",
-          "balance": 172
         }
       ]
     },
@@ -5453,34 +5349,6 @@
           "delta": 66,
           "reason": "Tenure points",
           "balance": 141
-        }
-      ]
-    },
-    {
-      "rsn": "corvusim",
-      "rsn_key": "corvusim",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-23",
-      "points_total": 174,
-      "points_spent": 0,
-      "points_available": 174,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 174,
-          "reason": "Tenure points",
-          "balance": 174
         }
       ]
     },
@@ -7005,26 +6873,6 @@
       ]
     },
     {
-      "rsn": "Dufish",
-      "rsn_key": "dufish",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-08-15",
-      "points_total": 121,
-      "points_spent": 0,
-      "points_available": 121,
-      "months_in_clan": 3,
-      "next_rank": null,
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 121,
-          "reason": "Tenure points",
-          "balance": 121
-        }
-      ]
-    },
-    {
       "rsn": "Dul Incaru",
       "rsn_key": "dulincaru",
       "bot_rank": "Sapphire",
@@ -7803,26 +7651,6 @@
       ]
     },
     {
-      "rsn": "elitegengenn",
-      "rsn_key": "elitegengenn",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-08-16",
-      "points_total": 120,
-      "points_spent": 0,
-      "points_available": 120,
-      "months_in_clan": 3,
-      "next_rank": null,
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 120,
-          "reason": "Tenure points",
-          "balance": 120
-        }
-      ]
-    },
-    {
       "rsn": "ellran",
       "rsn_key": "ellran",
       "bot_rank": "Sapphire",
@@ -8107,34 +7935,6 @@
           "delta": 68,
           "reason": "Tenure points",
           "balance": 68
-        }
-      ]
-    },
-    {
-      "rsn": "ero q",
-      "rsn_key": "eroq",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-08-13",
-      "points_total": 123,
-      "points_spent": 0,
-      "points_available": 123,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 123,
-          "reason": "Tenure points",
-          "balance": 123
         }
       ]
     },
@@ -9483,34 +9283,6 @@
       ]
     },
     {
-      "rsn": "freddender",
-      "rsn_key": "freddender",
-      "bot_rank": "Emerald",
-      "progression_rank": "Emerald",
-      "join_date": "2025-09-27",
-      "points_total": 443,
-      "points_spent": 0,
-      "points_available": 443,
-      "months_in_clan": 14,
-      "next_rank": {
-        "name": "Ruby",
-        "point_cost": 300,
-        "min_months": 3,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 443,
-          "reason": "Tenure points",
-          "balance": 443
-        }
-      ]
-    },
-    {
       "rsn": "FrogRights",
       "rsn_key": "frogrights",
       "bot_rank": "Ruby",
@@ -9589,40 +9361,6 @@
           "delta": 471,
           "reason": "Tenure points",
           "balance": 506
-        }
-      ]
-    },
-    {
-      "rsn": "Fun Escaper",
-      "rsn_key": "funescaper",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-15",
-      "points_total": 212,
-      "points_spent": 0,
-      "points_available": 212,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-08-11T16:17:14.636Z",
-          "delta": 30,
-          "reason": "Recruit",
-          "balance": 30
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 182,
-          "reason": "Tenure points",
-          "balance": 212
         }
       ]
     },
@@ -13355,34 +13093,6 @@
       ]
     },
     {
-      "rsn": "Justeli555",
-      "rsn_key": "justeli555",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-05-14",
-      "points_total": 214,
-      "points_spent": 0,
-      "points_available": 214,
-      "months_in_clan": 7,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 214,
-          "reason": "Tenure points",
-          "balance": 214
-        }
-      ]
-    },
-    {
       "rsn": "Jwhit",
       "rsn_key": "jwhit",
       "bot_rank": "Gnome",
@@ -14129,40 +13839,6 @@
           "delta": 8,
           "reason": "Tenure points",
           "balance": 8
-        }
-      ]
-    },
-    {
-      "rsn": "KillianGrave",
-      "rsn_key": "killiangrave",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-02-26",
-      "points_total": 291,
-      "points_spent": 100,
-      "points_available": 191,
-      "months_in_clan": 9,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 9,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-08-07T18:39:11.664Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -100
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 291,
-          "reason": "Tenure points",
-          "balance": 191
         }
       ]
     },
@@ -15429,34 +15105,6 @@
     {
       "rsn": "mclovinfe",
       "rsn_key": "mclovinfe",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-08-12",
-      "points_total": 124,
-      "points_spent": 0,
-      "points_available": 124,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 124,
-          "reason": "Tenure points",
-          "balance": 124
-        }
-      ]
-    },
-    {
-      "rsn": "McLovinYrMom",
-      "rsn_key": "mclovinyrmom",
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-08-12",
@@ -17021,34 +16669,6 @@
       ]
     },
     {
-      "rsn": "nerhca",
-      "rsn_key": "nerhca",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-05",
-      "points_total": 192,
-      "points_spent": 0,
-      "points_available": 192,
-      "months_in_clan": 6,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 192,
-          "reason": "Tenure points",
-          "balance": 192
-        }
-      ]
-    },
-    {
       "rsn": "newminer45",
       "rsn_key": "newminer45",
       "bot_rank": "Gnome",
@@ -17415,40 +17035,6 @@
       ]
     },
     {
-      "rsn": "noodles25x",
-      "rsn_key": "noodles25x",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-05-23 10:00:07.764491+00",
-      "points_total": 235,
-      "points_spent": 0,
-      "points_available": 235,
-      "months_in_clan": 6,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-06-01T08:32:47.611Z",
-          "delta": 30,
-          "reason": "Recruitment of avachu",
-          "balance": 30
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 205,
-          "reason": "Tenure points",
-          "balance": 235
-        }
-      ]
-    },
-    {
       "rsn": "Normal Hyena",
       "rsn_key": "normalhyena",
       "bot_rank": "Ruby",
@@ -17597,46 +17183,6 @@
           "delta": 106,
           "reason": "Tenure points",
           "balance": 106
-        }
-      ]
-    },
-    {
-      "rsn": "notfitz",
-      "rsn_key": "notfitz",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-22",
-      "points_total": 210,
-      "points_spent": 0,
-      "points_available": 210,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-07-16T21:13:11.378Z",
-          "delta": 20,
-          "reason": "Thanks for joining Giants' Foundry",
-          "balance": 20
-        },
-        {
-          "timestamp": "2026-08-13T00:53:55.242Z",
-          "delta": 15,
-          "reason": "Bounty: Fishing SOTW - Easy",
-          "balance": 35
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 175,
-          "reason": "Tenure points",
-          "balance": 210
         }
       ]
     },
@@ -17957,34 +17503,6 @@
           "delta": 94,
           "reason": "Tenure points",
           "balance": 124
-        }
-      ]
-    },
-    {
-      "rsn": "Orduil",
-      "rsn_key": "orduil",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-20",
-      "points_total": 177,
-      "points_spent": 0,
-      "points_available": 177,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 177,
-          "reason": "Tenure points",
-          "balance": 177
         }
       ]
     },
@@ -20477,40 +19995,6 @@
       ]
     },
     {
-      "rsn": "Rw_lz",
-      "rsn_key": "rwlz",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-03-01 01:07:23.542761+00",
-      "points_total": 293,
-      "points_spent": 0,
-      "points_available": 293,
-      "months_in_clan": 9,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-04-14T19:59:45.539Z",
-          "delta": 5,
-          "reason": "Discord adjustment",
-          "balance": 5
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 288,
-          "reason": "Tenure points",
-          "balance": 293
-        }
-      ]
-    },
-    {
       "rsn": "Saint Divahn",
       "rsn_key": "saintdivahn",
       "bot_rank": "Founder",
@@ -20951,34 +20435,6 @@
       ]
     },
     {
-      "rsn": "ScrappyGainz",
-      "rsn_key": "scrappygainz",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-08-07",
-      "points_total": 129,
-      "points_spent": 0,
-      "points_available": 129,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 129,
-          "reason": "Tenure points",
-          "balance": 129
-        }
-      ]
-    },
-    {
       "rsn": "sharkinbath",
       "rsn_key": "sharkinbath",
       "bot_rank": "Sapphire",
@@ -21315,34 +20771,6 @@
       ]
     },
     {
-      "rsn": "shrimp teeth",
-      "rsn_key": "shrimpteeth",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-07-08",
-      "points_total": 159,
-      "points_spent": 0,
-      "points_available": 159,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 159,
-          "reason": "Tenure points",
-          "balance": 159
-        }
-      ]
-    },
-    {
       "rsn": "Shydra1997",
       "rsn_key": "shydra1997",
       "bot_rank": "Gnome",
@@ -21541,40 +20969,6 @@
           "delta": 280,
           "reason": "Tenure points",
           "balance": 370
-        }
-      ]
-    },
-    {
-      "rsn": "sir bespoke",
-      "rsn_key": "sirbespoke",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-02-08",
-      "points_total": 314,
-      "points_spent": 0,
-      "points_available": 314,
-      "months_in_clan": 10,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-04-14T19:59:48.422Z",
-          "delta": 5,
-          "reason": "Discord adjustment",
-          "balance": 5
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 309,
-          "reason": "Tenure points",
-          "balance": 314
         }
       ]
     },
@@ -21807,70 +21201,6 @@
       ]
     },
     {
-      "rsn": "Sir Oozer",
-      "rsn_key": "siroozer",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-08-02",
-      "points_total": 269,
-      "points_spent": 100,
-      "points_available": 169,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 31,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-08-11T20:38:12.749Z",
-          "delta": 15,
-          "reason": "Bounty: Fishing SOTW - Easy",
-          "balance": 15
-        },
-        {
-          "timestamp": "2026-08-11T20:38:14.966Z",
-          "delta": 30,
-          "reason": "Bounty: Fishing SOTW - Medium",
-          "balance": 45
-        },
-        {
-          "timestamp": "2026-09-07T20:00:44.811Z",
-          "delta": 45,
-          "reason": "Bounty: Crafting SOTW - Hard",
-          "balance": 90
-        },
-        {
-          "timestamp": "2026-09-09T02:37:47.401Z",
-          "delta": 15,
-          "reason": "Bounty: Crafting SOTW - Easy",
-          "balance": 105
-        },
-        {
-          "timestamp": "2026-09-09T02:37:49.999Z",
-          "delta": 30,
-          "reason": "Bounty: Crafting SOTW - Medium",
-          "balance": 135
-        },
-        {
-          "timestamp": "2026-09-09T19:42:36.205Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": 35
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 134,
-          "reason": "Tenure points",
-          "balance": 169
-        }
-      ]
-    },
-    {
       "rsn": "siryanka",
       "rsn_key": "siryanka",
       "bot_rank": "Gnome",
@@ -22069,80 +21399,6 @@
           "delta": 155,
           "reason": "Tenure points",
           "balance": 23
-        }
-      ]
-    },
-    {
-      "rsn": "SlothKing609",
-      "rsn_key": "slothking609",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-06-01",
-      "points_total": 301,
-      "points_spent": 100,
-      "points_available": 201,
-      "months_in_clan": 6,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-07-03T06:01:54.780Z",
-          "delta": 90,
-          "reason": "Slayer",
-          "balance": 90
-        },
-        {
-          "timestamp": "2026-07-05T13:48:18.231Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -10
-        },
-        {
-          "timestamp": "2026-07-07T17:24:04.500Z",
-          "delta": 15,
-          "reason": "Bounty: Farming - Easy",
-          "balance": 5
-        },
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 196,
-          "reason": "Tenure points",
-          "balance": 201
-        }
-      ]
-    },
-    {
-      "rsn": "smukii",
-      "rsn_key": "smukii",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-07-27",
-      "points_total": 140,
-      "points_spent": 0,
-      "points_available": 140,
-      "months_in_clan": 4,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 140,
-          "reason": "Tenure points",
-          "balance": 140
         }
       ]
     },
@@ -24247,34 +23503,6 @@
       ]
     },
     {
-      "rsn": "tomzor91",
-      "rsn_key": "tomzor91",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-07-09",
-      "points_total": 158,
-      "points_spent": 0,
-      "points_available": 158,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 158,
-          "reason": "Tenure points",
-          "balance": 158
-        }
-      ]
-    },
-    {
       "rsn": "tradiesaboob",
       "rsn_key": "tradiesaboob",
       "bot_rank": "Sapphire",
@@ -25231,34 +24459,6 @@
       ]
     },
     {
-      "rsn": "u n kn own",
-      "rsn_key": "unknown",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-06-07",
-      "points_total": 190,
-      "points_spent": 0,
-      "points_available": 190,
-      "months_in_clan": 6,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 190,
-          "reason": "Tenure points",
-          "balance": 190
-        }
-      ]
-    },
-    {
       "rsn": "Use Kebab",
       "rsn_key": "usekebab",
       "bot_rank": "Gnome",
@@ -25489,34 +24689,6 @@
           "delta": 192,
           "reason": "Tenure points",
           "balance": 157
-        }
-      ]
-    },
-    {
-      "rsn": "vortexfrost",
-      "rsn_key": "vortexfrost",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-07-04",
-      "points_total": 163,
-      "points_spent": 0,
-      "points_available": 163,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-14T00:34:20.920Z",
-          "delta": 163,
-          "reason": "Tenure points",
-          "balance": 163
         }
       ]
     },
