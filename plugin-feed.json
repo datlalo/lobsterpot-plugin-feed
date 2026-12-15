@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T07:57:35.766Z",
+  "generated_at": "2026-12-15T08:00:38.718Z",
   "broadcasts": [],
   "events": [
     {
@@ -6879,88 +6879,6 @@
           "delta": 272,
           "reason": "Tenure points",
           "balance": 302
-        }
-      ]
-    },
-    {
-      "rsn": "Dul Incaru",
-      "rsn_key": "dulincaru",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-10-25",
-      "points_total": 336,
-      "points_spent": 100,
-      "points_available": 236,
-      "months_in_clan": 1,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 0,
-        "missing_months": 1,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-11-05T18:14:16.760Z",
-          "delta": 30,
-          "reason": "Bounty: Hunter SOTW - Medium",
-          "balance": 30
-        },
-        {
-          "timestamp": "2026-11-08T00:37:17.971Z",
-          "delta": 75,
-          "reason": "Bounty: Hunter SOTW - Master",
-          "balance": 105
-        },
-        {
-          "timestamp": "2026-11-08T00:37:21.920Z",
-          "delta": 15,
-          "reason": "Bounty: Hunter SOTW - Easy",
-          "balance": 120
-        },
-        {
-          "timestamp": "2026-11-30T18:39:07.072Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": 20
-        },
-        {
-          "timestamp": "2026-12-04T01:53:41.200Z",
-          "delta": 30,
-          "reason": "Bounty: Agility Skill of the Week - Medium",
-          "balance": 50
-        },
-        {
-          "timestamp": "2026-12-04T01:54:48.055Z",
-          "delta": 45,
-          "reason": "Bounty: Agility Skill of the Week - Hard",
-          "balance": 95
-        },
-        {
-          "timestamp": "2026-12-04T01:55:44.536Z",
-          "delta": 15,
-          "reason": "Bounty: Agility Skill of the Week - Easy",
-          "balance": 110
-        },
-        {
-          "timestamp": "2026-12-06T10:35:10.894Z",
-          "delta": 60,
-          "reason": "Bounty: Agility Skill of the Week - Elite",
-          "balance": 170
-        },
-        {
-          "timestamp": "2026-12-10T12:09:54.263Z",
-          "delta": 15,
-          "reason": "agility sotw - 4th to 6th place",
-          "balance": 185
-        },
-        {
-          "timestamp": "2026-12-15T00:42:52.276Z",
-          "delta": 51,
-          "reason": "Tenure points",
-          "balance": 236
         }
       ]
     },
@@ -19769,6 +19687,88 @@
           "delta": 2,
           "reason": "Tenure points",
           "balance": 2
+        }
+      ]
+    },
+    {
+      "rsn": "Riv Incaru",
+      "rsn_key": "rivincaru",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
+      "join_date": "2026-10-25",
+      "points_total": 336,
+      "points_spent": 100,
+      "points_available": 236,
+      "months_in_clan": 1,
+      "next_rank": {
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
+        "requirements": null,
+        "missing_points": 0,
+        "missing_months": 1,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-11-05T18:14:16.760Z",
+          "delta": 30,
+          "reason": "Bounty: Hunter SOTW - Medium",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-11-08T00:37:17.971Z",
+          "delta": 75,
+          "reason": "Bounty: Hunter SOTW - Master",
+          "balance": 105
+        },
+        {
+          "timestamp": "2026-11-08T00:37:21.920Z",
+          "delta": 15,
+          "reason": "Bounty: Hunter SOTW - Easy",
+          "balance": 120
+        },
+        {
+          "timestamp": "2026-11-30T18:39:07.072Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": 20
+        },
+        {
+          "timestamp": "2026-12-04T01:53:41.200Z",
+          "delta": 30,
+          "reason": "Bounty: Agility Skill of the Week - Medium",
+          "balance": 50
+        },
+        {
+          "timestamp": "2026-12-04T01:54:48.055Z",
+          "delta": 45,
+          "reason": "Bounty: Agility Skill of the Week - Hard",
+          "balance": 95
+        },
+        {
+          "timestamp": "2026-12-04T01:55:44.536Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-12-06T10:35:10.894Z",
+          "delta": 60,
+          "reason": "Bounty: Agility Skill of the Week - Elite",
+          "balance": 170
+        },
+        {
+          "timestamp": "2026-12-10T12:09:54.263Z",
+          "delta": 15,
+          "reason": "agility sotw - 4th to 6th place",
+          "balance": 185
+        },
+        {
+          "timestamp": "2026-12-15T00:42:52.276Z",
+          "delta": 51,
+          "reason": "Tenure points",
+          "balance": 236
         }
       ]
     },
