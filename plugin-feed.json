@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T17:23:43.325Z",
+  "generated_at": "2026-12-15T18:34:51.577Z",
   "broadcasts": [],
   "events": [
     {
@@ -4516,16 +4516,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 1009,
+      "points_total": 1024,
       "points_spent": 710,
-      "points_available": 299,
+      "points_available": 314,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 201,
+        "missing_points": 186,
         "missing_months": 0,
         "can_claim": false
       },
@@ -4651,10 +4651,16 @@
           "balance": -150
         },
         {
+          "timestamp": "2026-12-15T18:34:50.057Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": -135
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 449,
           "reason": "Tenure points",
-          "balance": 299
+          "balance": 314
         }
       ]
     },
@@ -8248,26 +8254,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-09-21",
-      "points_total": 1675,
+      "points_total": 1690,
       "points_spent": 1200,
-      "points_available": 475,
+      "points_available": 490,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 325,
+        "missing_points": 310,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-04T15:43:59.560Z",
-          "delta": 20,
-          "reason": "Thank you for participating in PVM Map Sweep event.",
-          "balance": -65
-        },
         {
           "timestamp": "2026-08-06T05:13:32.203Z",
           "delta": 15,
@@ -8413,10 +8413,16 @@
           "balance": 25
         },
         {
+          "timestamp": "2026-12-15T18:34:50.056Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": 40
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 450,
           "reason": "Tenure points",
-          "balance": 475
+          "balance": 490
         }
       ]
     },
@@ -8426,26 +8432,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-09-21",
-      "points_total": 1675,
+      "points_total": 1690,
       "points_spent": 1200,
-      "points_available": 475,
+      "points_available": 490,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 325,
+        "missing_points": 310,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-04T15:43:59.560Z",
-          "delta": 20,
-          "reason": "Thank you for participating in PVM Map Sweep event.",
-          "balance": -65
-        },
         {
           "timestamp": "2026-08-06T05:13:32.203Z",
           "delta": 15,
@@ -8591,10 +8591,16 @@
           "balance": 25
         },
         {
+          "timestamp": "2026-12-15T18:34:50.056Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": 40
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 450,
           "reason": "Tenure points",
-          "balance": 475
+          "balance": 490
         }
       ]
     },
@@ -10654,26 +10660,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-03",
-      "points_total": 2358,
+      "points_total": 2373,
       "points_spent": 2010,
-      "points_available": 348,
+      "points_available": 363,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 652,
+        "missing_points": 637,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-07T02:01:30.466Z",
-          "delta": 60,
-          "reason": "Bounty: Crafting SOTW - Elite",
-          "balance": -70
-        },
         {
           "timestamp": "2026-09-09T19:40:59.113Z",
           "delta": 15,
@@ -10819,10 +10819,16 @@
           "balance": -120
         },
         {
+          "timestamp": "2026-12-15T18:34:50.057Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": -105
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 468,
           "reason": "Tenure points",
-          "balance": 348
+          "balance": 363
         }
       ]
     },
@@ -17754,26 +17760,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-03",
-      "points_total": 2358,
+      "points_total": 2373,
       "points_spent": 2010,
-      "points_available": 348,
+      "points_available": 363,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 652,
+        "missing_points": 637,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-09-07T02:01:30.466Z",
-          "delta": 60,
-          "reason": "Bounty: Crafting SOTW - Elite",
-          "balance": -70
-        },
         {
           "timestamp": "2026-09-09T19:40:59.113Z",
           "delta": 15,
@@ -17919,10 +17919,16 @@
           "balance": -120
         },
         {
+          "timestamp": "2026-12-15T18:34:50.057Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": -105
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 468,
           "reason": "Tenure points",
-          "balance": 348
+          "balance": 363
         }
       ]
     },
@@ -19882,16 +19888,16 @@
       "bot_rank": "Diamond",
       "progression_rank": "Diamond",
       "join_date": "2025-09-22",
-      "points_total": 1009,
+      "points_total": 1024,
       "points_spent": 710,
-      "points_available": 299,
+      "points_available": 314,
       "months_in_clan": 14,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
-        "missing_points": 201,
+        "missing_points": 186,
         "missing_months": 0,
         "can_claim": false
       },
@@ -20017,10 +20023,16 @@
           "balance": -150
         },
         {
+          "timestamp": "2026-12-15T18:34:50.057Z",
+          "delta": 15,
+          "reason": "fff participation november",
+          "balance": -135
+        },
+        {
           "timestamp": "2026-12-15T00:42:52.276Z",
           "delta": 449,
           "reason": "Tenure points",
-          "balance": 299
+          "balance": 314
         }
       ]
     },
