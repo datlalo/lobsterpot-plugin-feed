@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T16:30:33.598Z",
+  "generated_at": "2026-12-17T16:33:36.491Z",
   "broadcasts": [],
   "events": [
     {
@@ -22770,26 +22770,21 @@
     {
       "rsn": "Syraaa",
       "rsn_key": "syraaa",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-11-07",
       "points_total": 135,
-      "points_spent": 0,
-      "points_available": 135,
+      "points_spent": 100,
+      "points_available": 35,
       "months_in_clan": 1,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-17T14:53:58.336Z"
+        "missing_points": 165,
+        "missing_months": 1,
+        "can_claim": false
       },
       "points_history": [
         {
@@ -22805,10 +22800,16 @@
           "balance": 95
         },
         {
+          "timestamp": "2026-12-17T16:30:46.332Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -5
+        },
+        {
           "timestamp": "2026-12-17T00:42:55.270Z",
           "delta": 40,
           "reason": "Tenure points",
-          "balance": 135
+          "balance": 35
         }
       ],
       "pending_bounties": [
