@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T16:33:36.491Z",
+  "generated_at": "2026-12-17T20:06:03.585Z",
   "broadcasts": [],
   "events": [
     {
@@ -22773,16 +22773,16 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-11-07",
-      "points_total": 135,
+      "points_total": 165,
       "points_spent": 100,
-      "points_available": 35,
+      "points_available": 65,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
         "min_months": 2,
         "requirements": null,
-        "missing_points": 165,
+        "missing_points": 135,
         "missing_months": 1,
         "can_claim": false
       },
@@ -22806,10 +22806,16 @@
           "balance": -5
         },
         {
+          "timestamp": "2026-12-17T20:06:02.077Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 25
+        },
+        {
           "timestamp": "2026-12-17T00:42:55.270Z",
           "delta": 40,
           "reason": "Tenure points",
-          "balance": 35
+          "balance": 65
         }
       ],
       "pending_bounties": [
@@ -22830,7 +22836,7 @@
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-17T14:53:22.184Z"
         }
