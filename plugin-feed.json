@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T09:42:13.406Z",
+  "generated_at": "2026-12-17T14:53:23.697Z",
   "broadcasts": [],
   "events": [
     {
@@ -22790,6 +22790,13 @@
           "status": "approved",
           "reason": null,
           "created_at": "2026-12-16T17:25:53.879Z"
+        },
+        {
+          "bounty_id": "96",
+          "name": "God Wars Dungeon BOTW - Medium",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-17T14:53:22.184Z"
         }
       ]
     },
