@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T16:02:32.956Z",
+  "generated_at": "2026-12-17T16:11:44.583Z",
   "broadcasts": [],
   "events": [
     {
@@ -12275,16 +12275,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-04-03 11:00:04.345627+00",
-      "points_total": 468,
+      "points_total": 543,
       "points_spent": 300,
-      "points_available": 168,
+      "points_available": 243,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 132,
+        "missing_points": 57,
         "missing_months": 0,
         "can_claim": false
       },
@@ -12356,17 +12356,23 @@
           "balance": -90
         },
         {
+          "timestamp": "2026-12-17T16:11:43.074Z",
+          "delta": 75,
+          "reason": "Bounty: God Wars Dungeon BOTW - Master",
+          "balance": -15
+        },
+        {
           "timestamp": "2026-12-17T00:42:55.270Z",
           "delta": 258,
           "reason": "Tenure points",
-          "balance": 168
+          "balance": 243
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "99",
           "name": "God Wars Dungeon BOTW - Master",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-17T16:02:31.444Z"
         }
@@ -21242,16 +21248,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-04-03 11:00:04.345627+00",
-      "points_total": 468,
+      "points_total": 543,
       "points_spent": 300,
-      "points_available": 168,
+      "points_available": 243,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 132,
+        "missing_points": 57,
         "missing_months": 0,
         "can_claim": false
       },
@@ -21323,17 +21329,23 @@
           "balance": -90
         },
         {
+          "timestamp": "2026-12-17T16:11:43.074Z",
+          "delta": 75,
+          "reason": "Bounty: God Wars Dungeon BOTW - Master",
+          "balance": -15
+        },
+        {
           "timestamp": "2026-12-17T00:42:55.270Z",
           "delta": 258,
           "reason": "Tenure points",
-          "balance": 168
+          "balance": 243
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "99",
           "name": "God Wars Dungeon BOTW - Master",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-17T16:02:31.444Z"
         }
