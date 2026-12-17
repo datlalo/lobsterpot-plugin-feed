@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T20:15:06.678Z",
+  "generated_at": "2026-12-17T20:18:09.503Z",
   "broadcasts": [],
   "events": [
     {
@@ -17641,14 +17641,180 @@
     {
       "rsn": "Particle_Pat",
       "rsn_key": "particlepat",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-17",
-      "points_total": 0,
-      "points_spent": 0,
-      "points_available": 0,
-      "months_in_clan": 0,
-      "next_rank": null
+      "bot_rank": "Onyx",
+      "progression_rank": "Onyx",
+      "join_date": "2025-09-12",
+      "points_total": 2751,
+      "points_spent": 2070,
+      "points_available": 681,
+      "months_in_clan": 15,
+      "next_rank": {
+        "name": "Zenyte",
+        "point_cost": 1000,
+        "min_months": 16,
+        "requirements": null,
+        "missing_points": 319,
+        "missing_months": 1,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-08-04T00:20:41.409Z",
+          "delta": 75,
+          "reason": "2nd place in PVM Map Sweep",
+          "balance": 445
+        },
+        {
+          "timestamp": "2026-08-04T15:43:59.536Z",
+          "delta": 20,
+          "reason": "Thank you for participating in PVM Map Sweep event.",
+          "balance": 465
+        },
+        {
+          "timestamp": "2026-08-08T21:36:22.580Z",
+          "delta": 15,
+          "reason": "Bounty: Fishing SOTW - Easy",
+          "balance": 480
+        },
+        {
+          "timestamp": "2026-08-10T12:07:17.381Z",
+          "delta": 30,
+          "reason": "Bounty: Fishing SOTW - Medium",
+          "balance": 510
+        },
+        {
+          "timestamp": "2026-08-22T18:13:14.307Z",
+          "delta": 15,
+          "reason": "Bounty: Vardorvis BOTW - Easy",
+          "balance": 525
+        },
+        {
+          "timestamp": "2026-08-23T16:39:08.576Z",
+          "delta": 5,
+          "reason": "Sarachnis Sunday 50KC",
+          "balance": 530
+        },
+        {
+          "timestamp": "2026-08-26T08:43:55.839Z",
+          "delta": 30,
+          "reason": "Bounty: Vardorvis BOTW - Medium",
+          "balance": 560
+        },
+        {
+          "timestamp": "2026-09-04T13:14:26.896Z",
+          "delta": 30,
+          "reason": "Bounty: Crafting SOTW - Medium",
+          "balance": 590
+        },
+        {
+          "timestamp": "2026-09-04T13:14:34.415Z",
+          "delta": 15,
+          "reason": "Bounty: Crafting SOTW - Easy",
+          "balance": 605
+        },
+        {
+          "timestamp": "2026-09-04T13:14:36.836Z",
+          "delta": 45,
+          "reason": "Bounty: Crafting SOTW - Hard",
+          "balance": 650
+        },
+        {
+          "timestamp": "2026-09-04T13:14:38.915Z",
+          "delta": 60,
+          "reason": "Bounty: Crafting SOTW - Elite",
+          "balance": 710
+        },
+        {
+          "timestamp": "2026-09-09T11:32:24.457Z",
+          "delta": 20,
+          "reason": "Crafting - Skill of the Week — 3rd place",
+          "balance": 730
+        },
+        {
+          "timestamp": "2026-09-09T19:40:26.382Z",
+          "delta": 30,
+          "reason": "crafting sotw 3rd place",
+          "balance": 760
+        },
+        {
+          "timestamp": "2026-09-12T16:20:45.413Z",
+          "delta": -800,
+          "reason": "Rank upgrade: Onyx",
+          "balance": -40
+        },
+        {
+          "timestamp": "2026-09-14T16:53:19.053Z",
+          "delta": -20,
+          "reason": "crafting sotw reverting double points",
+          "balance": -60
+        },
+        {
+          "timestamp": "2026-09-14T23:56:10.134Z",
+          "delta": 50,
+          "reason": "Saradomin Mid rng",
+          "balance": -10
+        },
+        {
+          "timestamp": "2026-09-15T02:44:10.682Z",
+          "delta": 10,
+          "reason": "Held 1 tile",
+          "balance": 0
+        },
+        {
+          "timestamp": "2026-09-17T03:50:18.892Z",
+          "delta": 45,
+          "reason": "Bounty: Mad Angel BOTW - Hard",
+          "balance": 45
+        },
+        {
+          "timestamp": "2026-09-17T03:50:49.901Z",
+          "delta": 30,
+          "reason": "Bounty: Mad Angel BOTW - Medium",
+          "balance": 75
+        },
+        {
+          "timestamp": "2026-09-19T14:07:53.118Z",
+          "delta": 15,
+          "reason": "Bounty: Mad Angel BOTW - Easy",
+          "balance": 90
+        },
+        {
+          "timestamp": "2026-10-26T17:45:29.169Z",
+          "delta": 45,
+          "reason": "Bounty: Cooking SOTW - Hard",
+          "balance": 135
+        },
+        {
+          "timestamp": "2026-11-05T09:10:54.719Z",
+          "delta": 30,
+          "reason": "Bounty: Hunter SOTW - Medium",
+          "balance": 165
+        },
+        {
+          "timestamp": "2026-11-20T22:29:42.142Z",
+          "delta": 5,
+          "reason": "Bounty: Royal TItans BOTW - Beginner",
+          "balance": 170
+        },
+        {
+          "timestamp": "2026-11-20T22:29:50.237Z",
+          "delta": 30,
+          "reason": "Bounty: Royal Titans BOTW - Medium",
+          "balance": 200
+        },
+        {
+          "timestamp": "2026-12-13T16:37:08.356Z",
+          "delta": 20,
+          "reason": "100kc Zulrah Zunday",
+          "balance": 220
+        },
+        {
+          "timestamp": "2026-12-17T00:42:55.270Z",
+          "delta": 461,
+          "reason": "Tenure points",
+          "balance": 681
+        }
+      ]
     },
     {
       "rsn": "PartyPat",
@@ -23841,14 +24007,30 @@
     {
       "rsn": "TuneOfIron",
       "rsn_key": "tuneofiron",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-17",
-      "points_total": 0,
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-09-01",
+      "points_total": 107,
       "points_spent": 0,
-      "points_available": 0,
-      "months_in_clan": 0,
-      "next_rank": null
+      "points_available": 107,
+      "months_in_clan": 3,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 0,
+        "missing_months": 0,
+        "can_claim": true
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-12-17T00:42:55.270Z",
+          "delta": 107,
+          "reason": "Tenure points",
+          "balance": 107
+        }
+      ]
     },
     {
       "rsn": "turntuptrav",
