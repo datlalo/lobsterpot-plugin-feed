@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T08:44:45.115Z",
+  "generated_at": "2026-12-17T09:39:10.426Z",
   "broadcasts": [],
   "events": [
     {
@@ -22737,32 +22737,38 @@
       "bot_rank": "Gnome",
       "progression_rank": "Gnome",
       "join_date": "2026-11-07",
-      "points_total": 40,
+      "points_total": 85,
       "points_spent": 0,
-      "points_available": 40,
+      "points_available": 85,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
-        "missing_points": 60,
+        "missing_points": 15,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
         {
+          "timestamp": "2026-12-17T09:39:08.901Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 45
+        },
+        {
           "timestamp": "2026-12-17T00:42:55.270Z",
           "delta": 40,
           "reason": "Tenure points",
-          "balance": 40
+          "balance": 85
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-16T12:30:22.635Z"
         },
