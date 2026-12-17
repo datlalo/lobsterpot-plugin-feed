@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T20:06:03.585Z",
+  "generated_at": "2026-12-17T20:13:02.957Z",
   "broadcasts": [],
   "events": [
     {
@@ -352,6 +352,130 @@
           "delta": 340,
           "reason": "Tenure points",
           "balance": 150
+        }
+      ]
+    },
+    {
+      "rsn": "4f",
+      "rsn_key": "4f",
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
+      "join_date": "2025-11-26",
+      "points_total": 999,
+      "points_spent": 900,
+      "points_available": 99,
+      "months_in_clan": 12,
+      "next_rank": {
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
+        "requirements": null,
+        "missing_points": 401,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-01-13T00:07:08.503Z",
+          "delta": 30,
+          "reason": "Discord adjustment",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-01-31T12:49:37.772Z",
+          "delta": 250,
+          "reason": "Discord adjustment",
+          "balance": 280
+        },
+        {
+          "timestamp": "2026-02-04T07:48:10.444Z",
+          "delta": -200,
+          "reason": "Rank upgraded to: Emerald",
+          "balance": 80
+        },
+        {
+          "timestamp": "2026-04-11T19:10:36.187Z",
+          "delta": 30,
+          "reason": "Bounty reward: Medium Tier - Giant Mole",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-04-11T19:10:37.252Z",
+          "delta": 15,
+          "reason": "Bounty reward: Easy Tier - Giant Mole",
+          "balance": 125
+        },
+        {
+          "timestamp": "2026-04-14T19:59:39.768Z",
+          "delta": 5,
+          "reason": "Discord adjustment",
+          "balance": 130
+        },
+        {
+          "timestamp": "2026-07-03T05:57:55.207Z",
+          "delta": 118,
+          "reason": "Slayer",
+          "balance": 248
+        },
+        {
+          "timestamp": "2026-07-17T06:32:38.850Z",
+          "delta": 75,
+          "reason": "Bounty: Duke Sucellus - Master",
+          "balance": 323
+        },
+        {
+          "timestamp": "2026-08-09T16:55:33.561Z",
+          "delta": 10,
+          "reason": "100kc scurrius sunday",
+          "balance": 333
+        },
+        {
+          "timestamp": "2026-08-20T13:19:08.858Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": 33
+        },
+        {
+          "timestamp": "2026-09-14T23:57:46.049Z",
+          "delta": 25,
+          "reason": "Guthix too lucky",
+          "balance": 58
+        },
+        {
+          "timestamp": "2026-09-15T02:44:10.684Z",
+          "delta": 10,
+          "reason": "Held 1 tile",
+          "balance": 68
+        },
+        {
+          "timestamp": "2026-10-10T20:35:25.559Z",
+          "delta": 15,
+          "reason": "Halloween Fashionscape participation",
+          "balance": 83
+        },
+        {
+          "timestamp": "2026-10-12T14:08:27.901Z",
+          "delta": 10,
+          "reason": "100kc Amoxliatl Sunday",
+          "balance": 93
+        },
+        {
+          "timestamp": "2026-10-18T11:26:28.508Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -307
+        },
+        {
+          "timestamp": "2026-12-13T16:34:37.898Z",
+          "delta": 20,
+          "reason": "100kc Zulrah Zunday",
+          "balance": -287
+        },
+        {
+          "timestamp": "2026-12-17T00:42:55.270Z",
+          "delta": 386,
+          "reason": "Tenure points",
+          "balance": 99
         }
       ]
     },
@@ -5245,58 +5369,6 @@
           "delta": 39,
           "reason": "Tenure points",
           "balance": 39
-        }
-      ]
-    },
-    {
-      "rsn": "Cooking99IRL",
-      "rsn_key": "cooking99irl",
-      "bot_rank": "Diamond",
-      "progression_rank": "Diamond",
-      "join_date": "2025-09-09",
-      "points_total": 752,
-      "points_spent": 700,
-      "points_available": 52,
-      "months_in_clan": 15,
-      "next_rank": {
-        "name": "Dragonstone",
-        "point_cost": 500,
-        "min_months": 8,
-        "requirements": null,
-        "missing_points": 448,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-07-03T05:57:55.206Z",
-          "delta": 118,
-          "reason": "Slayer",
-          "balance": 268
-        },
-        {
-          "timestamp": "2026-07-07T15:22:46.498Z",
-          "delta": -300,
-          "reason": "Rank upgrade: Ruby",
-          "balance": -32
-        },
-        {
-          "timestamp": "2026-08-04T00:17:54.186Z",
-          "delta": 20,
-          "reason": "Thank you for participating in PVM Map Sweep event.",
-          "balance": -12
-        },
-        {
-          "timestamp": "2026-11-08T18:41:56.377Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": -412
-        },
-        {
-          "timestamp": "2026-12-17T00:42:55.270Z",
-          "delta": 464,
-          "reason": "Tenure points",
-          "balance": 52
         }
       ]
     },
@@ -15393,130 +15465,6 @@
       ]
     },
     {
-      "rsn": "Mini Soda",
-      "rsn_key": "minisoda",
-      "bot_rank": "Diamond",
-      "progression_rank": "Diamond",
-      "join_date": "2025-11-26",
-      "points_total": 999,
-      "points_spent": 900,
-      "points_available": 99,
-      "months_in_clan": 12,
-      "next_rank": {
-        "name": "Dragonstone",
-        "point_cost": 500,
-        "min_months": 8,
-        "requirements": null,
-        "missing_points": 401,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-01-13T00:07:08.503Z",
-          "delta": 30,
-          "reason": "Discord adjustment",
-          "balance": 30
-        },
-        {
-          "timestamp": "2026-01-31T12:49:37.772Z",
-          "delta": 250,
-          "reason": "Discord adjustment",
-          "balance": 280
-        },
-        {
-          "timestamp": "2026-02-04T07:48:10.444Z",
-          "delta": -200,
-          "reason": "Rank upgraded to: Emerald",
-          "balance": 80
-        },
-        {
-          "timestamp": "2026-04-11T19:10:36.187Z",
-          "delta": 30,
-          "reason": "Bounty reward: Medium Tier - Giant Mole",
-          "balance": 110
-        },
-        {
-          "timestamp": "2026-04-11T19:10:37.252Z",
-          "delta": 15,
-          "reason": "Bounty reward: Easy Tier - Giant Mole",
-          "balance": 125
-        },
-        {
-          "timestamp": "2026-04-14T19:59:39.768Z",
-          "delta": 5,
-          "reason": "Discord adjustment",
-          "balance": 130
-        },
-        {
-          "timestamp": "2026-07-03T05:57:55.207Z",
-          "delta": 118,
-          "reason": "Slayer",
-          "balance": 248
-        },
-        {
-          "timestamp": "2026-07-17T06:32:38.850Z",
-          "delta": 75,
-          "reason": "Bounty: Duke Sucellus - Master",
-          "balance": 323
-        },
-        {
-          "timestamp": "2026-08-09T16:55:33.561Z",
-          "delta": 10,
-          "reason": "100kc scurrius sunday",
-          "balance": 333
-        },
-        {
-          "timestamp": "2026-08-20T13:19:08.858Z",
-          "delta": -300,
-          "reason": "Rank upgrade: Ruby",
-          "balance": 33
-        },
-        {
-          "timestamp": "2026-09-14T23:57:46.049Z",
-          "delta": 25,
-          "reason": "Guthix too lucky",
-          "balance": 58
-        },
-        {
-          "timestamp": "2026-09-15T02:44:10.684Z",
-          "delta": 10,
-          "reason": "Held 1 tile",
-          "balance": 68
-        },
-        {
-          "timestamp": "2026-10-10T20:35:25.559Z",
-          "delta": 15,
-          "reason": "Halloween Fashionscape participation",
-          "balance": 83
-        },
-        {
-          "timestamp": "2026-10-12T14:08:27.901Z",
-          "delta": 10,
-          "reason": "100kc Amoxliatl Sunday",
-          "balance": 93
-        },
-        {
-          "timestamp": "2026-10-18T11:26:28.508Z",
-          "delta": -400,
-          "reason": "Rank upgrade: Diamond",
-          "balance": -307
-        },
-        {
-          "timestamp": "2026-12-13T16:34:37.898Z",
-          "delta": 20,
-          "reason": "100kc Zulrah Zunday",
-          "balance": -287
-        },
-        {
-          "timestamp": "2026-12-17T00:42:55.270Z",
-          "delta": 386,
-          "reason": "Tenure points",
-          "balance": 99
-        }
-      ]
-    },
-    {
       "rsn": "misalongtime",
       "rsn_key": "misalongtime",
       "bot_rank": "Ruby",
@@ -15879,6 +15827,26 @@
           "balance": 206
         }
       ]
+    },
+    {
+      "rsn": "MrBic",
+      "rsn_key": "mrbic",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-17",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "MrPancakers",
@@ -17669,6 +17637,18 @@
           "balance": 151
         }
       ]
+    },
+    {
+      "rsn": "Particle_Pat",
+      "rsn_key": "particlepat",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-17",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
     },
     {
       "rsn": "PartyPat",
@@ -23857,6 +23837,18 @@
           "balance": 107
         }
       ]
+    },
+    {
+      "rsn": "TuneOfIron",
+      "rsn_key": "tuneofiron",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-17",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
     },
     {
       "rsn": "turntuptrav",
