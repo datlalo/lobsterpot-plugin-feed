@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T22:18:01.023Z",
+  "generated_at": "2026-12-18T23:36:19.060Z",
   "broadcasts": [],
   "events": [
     {
@@ -1551,7 +1551,7 @@
       "points_total": 468,
       "points_spent": 200,
       "points_available": 268,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -1651,7 +1651,7 @@
       "points_total": 468,
       "points_spent": 200,
       "points_available": 268,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -2677,7 +2677,7 @@
       "points_total": 152,
       "points_spent": 0,
       "points_available": 152,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -5251,7 +5251,7 @@
       "points_total": 213,
       "points_spent": 100,
       "points_available": 113,
-      "months_in_clan": 6,
+      "months_in_clan": 7,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -5613,7 +5613,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -9192,7 +9192,7 @@
       "points_total": 152,
       "points_spent": 0,
       "points_available": 152,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -13591,7 +13591,7 @@
       "points_total": 201,
       "points_spent": 0,
       "points_available": 201,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -15198,7 +15198,7 @@
       "points_total": 425,
       "points_spent": 0,
       "points_available": 425,
-      "months_in_clan": 13,
+      "months_in_clan": 14,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -17142,7 +17142,7 @@
       "points_total": 90,
       "points_spent": 0,
       "points_available": 90,
-      "months_in_clan": 2,
+      "months_in_clan": 3,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -22858,7 +22858,7 @@
       "points_total": 555,
       "points_spent": 500,
       "points_available": 55,
-      "months_in_clan": 13,
+      "months_in_clan": 14,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -24153,7 +24153,7 @@
       "points_total": 455,
       "points_spent": 0,
       "points_available": 455,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -25001,6 +25001,15 @@
           "delta": 166,
           "reason": "Tenure points",
           "balance": 196
+        }
+      ],
+      "pending_bounties": [
+        {
+          "bounty_id": "95",
+          "name": "God Wars Dungeon BOTW - Easy",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-18T23:36:17.542Z"
         }
       ]
     },
