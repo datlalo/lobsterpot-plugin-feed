@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T22:14:57.798Z",
+  "generated_at": "2026-12-18T22:18:01.023Z",
   "broadcasts": [],
   "events": [
     {
@@ -11061,9 +11061,9 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-10-16",
-      "points_total": 678,
+      "points_total": 728,
       "points_spent": 300,
-      "points_available": 378,
+      "points_available": 428,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Ruby",
@@ -11196,10 +11196,16 @@
           "balance": 315
         },
         {
+          "timestamp": "2026-12-18T22:15:36.854Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 365
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 63,
           "reason": "Tenure points",
-          "balance": 378
+          "balance": 428
         }
       ],
       "pending_bounties": [
@@ -11213,7 +11219,7 @@
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T07:38:08.095Z"
         },
@@ -12404,18 +12410,18 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-04-03 11:00:04.345627+00",
-      "points_total": 544,
+      "points_total": 669,
       "points_spent": 300,
-      "points_available": 244,
+      "points_available": 369,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 56,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
         {
@@ -12491,10 +12497,28 @@
           "balance": -15
         },
         {
+          "timestamp": "2026-12-18T22:15:07.725Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-12-18T22:15:40.118Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 80
+        },
+        {
+          "timestamp": "2026-12-18T22:15:47.357Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 110
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 259,
           "reason": "Tenure points",
-          "balance": 244
+          "balance": 369
         }
       ],
       "pending_bounties": [
@@ -12508,21 +12532,21 @@
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:07:59.031Z"
         },
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:07:59.032Z"
         },
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:12:17.642Z"
         }
@@ -17759,26 +17783,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2752,
+      "points_total": 2797,
       "points_spent": 2070,
-      "points_available": 682,
+      "points_available": 727,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 318,
+        "missing_points": 273,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-04T00:20:41.409Z",
-          "delta": 75,
-          "reason": "2nd place in PVM Map Sweep",
-          "balance": 445
-        },
         {
           "timestamp": "2026-08-04T15:43:59.536Z",
           "delta": 20,
@@ -17924,17 +17942,23 @@
           "balance": 220
         },
         {
+          "timestamp": "2026-12-18T22:16:11.441Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 265
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 462,
           "reason": "Tenure points",
-          "balance": 682
+          "balance": 727
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T06:06:44.810Z"
         }
@@ -17946,26 +17970,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2752,
+      "points_total": 2797,
       "points_spent": 2070,
-      "points_available": 682,
+      "points_available": 727,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 318,
+        "missing_points": 273,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-04T00:20:41.409Z",
-          "delta": 75,
-          "reason": "2nd place in PVM Map Sweep",
-          "balance": 445
-        },
         {
           "timestamp": "2026-08-04T15:43:59.536Z",
           "delta": 20,
@@ -18111,17 +18129,23 @@
           "balance": 220
         },
         {
+          "timestamp": "2026-12-18T22:16:11.441Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 265
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 462,
           "reason": "Tenure points",
-          "balance": 682
+          "balance": 727
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T06:06:44.810Z"
         }
@@ -21527,18 +21551,18 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-04-03 11:00:04.345627+00",
-      "points_total": 544,
+      "points_total": 669,
       "points_spent": 300,
-      "points_available": 244,
+      "points_available": 369,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 56,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
         {
@@ -21614,10 +21638,28 @@
           "balance": -15
         },
         {
+          "timestamp": "2026-12-18T22:15:07.725Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-12-18T22:15:40.118Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 80
+        },
+        {
+          "timestamp": "2026-12-18T22:15:47.357Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 110
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 259,
           "reason": "Tenure points",
-          "balance": 244
+          "balance": 369
         }
       ],
       "pending_bounties": [
@@ -21631,21 +21673,21 @@
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:07:59.031Z"
         },
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:07:59.032Z"
         },
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T12:12:17.642Z"
         }
