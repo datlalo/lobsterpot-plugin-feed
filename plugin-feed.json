@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T22:10:03.700Z",
+  "generated_at": "2026-12-18T22:14:57.798Z",
   "broadcasts": [],
   "events": [
     {
@@ -11061,9 +11061,9 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-10-16",
-      "points_total": 618,
+      "points_total": 678,
       "points_spent": 300,
-      "points_available": 318,
+      "points_available": 378,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Ruby",
@@ -11190,10 +11190,16 @@
           "balance": 255
         },
         {
+          "timestamp": "2026-12-18T22:14:56.285Z",
+          "delta": 60,
+          "reason": "Bounty: God Wars Dungeon BOTW - Elite",
+          "balance": 315
+        },
+        {
           "timestamp": "2026-12-18T00:30:47.692Z",
           "delta": 63,
           "reason": "Tenure points",
-          "balance": 318
+          "balance": 378
         }
       ],
       "pending_bounties": [
@@ -11214,7 +11220,7 @@
         {
           "bounty_id": "98",
           "name": "God Wars Dungeon BOTW - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T16:17:47.144Z"
         }
