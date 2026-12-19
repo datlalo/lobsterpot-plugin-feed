@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T18:53:37.258Z",
+  "generated_at": "2026-12-19T20:01:03.564Z",
   "broadcasts": [],
   "events": [
     {
@@ -8236,6 +8236,18 @@
       ]
     },
     {
+      "rsn": "fart girly",
+      "rsn_key": "fartgirly",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "feelmygame",
       "rsn_key": "feelmygame",
       "bot_rank": "Gnome",
@@ -13355,6 +13367,18 @@
           "balance": 62
         }
       ]
+    },
+    {
+      "rsn": "Jmall1026",
+      "rsn_key": "jmall1026",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
     },
     {
       "rsn": "JoeyStuart",
