@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:45:56.044Z",
+  "generated_at": "2026-12-19T18:30:59.185Z",
   "broadcasts": [],
   "events": [
     {
@@ -24296,6 +24296,40 @@
       ]
     },
     {
+      "rsn": "TranceMan63",
+      "rsn_key": "tranceman63",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
+      "join_date": "2026-07-10",
+      "points_total": 162,
+      "points_spent": 100,
+      "points_available": 62,
+      "months_in_clan": 5,
+      "next_rank": {
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
+        "requirements": null,
+        "missing_points": 138,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-10-29T07:57:31.665Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -100
+        },
+        {
+          "timestamp": "2026-12-19T00:30:49.174Z",
+          "delta": 162,
+          "reason": "Tenure points",
+          "balance": 62
+        }
+      ]
+    },
+    {
       "rsn": "treegoblikon",
       "rsn_key": "treegoblikon",
       "bot_rank": "Gnome",
@@ -26027,40 +26061,6 @@
           "delta": 304,
           "reason": "Tenure points",
           "balance": 324
-        }
-      ]
-    },
-    {
-      "rsn": "Wilhoh",
-      "rsn_key": "wilhoh",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-07-10",
-      "points_total": 162,
-      "points_spent": 100,
-      "points_available": 62,
-      "months_in_clan": 5,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 138,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-10-29T07:57:31.665Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -100
-        },
-        {
-          "timestamp": "2026-12-19T00:30:49.174Z",
-          "delta": 162,
-          "reason": "Tenure points",
-          "balance": 62
         }
       ]
     },
