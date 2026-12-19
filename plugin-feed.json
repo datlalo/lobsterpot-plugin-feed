@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T16:52:48.245Z",
+  "generated_at": "2026-12-19T17:45:56.044Z",
   "broadcasts": [],
   "events": [
     {
@@ -4966,6 +4966,52 @@
           "delta": 377,
           "reason": "Tenure points",
           "balance": 192
+        }
+      ]
+    },
+    {
+      "rsn": "CapeCodCarl",
+      "rsn_key": "capecodcarl",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
+      "join_date": "2026-06-07",
+      "points_total": 275,
+      "points_spent": 100,
+      "points_available": 175,
+      "months_in_clan": 6,
+      "next_rank": {
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
+        "requirements": null,
+        "missing_points": 25,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-09-14T23:54:36.390Z",
+          "delta": 75,
+          "reason": "Zammy bad rng",
+          "balance": 75
+        },
+        {
+          "timestamp": "2026-09-15T10:30:03.246Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -25
+        },
+        {
+          "timestamp": "2026-10-12T14:07:52.326Z",
+          "delta": 5,
+          "reason": "50 KC Amoxliatl Sunday",
+          "balance": -20
+        },
+        {
+          "timestamp": "2026-12-19T00:30:49.174Z",
+          "delta": 195,
+          "reason": "Tenure points",
+          "balance": 175
         }
       ]
     },
@@ -15141,52 +15187,6 @@
           "delta": 197,
           "reason": "Tenure points",
           "balance": 197
-        }
-      ]
-    },
-    {
-      "rsn": "Maestr0",
-      "rsn_key": "maestr0",
-      "bot_rank": "Sapphire",
-      "progression_rank": "Sapphire",
-      "join_date": "2026-06-07",
-      "points_total": 275,
-      "points_spent": 100,
-      "points_available": 175,
-      "months_in_clan": 6,
-      "next_rank": {
-        "name": "Emerald",
-        "point_cost": 200,
-        "min_months": 2,
-        "requirements": null,
-        "missing_points": 25,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-09-14T23:54:36.390Z",
-          "delta": 75,
-          "reason": "Zammy bad rng",
-          "balance": 75
-        },
-        {
-          "timestamp": "2026-09-15T10:30:03.246Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": -25
-        },
-        {
-          "timestamp": "2026-10-12T14:07:52.326Z",
-          "delta": 5,
-          "reason": "50 KC Amoxliatl Sunday",
-          "balance": -20
-        },
-        {
-          "timestamp": "2026-12-19T00:30:49.174Z",
-          "delta": 195,
-          "reason": "Tenure points",
-          "balance": 175
         }
       ]
     },
