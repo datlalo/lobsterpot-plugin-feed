@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T09:58:56.543Z",
+  "generated_at": "2026-12-19T10:01:59.369Z",
   "broadcasts": [],
   "events": [
     {
@@ -9402,6 +9402,18 @@
           "balance": 777
         }
       ]
+    },
+    {
+      "rsn": "Foam Depot",
+      "rsn_key": "foamdepot",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
     },
     {
       "rsn": "Foamylord",
@@ -20258,6 +20270,18 @@
       ]
     },
     {
+      "rsn": "Richison",
+      "rsn_key": "richison",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "Riv Incaru",
       "rsn_key": "rivincaru",
       "bot_rank": "Sapphire",
@@ -25652,6 +25676,26 @@
       ]
     },
     {
+      "rsn": "waluigisdad",
+      "rsn_key": "waluigisdad",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "WeebWorld",
       "rsn_key": "weebworld",
       "bot_rank": "Gnome",
@@ -26424,6 +26468,26 @@
           "balance": 334
         }
       ]
+    },
+    {
+      "rsn": "Wvbb",
+      "rsn_key": "wvbb",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-19",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "Xesata",
