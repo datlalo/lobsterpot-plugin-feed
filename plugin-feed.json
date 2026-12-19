@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T09:55:53.732Z",
+  "generated_at": "2026-12-19T09:58:56.543Z",
   "broadcasts": [],
   "events": [
     {
@@ -472,7 +472,7 @@
           "balance": -287
         },
         {
-          "timestamp": "2026-12-19T00:30:49.174Z",
+          "timestamp": "2026-12-19T09:55:55.621Z",
           "delta": 388,
           "reason": "Tenure points",
           "balance": 101
@@ -957,26 +957,20 @@
       "bot_rank": "Dragonstone",
       "progression_rank": "Dragonstone",
       "join_date": "2025-11-24",
-      "points_total": 2065,
+      "points_total": 2115,
       "points_spent": 1400,
-      "points_available": 665,
+      "points_available": 715,
       "months_in_clan": 12,
       "next_rank": {
         "name": "Onyx",
         "point_cost": 800,
         "min_months": 12,
         "requirements": null,
-        "missing_points": 135,
+        "missing_points": 85,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-03-06T19:15:15.781Z",
-          "delta": 75,
-          "reason": "Bounty reward: Master Tier Bounty - Zulrah",
-          "balance": 440
-        },
         {
           "timestamp": "2026-03-09T07:53:44.943Z",
           "delta": 50,
@@ -1122,10 +1116,16 @@
           "balance": 275
         },
         {
+          "timestamp": "2026-12-19T09:57:12.863Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 325
+        },
+        {
           "timestamp": "2026-12-19T00:30:49.174Z",
           "delta": 390,
           "reason": "Tenure points",
-          "balance": 665
+          "balance": 715
         }
       ],
       "pending_bounties": [
@@ -1139,7 +1139,7 @@
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-19T05:20:17.391Z"
         }
@@ -5385,16 +5385,16 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-10-09",
-      "points_total": 446,
+      "points_total": 491,
       "points_spent": 300,
-      "points_available": 146,
+      "points_available": 191,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 154,
+        "missing_points": 109,
         "missing_months": 1,
         "can_claim": false
       },
@@ -5490,17 +5490,23 @@
           "balance": 75
         },
         {
+          "timestamp": "2026-12-19T09:57:00.985Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 120
+        },
+        {
           "timestamp": "2026-12-19T00:30:49.174Z",
           "delta": 71,
           "reason": "Tenure points",
-          "balance": 146
+          "balance": 191
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-19T01:05:46.394Z"
         }
@@ -8200,16 +8206,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 826,
+      "points_total": 876,
       "points_spent": 600,
-      "points_available": 226,
+      "points_available": 276,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 174,
+        "missing_points": 124,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8347,17 +8353,23 @@
           "balance": -25
         },
         {
+          "timestamp": "2026-12-19T09:56:34.981Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 25
+        },
+        {
           "timestamp": "2026-12-19T00:30:49.174Z",
           "delta": 251,
           "reason": "Tenure points",
-          "balance": 226
+          "balance": 276
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T22:10:02.180Z"
         }
@@ -13690,16 +13702,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 826,
+      "points_total": 876,
       "points_spent": 600,
-      "points_available": 226,
+      "points_available": 276,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 174,
+        "missing_points": 124,
         "missing_months": 0,
         "can_claim": false
       },
@@ -13837,17 +13849,23 @@
           "balance": -25
         },
         {
+          "timestamp": "2026-12-19T09:56:34.981Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 25
+        },
+        {
           "timestamp": "2026-12-19T00:30:49.174Z",
           "delta": 251,
           "reason": "Tenure points",
-          "balance": 226
+          "balance": 276
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T22:10:02.180Z"
         }
@@ -15600,20 +15618,124 @@
     {
       "rsn": "Mini Soda",
       "rsn_key": "minisoda",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-17",
-      "points_total": 2,
-      "points_spent": 0,
-      "points_available": 2,
-      "months_in_clan": 0,
-      "next_rank": null,
+      "bot_rank": "Diamond",
+      "progression_rank": "Diamond",
+      "join_date": "2025-11-26",
+      "points_total": 1001,
+      "points_spent": 900,
+      "points_available": 101,
+      "months_in_clan": 12,
+      "next_rank": {
+        "name": "Dragonstone",
+        "point_cost": 500,
+        "min_months": 8,
+        "requirements": null,
+        "missing_points": 399,
+        "missing_months": 0,
+        "can_claim": false
+      },
       "points_history": [
         {
-          "timestamp": "2026-12-19T00:30:49.174Z",
-          "delta": 2,
+          "timestamp": "2026-01-13T00:07:08.503Z",
+          "delta": 30,
+          "reason": "Discord adjustment",
+          "balance": 30
+        },
+        {
+          "timestamp": "2026-01-31T12:49:37.772Z",
+          "delta": 250,
+          "reason": "Discord adjustment",
+          "balance": 280
+        },
+        {
+          "timestamp": "2026-02-04T07:48:10.444Z",
+          "delta": -200,
+          "reason": "Rank upgraded to: Emerald",
+          "balance": 80
+        },
+        {
+          "timestamp": "2026-04-11T19:10:36.187Z",
+          "delta": 30,
+          "reason": "Bounty reward: Medium Tier - Giant Mole",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-04-11T19:10:37.252Z",
+          "delta": 15,
+          "reason": "Bounty reward: Easy Tier - Giant Mole",
+          "balance": 125
+        },
+        {
+          "timestamp": "2026-04-14T19:59:39.768Z",
+          "delta": 5,
+          "reason": "Discord adjustment",
+          "balance": 130
+        },
+        {
+          "timestamp": "2026-07-03T05:57:55.207Z",
+          "delta": 118,
+          "reason": "Slayer",
+          "balance": 248
+        },
+        {
+          "timestamp": "2026-07-17T06:32:38.850Z",
+          "delta": 75,
+          "reason": "Bounty: Duke Sucellus - Master",
+          "balance": 323
+        },
+        {
+          "timestamp": "2026-08-09T16:55:33.561Z",
+          "delta": 10,
+          "reason": "100kc scurrius sunday",
+          "balance": 333
+        },
+        {
+          "timestamp": "2026-08-20T13:19:08.858Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": 33
+        },
+        {
+          "timestamp": "2026-09-14T23:57:46.049Z",
+          "delta": 25,
+          "reason": "Guthix too lucky",
+          "balance": 58
+        },
+        {
+          "timestamp": "2026-09-15T02:44:10.684Z",
+          "delta": 10,
+          "reason": "Held 1 tile",
+          "balance": 68
+        },
+        {
+          "timestamp": "2026-10-10T20:35:25.559Z",
+          "delta": 15,
+          "reason": "Halloween Fashionscape participation",
+          "balance": 83
+        },
+        {
+          "timestamp": "2026-10-12T14:08:27.901Z",
+          "delta": 10,
+          "reason": "100kc Amoxliatl Sunday",
+          "balance": 93
+        },
+        {
+          "timestamp": "2026-10-18T11:26:28.508Z",
+          "delta": -400,
+          "reason": "Rank upgrade: Diamond",
+          "balance": -307
+        },
+        {
+          "timestamp": "2026-12-13T16:34:37.898Z",
+          "delta": 20,
+          "reason": "100kc Zulrah Zunday",
+          "balance": -287
+        },
+        {
+          "timestamp": "2026-12-19T09:55:55.621Z",
+          "delta": 388,
           "reason": "Tenure points",
-          "balance": 2
+          "balance": 101
         }
       ]
     },
@@ -24926,18 +25048,18 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-07-05",
-      "points_total": 497,
+      "points_total": 622,
       "points_spent": 300,
-      "points_available": 197,
+      "points_available": 322,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
         "min_months": 3,
         "requirements": null,
-        "missing_points": 103,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
         {
@@ -25025,31 +25147,49 @@
           "balance": 30
         },
         {
+          "timestamp": "2026-12-19T09:56:40.624Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 80
+        },
+        {
+          "timestamp": "2026-12-19T09:56:44.523Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-12-19T09:56:53.562Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 155
+        },
+        {
           "timestamp": "2026-12-19T00:30:49.174Z",
           "delta": 167,
           "reason": "Tenure points",
-          "balance": 197
+          "balance": 322
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "95",
           "name": "God Wars Dungeon BOTW - Easy",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T23:36:17.542Z"
         },
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T23:36:23.584Z"
         },
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-18T23:36:34.860Z"
         }
