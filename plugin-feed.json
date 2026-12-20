@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T11:16:54.541Z",
+  "generated_at": "2026-12-20T12:35:44.628Z",
   "broadcasts": [],
   "events": [
     {
@@ -11482,26 +11482,20 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-01-28",
-      "points_total": 1006,
+      "points_total": 1051,
       "points_spent": 650,
-      "points_available": 356,
+      "points_available": 401,
       "months_in_clan": 10,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 44,
+        "missing_points": 0,
         "missing_months": 0,
-        "can_claim": false
+        "can_claim": true
       },
       "points_history": [
-        {
-          "timestamp": "2026-02-17T20:09:47.972Z",
-          "delta": 15,
-          "reason": "wintertodt and movie",
-          "balance": 70
-        },
         {
           "timestamp": "2026-02-22T12:17:48.589Z",
           "delta": 40,
@@ -11647,17 +11641,23 @@
           "balance": 30
         },
         {
+          "timestamp": "2026-12-20T12:35:43.117Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 75
+        },
+        {
           "timestamp": "2026-12-20T00:25:25.335Z",
           "delta": 326,
           "reason": "Tenure points",
-          "balance": 356
+          "balance": 401
         }
       ],
       "pending_bounties": [
         {
           "bounty_id": "97",
           "name": "God Wars Dungeon BOTW - Hard",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-20T11:16:53.017Z"
         }
