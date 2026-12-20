@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T18:08:51.132Z",
+  "generated_at": "2026-12-20T18:11:53.613Z",
   "broadcasts": [],
   "events": [
     {
@@ -13398,20 +13398,28 @@
     {
       "rsn": "Jmall1026",
       "rsn_key": "jmall1026",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-19",
-      "points_total": 1,
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-12",
+      "points_total": 8,
       "points_spent": 0,
-      "points_available": 1,
+      "points_available": 8,
       "months_in_clan": 0,
-      "next_rank": null,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 92,
+        "missing_months": 1,
+        "can_claim": false
+      },
       "points_history": [
         {
-          "timestamp": "2026-12-20T00:25:25.335Z",
-          "delta": 1,
+          "timestamp": "2026-12-20T18:08:54.913Z",
+          "delta": 8,
           "reason": "Tenure points",
-          "balance": 1
+          "balance": 8
         }
       ]
     },
@@ -15305,7 +15313,7 @@
       },
       "points_history": [
         {
-          "timestamp": "2026-12-20T00:25:25.335Z",
+          "timestamp": "2026-12-20T18:08:54.913Z",
           "delta": 8,
           "reason": "Tenure points",
           "balance": 8
