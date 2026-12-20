@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T17:00:53.189Z",
+  "generated_at": "2026-12-20T17:03:56.449Z",
   "broadcasts": [],
   "events": [
     {
@@ -17988,26 +17988,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2849,
+      "points_total": 2879,
       "points_spent": 2070,
-      "points_available": 779,
+      "points_available": 809,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 221,
+        "missing_points": 191,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-08T21:36:22.580Z",
-          "delta": 15,
-          "reason": "Bounty: Fishing SOTW - Easy",
-          "balance": 480
-        },
         {
           "timestamp": "2026-08-10T12:07:17.381Z",
           "delta": 30,
@@ -18153,10 +18147,16 @@
           "balance": 315
         },
         {
+          "timestamp": "2026-12-20T17:02:53.652Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 345
+        },
+        {
           "timestamp": "2026-12-20T00:25:25.335Z",
           "delta": 464,
           "reason": "Tenure points",
-          "balance": 779
+          "balance": 809
         }
       ],
       "pending_bounties": [
@@ -18177,7 +18177,7 @@
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-20T16:26:45.466Z"
         }
@@ -18189,26 +18189,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2849,
+      "points_total": 2879,
       "points_spent": 2070,
-      "points_available": 779,
+      "points_available": 809,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 221,
+        "missing_points": 191,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-08T21:36:22.580Z",
-          "delta": 15,
-          "reason": "Bounty: Fishing SOTW - Easy",
-          "balance": 480
-        },
         {
           "timestamp": "2026-08-10T12:07:17.381Z",
           "delta": 30,
@@ -18354,10 +18348,16 @@
           "balance": 315
         },
         {
+          "timestamp": "2026-12-20T17:02:53.652Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 345
+        },
+        {
           "timestamp": "2026-12-20T00:25:25.335Z",
           "delta": 464,
           "reason": "Tenure points",
-          "balance": 779
+          "balance": 809
         }
       ],
       "pending_bounties": [
@@ -18378,7 +18378,7 @@
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-20T16:26:45.466Z"
         }
