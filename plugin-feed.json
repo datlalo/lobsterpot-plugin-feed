@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T23:48:25.588Z",
+  "generated_at": "2026-12-20T00:24:27.231Z",
   "broadcasts": [],
   "events": [
     {
@@ -310,58 +310,6 @@
           "delta": 381,
           "reason": "Tenure points",
           "balance": 281
-        }
-      ]
-    },
-    {
-      "rsn": "43 43 43",
-      "rsn_key": "434343",
-      "bot_rank": "Emerald",
-      "progression_rank": "Emerald",
-      "join_date": "2026-01-11",
-      "points_total": 452,
-      "points_spent": 300,
-      "points_available": 152,
-      "months_in_clan": 11,
-      "next_rank": {
-        "name": "Ruby",
-        "point_cost": 300,
-        "min_months": 3,
-        "requirements": null,
-        "missing_points": 148,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-01-31T12:51:17.608Z",
-          "delta": 100,
-          "reason": "second place bingo",
-          "balance": 100
-        },
-        {
-          "timestamp": "2026-01-31T18:06:02.917Z",
-          "delta": 10,
-          "reason": "Hawks max event/drop party",
-          "balance": 110
-        },
-        {
-          "timestamp": "2026-08-02T11:52:30.105Z",
-          "delta": -100,
-          "reason": "Rank upgrade: Sapphire",
-          "balance": 10
-        },
-        {
-          "timestamp": "2026-08-02T11:53:24.151Z",
-          "delta": -200,
-          "reason": "Rank upgrade: Emerald",
-          "balance": -190
-        },
-        {
-          "timestamp": "2026-12-19T00:30:49.174Z",
-          "delta": 342,
-          "reason": "Tenure points",
-          "balance": 152
         }
       ]
     },
