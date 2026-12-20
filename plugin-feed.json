@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T16:26:46.978Z",
+  "generated_at": "2026-12-20T16:50:07.115Z",
   "broadcasts": [],
   "events": [
     {
@@ -26676,6 +26676,11 @@
         "missing_points": 0,
         "missing_months": 0,
         "can_claim": true
+      },
+      "pending_claim": {
+        "type": "rank",
+        "rank": "Diamond",
+        "created_at": "2026-12-20T16:50:05.040Z"
       },
       "points_history": [
         {
