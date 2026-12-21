@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T20:11:03.170Z",
+  "generated_at": "2026-12-21T20:14:06.426Z",
   "broadcasts": [],
   "events": [
     {
@@ -892,29 +892,23 @@
     {
       "rsn": "AgilityLamp",
       "rsn_key": "agilitylamp",
-      "bot_rank": "Dragonstone",
-      "progression_rank": "Dragonstone",
+      "bot_rank": "Onyx",
+      "progression_rank": "Onyx",
       "join_date": "2025-11-24",
       "points_total": 2207,
-      "points_spent": 1400,
-      "points_available": 807,
+      "points_spent": 2200,
+      "points_available": 7,
       "months_in_clan": 12,
       "next_rank": {
-        "name": "Onyx",
-        "point_cost": 800,
-        "min_months": 12,
+        "name": "Zenyte",
+        "point_cost": 1000,
+        "min_months": 16,
         "requirements": null,
-        "missing_points": 0,
-        "missing_months": 0,
-        "can_claim": true
+        "missing_points": 993,
+        "missing_months": 4,
+        "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-04-25T10:55:41.868Z",
-          "delta": -400,
-          "reason": "Rank upgraded to: Diamond",
-          "balance": 130
-        },
         {
           "timestamp": "2026-05-22T18:37:50.971Z",
           "delta": 20,
@@ -1060,10 +1054,16 @@
           "balance": 415
         },
         {
+          "timestamp": "2026-12-21T20:13:25.243Z",
+          "delta": -800,
+          "reason": "Rank upgrade: Onyx",
+          "balance": -385
+        },
+        {
           "timestamp": "2026-12-21T00:24:26.875Z",
           "delta": 392,
           "reason": "Tenure points",
-          "balance": 807
+          "balance": 7
         }
       ],
       "pending_bounties": [
