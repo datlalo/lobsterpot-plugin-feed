@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T00:24:32.513Z",
+  "generated_at": "2026-12-22T01:24:05.660Z",
   "broadcasts": [],
   "events": [
     {
@@ -8274,16 +8274,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 879,
+      "points_total": 909,
       "points_spent": 600,
-      "points_available": 279,
+      "points_available": 309,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 121,
+        "missing_points": 91,
         "missing_months": 0,
         "can_claim": false
       },
@@ -8427,10 +8427,16 @@
           "balance": 25
         },
         {
+          "timestamp": "2026-12-22T01:24:04.149Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 55
+        },
+        {
           "timestamp": "2026-12-22T00:24:28.369Z",
           "delta": 254,
           "reason": "Tenure points",
-          "balance": 279
+          "balance": 309
         }
       ],
       "pending_bounties": [
@@ -8444,7 +8450,7 @@
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-21T23:22:41.972Z"
         }
@@ -13861,16 +13867,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 879,
+      "points_total": 909,
       "points_spent": 600,
-      "points_available": 279,
+      "points_available": 309,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 121,
+        "missing_points": 91,
         "missing_months": 0,
         "can_claim": false
       },
@@ -14014,10 +14020,16 @@
           "balance": 25
         },
         {
+          "timestamp": "2026-12-22T01:24:04.149Z",
+          "delta": 30,
+          "reason": "Bounty: God Wars Dungeon BOTW - Medium",
+          "balance": 55
+        },
+        {
           "timestamp": "2026-12-22T00:24:28.369Z",
           "delta": 254,
           "reason": "Tenure points",
-          "balance": 279
+          "balance": 309
         }
       ],
       "pending_bounties": [
@@ -14031,7 +14043,7 @@
         {
           "bounty_id": "96",
           "name": "God Wars Dungeon BOTW - Medium",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-21T23:22:41.972Z"
         }
