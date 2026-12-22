@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T13:47:00.947Z",
+  "generated_at": "2026-12-22T14:39:35.519Z",
   "broadcasts": [],
   "events": [
     {
@@ -7537,34 +7537,6 @@
       ]
     },
     {
-      "rsn": "eiiyaa",
-      "rsn_key": "eiiyaa",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-11-01",
-      "points_total": 51,
-      "points_spent": 0,
-      "points_available": 51,
-      "months_in_clan": 1,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 49,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-22T00:24:28.369Z",
-          "delta": 51,
-          "reason": "Tenure points",
-          "balance": 51
-        }
-      ]
-    },
-    {
       "rsn": "elastic pant",
       "rsn_key": "elasticpant",
       "bot_rank": "Ruby",
@@ -8039,34 +8011,6 @@
           "delta": 76,
           "reason": "Tenure points",
           "balance": 76
-        }
-      ]
-    },
-    {
-      "rsn": "Exotic Bud",
-      "rsn_key": "exoticbud",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-12-15",
-      "points_total": 7,
-      "points_spent": 0,
-      "points_available": 7,
-      "months_in_clan": 0,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 93,
-        "missing_months": 1,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-22T00:24:28.369Z",
-          "delta": 7,
-          "reason": "Tenure points",
-          "balance": 7
         }
       ]
     },
