@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T00:24:34.059Z",
+  "generated_at": "2026-12-23T00:34:54.899Z",
   "broadcasts": [],
   "events": [
     {
@@ -16053,6 +16053,13 @@
           "status": "approved",
           "reason": null,
           "created_at": "2026-12-22T18:02:34.379Z"
+        },
+        {
+          "bounty_id": "97",
+          "name": "God Wars Dungeon BOTW - Hard",
+          "status": "pending",
+          "reason": null,
+          "created_at": "2026-12-23T00:34:53.381Z"
         }
       ]
     },
