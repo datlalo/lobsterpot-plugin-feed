@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T23:06:21.057Z",
+  "generated_at": "2026-12-23T23:36:08.084Z",
   "broadcasts": [],
   "events": [],
   "bounties": [
@@ -25994,26 +25994,21 @@
     {
       "rsn": "WeebWorld",
       "rsn_key": "weebworld",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
+      "bot_rank": "Sapphire",
+      "progression_rank": "Sapphire",
       "join_date": "2026-10-24",
       "points_total": 140,
-      "points_spent": 0,
-      "points_available": 140,
+      "points_spent": 100,
+      "points_available": 40,
       "months_in_clan": 2,
       "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
+        "name": "Emerald",
+        "point_cost": 200,
+        "min_months": 2,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 160,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Sapphire",
-        "created_at": "2026-12-23T23:06:18.826Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -26041,10 +26036,16 @@
           "balance": 80
         },
         {
+          "timestamp": "2026-12-23T23:36:06.561Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -20
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 60,
           "reason": "Tenure points",
-          "balance": 140
+          "balance": 40
         }
       ]
     },
