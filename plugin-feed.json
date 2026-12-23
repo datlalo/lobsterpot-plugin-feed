@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T17:34:26.995Z",
+  "generated_at": "2026-12-23T17:38:02.910Z",
   "broadcasts": [],
   "events": [],
   "bounties": [
@@ -23726,26 +23726,21 @@
     {
       "rsn": "tandynz",
       "rsn_key": "tandynz",
-      "bot_rank": "Emerald",
-      "progression_rank": "Emerald",
+      "bot_rank": "Ruby",
+      "progression_rank": "Ruby",
       "join_date": "2026-03-08",
       "points_total": 600,
-      "points_spent": 300,
-      "points_available": 300,
+      "points_spent": 600,
+      "points_available": 0,
       "months_in_clan": 9,
       "next_rank": {
-        "name": "Ruby",
-        "point_cost": 300,
-        "min_months": 3,
+        "name": "Diamond",
+        "point_cost": 400,
+        "min_months": 5,
         "requirements": null,
-        "missing_points": 0,
+        "missing_points": 400,
         "missing_months": 0,
-        "can_claim": true
-      },
-      "pending_claim": {
-        "type": "rank",
-        "rank": "Ruby",
-        "created_at": "2026-12-23T17:34:24.783Z"
+        "can_claim": false
       },
       "points_history": [
         {
@@ -23833,10 +23828,16 @@
           "balance": 10
         },
         {
+          "timestamp": "2026-12-23T17:38:01.399Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": -290
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 290,
           "reason": "Tenure points",
-          "balance": 300
+          "balance": 0
         }
       ]
     },
