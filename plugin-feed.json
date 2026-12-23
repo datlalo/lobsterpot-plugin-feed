@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T12:35:25.000Z",
+  "generated_at": "2026-12-23T12:38:28.023Z",
   "broadcasts": [],
   "events": [],
   "bounties": [
@@ -8207,26 +8207,20 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 955,
+      "points_total": 985,
       "points_spent": 600,
-      "points_available": 355,
+      "points_available": 385,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 45,
+        "missing_points": 15,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-06-16T19:39:01.877Z",
-          "delta": 30,
-          "reason": "Event Participation",
-          "balance": 30
-        },
         {
           "timestamp": "2026-07-16T20:38:14.224Z",
           "delta": 30,
@@ -8372,10 +8366,16 @@
           "balance": 100
         },
         {
+          "timestamp": "2026-12-23T12:36:05.196Z",
+          "delta": 30,
+          "reason": "GWD BOTW - 3rd place",
+          "balance": 130
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 255,
           "reason": "Tenure points",
-          "balance": 355
+          "balance": 385
         }
       ],
       "pending_bounties": [
@@ -11160,9 +11160,9 @@
       "bot_rank": "Emerald",
       "progression_rank": "Emerald",
       "join_date": "2026-10-16",
-      "points_total": 763,
+      "points_total": 778,
       "points_spent": 300,
-      "points_available": 463,
+      "points_available": 478,
       "months_in_clan": 2,
       "next_rank": {
         "name": "Ruby",
@@ -11307,10 +11307,16 @@
           "balance": 395
         },
         {
+          "timestamp": "2026-12-23T12:36:35.126Z",
+          "delta": 15,
+          "reason": "GWD BOTW - 4th to 6th place",
+          "balance": 410
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 68,
           "reason": "Tenure points",
-          "balance": 463
+          "balance": 478
         }
       ],
       "pending_bounties": [
@@ -13829,26 +13835,20 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-04-12",
-      "points_total": 955,
+      "points_total": 985,
       "points_spent": 600,
-      "points_available": 355,
+      "points_available": 385,
       "months_in_clan": 8,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 45,
+        "missing_points": 15,
         "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-06-16T19:39:01.877Z",
-          "delta": 30,
-          "reason": "Event Participation",
-          "balance": 30
-        },
         {
           "timestamp": "2026-07-16T20:38:14.224Z",
           "delta": 30,
@@ -13994,10 +13994,16 @@
           "balance": 100
         },
         {
+          "timestamp": "2026-12-23T12:36:05.196Z",
+          "delta": 30,
+          "reason": "GWD BOTW - 3rd place",
+          "balance": 130
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 255,
           "reason": "Tenure points",
-          "balance": 355
+          "balance": 385
         }
       ],
       "pending_bounties": [
@@ -18078,26 +18084,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2882,
+      "points_total": 2897,
       "points_spent": 2070,
-      "points_available": 812,
+      "points_available": 827,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 188,
+        "missing_points": 173,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-10T12:07:17.381Z",
-          "delta": 30,
-          "reason": "Bounty: Fishing SOTW - Medium",
-          "balance": 510
-        },
         {
           "timestamp": "2026-08-22T18:13:14.307Z",
           "delta": 15,
@@ -18243,10 +18243,16 @@
           "balance": 345
         },
         {
+          "timestamp": "2026-12-23T12:36:35.126Z",
+          "delta": 15,
+          "reason": "GWD BOTW - 4th to 6th place",
+          "balance": 360
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 467,
           "reason": "Tenure points",
-          "balance": 812
+          "balance": 827
         }
       ],
       "pending_bounties": [
@@ -18279,26 +18285,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-09-12",
-      "points_total": 2882,
+      "points_total": 2897,
       "points_spent": 2070,
-      "points_available": 812,
+      "points_available": 827,
       "months_in_clan": 15,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 188,
+        "missing_points": 173,
         "missing_months": 1,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-08-10T12:07:17.381Z",
-          "delta": 30,
-          "reason": "Bounty: Fishing SOTW - Medium",
-          "balance": 510
-        },
         {
           "timestamp": "2026-08-22T18:13:14.307Z",
           "delta": 15,
@@ -18444,10 +18444,16 @@
           "balance": 345
         },
         {
+          "timestamp": "2026-12-23T12:36:35.126Z",
+          "delta": 15,
+          "reason": "GWD BOTW - 4th to 6th place",
+          "balance": 360
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 467,
           "reason": "Tenure points",
-          "balance": 812
+          "balance": 827
         }
       ],
       "pending_bounties": [
@@ -23464,16 +23470,16 @@
       "bot_rank": "Sapphire",
       "progression_rank": "Sapphire",
       "join_date": "2026-11-07",
-      "points_total": 171,
+      "points_total": 186,
       "points_spent": 100,
-      "points_available": 71,
+      "points_available": 86,
       "months_in_clan": 1,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
         "min_months": 2,
         "requirements": null,
-        "missing_points": 129,
+        "missing_points": 114,
         "missing_months": 1,
         "can_claim": false
       },
@@ -23503,10 +23509,16 @@
           "balance": 25
         },
         {
+          "timestamp": "2026-12-23T12:36:35.126Z",
+          "delta": 15,
+          "reason": "GWD BOTW - 4th to 6th place",
+          "balance": 40
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 46,
           "reason": "Tenure points",
-          "balance": 71
+          "balance": 86
         }
       ],
       "pending_bounties": [
@@ -25297,16 +25309,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-07-05",
-      "points_total": 686,
+      "points_total": 736,
       "points_spent": 600,
-      "points_available": 86,
+      "points_available": 136,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 314,
+        "missing_points": 264,
         "missing_months": 0,
         "can_claim": false
       },
@@ -25426,10 +25438,16 @@
           "balance": -85
         },
         {
+          "timestamp": "2026-12-23T12:35:42.484Z",
+          "delta": 50,
+          "reason": "GWD BOTW - 2nd place",
+          "balance": -35
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 171,
           "reason": "Tenure points",
-          "balance": 86
+          "balance": 136
         }
       ],
       "pending_bounties": [
