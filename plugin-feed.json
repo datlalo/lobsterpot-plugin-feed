@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T10:25:10.394Z",
+  "generated_at": "2026-12-23T12:22:36.512Z",
   "broadcasts": [],
-  "events": [
-    {
-      "id": "dfcb5f1d-e53f-4d1c-9daf-ff5aec4df067",
-      "type": "event",
-      "title": "God Wars Dungeon - BOTW",
-      "location": null,
-      "starts_at": "2026-12-16T12:00:00.000Z",
-      "ends_at": "2026-12-23T12:00:00.000Z",
-      "description": "https://wiseoldman.net/competitions/170595",
-      "thread_id": "1582305610085699779"
-    }
-  ],
+  "events": [],
   "bounties": [
     {
       "id": "99",
@@ -25308,16 +25297,16 @@
       "bot_rank": "Ruby",
       "progression_rank": "Ruby",
       "join_date": "2026-07-05",
-      "points_total": 626,
+      "points_total": 686,
       "points_spent": 600,
-      "points_available": 26,
+      "points_available": 86,
       "months_in_clan": 5,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
         "min_months": 5,
         "requirements": null,
-        "missing_points": 374,
+        "missing_points": 314,
         "missing_months": 0,
         "can_claim": false
       },
@@ -25431,10 +25420,16 @@
           "balance": -145
         },
         {
+          "timestamp": "2026-12-23T12:22:35.000Z",
+          "delta": 60,
+          "reason": "Bounty: God Wars Dungeon BOTW - Elite",
+          "balance": -85
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 171,
           "reason": "Tenure points",
-          "balance": 26
+          "balance": 86
         }
       ],
       "pending_bounties": [
@@ -25462,7 +25457,7 @@
         {
           "bounty_id": "98",
           "name": "God Wars Dungeon BOTW - Elite",
-          "status": "pending",
+          "status": "approved",
           "reason": null,
           "created_at": "2026-12-23T06:04:43.301Z"
         }
