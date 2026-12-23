@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T12:25:38.769Z",
+  "generated_at": "2026-12-23T12:35:25.000Z",
   "broadcasts": [],
   "events": [],
   "bounties": [
@@ -884,26 +884,20 @@
       "bot_rank": "Onyx",
       "progression_rank": "Onyx",
       "join_date": "2025-11-24",
-      "points_total": 2209,
+      "points_total": 2269,
       "points_spent": 2200,
-      "points_available": 9,
+      "points_available": 69,
       "months_in_clan": 12,
       "next_rank": {
         "name": "Zenyte",
         "point_cost": 1000,
         "min_months": 16,
         "requirements": null,
-        "missing_points": 991,
+        "missing_points": 931,
         "missing_months": 4,
         "can_claim": false
       },
       "points_history": [
-        {
-          "timestamp": "2026-05-22T18:37:50.971Z",
-          "delta": 20,
-          "reason": "Discord adjustment",
-          "balance": 150
-        },
         {
           "timestamp": "2026-07-07T12:04:22.922Z",
           "delta": 10,
@@ -1049,10 +1043,16 @@
           "balance": -385
         },
         {
+          "timestamp": "2026-12-23T12:35:23.482Z",
+          "delta": 60,
+          "reason": "GWD BOTW - 1st place",
+          "balance": -325
+        },
+        {
           "timestamp": "2026-12-23T00:24:29.864Z",
           "delta": 394,
           "reason": "Tenure points",
-          "balance": 9
+          "balance": 69
         }
       ],
       "pending_bounties": [
