@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T00:47:07.904Z",
+  "generated_at": "2026-12-26T11:02:11.004Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -6992,112 +6992,6 @@
           "delta": 145,
           "reason": "Tenure points",
           "balance": 145
-        }
-      ]
-    },
-    {
-      "rsn": "Dyeve",
-      "rsn_key": "dyeve",
-      "bot_rank": "Ruby",
-      "progression_rank": "Ruby",
-      "join_date": "2025-11-06",
-      "points_total": 655,
-      "points_spent": 500,
-      "points_available": 155,
-      "months_in_clan": 13,
-      "next_rank": {
-        "name": "Diamond",
-        "point_cost": 400,
-        "min_months": 5,
-        "requirements": null,
-        "missing_points": 245,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-02-15T16:38:34.443Z",
-          "delta": 0,
-          "reason": "Account change: Change Join Date to \"2025-11-06\"",
-          "balance": 0
-        },
-        {
-          "timestamp": "2026-02-16T14:07:41.295Z",
-          "delta": 40,
-          "reason": "Bounty reward: Hard Tier Bounty",
-          "balance": 40
-        },
-        {
-          "timestamp": "2026-02-17T11:11:23.970Z",
-          "delta": 15,
-          "reason": "Bounty reward: Easy Tier Bounty",
-          "balance": 55
-        },
-        {
-          "timestamp": "2026-02-17T11:11:39.057Z",
-          "delta": 30,
-          "reason": "Bounty reward: Medium Tier Bounty",
-          "balance": 85
-        },
-        {
-          "timestamp": "2026-02-17T20:08:24.373Z",
-          "delta": 15,
-          "reason": "wintertodt and movie",
-          "balance": 100
-        },
-        {
-          "timestamp": "2026-03-19T20:12:43.775Z",
-          "delta": 15,
-          "reason": "Bounty reward: Easy Tier - Woodcutting",
-          "balance": 115
-        },
-        {
-          "timestamp": "2026-03-22T19:07:21.375Z",
-          "delta": 30,
-          "reason": "Bounty reward: Medium Tier - Woodcutting",
-          "balance": 145
-        },
-        {
-          "timestamp": "2026-04-14T19:59:26.874Z",
-          "delta": 5,
-          "reason": "Discord adjustment",
-          "balance": 150
-        },
-        {
-          "timestamp": "2026-10-23T14:46:17.444Z",
-          "delta": -200,
-          "reason": "Rank upgrade: Emerald",
-          "balance": -50
-        },
-        {
-          "timestamp": "2026-10-23T19:59:44.850Z",
-          "delta": -300,
-          "reason": "Rank upgrade: Ruby",
-          "balance": -350
-        },
-        {
-          "timestamp": "2026-10-25T00:35:24.647Z",
-          "delta": 15,
-          "reason": "Bounty: Cooking SOTW - Easy",
-          "balance": -335
-        },
-        {
-          "timestamp": "2026-10-26T00:12:44.072Z",
-          "delta": 45,
-          "reason": "Bounty: Cooking SOTW - Hard",
-          "balance": -290
-        },
-        {
-          "timestamp": "2026-10-26T00:12:47.309Z",
-          "delta": 30,
-          "reason": "Bounty: Cooking SOTW - Medium",
-          "balance": -260
-        },
-        {
-          "timestamp": "2026-12-26T00:47:03.640Z",
-          "delta": 415,
-          "reason": "Tenure points",
-          "balance": 155
         }
       ]
     },
@@ -15188,6 +15082,26 @@
       ]
     },
     {
+      "rsn": "mauno213",
+      "rsn_key": "mauno213",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "McGnomes",
       "rsn_key": "mcgnomes",
       "bot_rank": "Owner",
@@ -20626,6 +20540,26 @@
       ]
     },
     {
+      "rsn": "salduck",
+      "rsn_key": "salduck",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "Saltydave",
       "rsn_key": "saltydave",
       "bot_rank": "Emerald",
@@ -20976,6 +20910,26 @@
           "balance": 110
         }
       ]
+    },
+    {
+      "rsn": "Shamnet",
+      "rsn_key": "shamnet",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "sharkinbath",
