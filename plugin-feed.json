@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:02:11.004Z",
+  "generated_at": "2026-12-26T13:02:11.507Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -19712,6 +19712,18 @@
           "balance": 80
         }
       ]
+    },
+    {
+      "rsn": "redgar105",
+      "rsn_key": "redgar105",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
     },
     {
       "rsn": "remiixer",
