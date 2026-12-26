@@ -1,8 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T13:19:36.738Z",
+  "generated_at": "2026-12-26T19:46:46.937Z",
   "broadcasts": [],
-  "events": [],
+  "events": [
+    {
+      "id": "e14bf615-d98b-4a2b-9937-86998f1dfe89",
+      "type": "event",
+      "title": "Sarachnis Sunday",
+      "location": null,
+      "starts_at": "2026-12-26T17:00:00.000Z",
+      "ends_at": "2026-12-28T05:00:00.000Z",
+      "description": "",
+      "thread_id": "1522561512089194536"
+    }
+  ],
   "bounties": [],
   "members": [
     {
