@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T19:49:49.376Z",
+  "generated_at": "2026-12-26T23:02:11.644Z",
   "broadcasts": [],
   "events": [
     {
@@ -453,6 +453,26 @@
       ]
     },
     {
+      "rsn": "8 8all",
+      "rsn_key": "88all",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "A Blue Crab",
       "rsn_key": "abluecrab",
       "bot_rank": "Emerald",
@@ -821,6 +841,18 @@
       ]
     },
     {
+      "rsn": "AdmiralMisa",
+      "rsn_key": "admiralmisa",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "Aerea",
       "rsn_key": "aerea",
       "bot_rank": "Gnome",
@@ -829,7 +861,7 @@
       "points_total": 182,
       "points_spent": 0,
       "points_available": 182,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -2799,7 +2831,7 @@
       "points_total": 212,
       "points_spent": 100,
       "points_available": 112,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -3063,7 +3095,7 @@
       "points_total": 664,
       "points_spent": 250,
       "points_available": 414,
-      "months_in_clan": 12,
+      "months_in_clan": 13,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -3377,6 +3409,18 @@
       ]
     },
     {
+      "rsn": "BGAbazor",
+      "rsn_key": "bgabazor",
+      "bot_rank": "Alt",
+      "progression_rank": "Alt",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": null
+    },
+    {
       "rsn": "bh0und",
       "rsn_key": "bh0und",
       "bot_rank": "Alt",
@@ -3555,7 +3599,7 @@
       "points_total": 197,
       "points_spent": 100,
       "points_available": 97,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -6765,7 +6809,7 @@
       "points_total": 157,
       "points_spent": 100,
       "points_available": 57,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -7583,7 +7627,7 @@
       "points_total": 394,
       "points_spent": 0,
       "points_available": 394,
-      "months_in_clan": 12,
+      "months_in_clan": 13,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -9735,6 +9779,26 @@
       ]
     },
     {
+      "rsn": "glosnell",
+      "rsn_key": "glosnell",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-26",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "GnFxSonic",
       "rsn_key": "gnfxsonic",
       "bot_rank": "Gnome",
@@ -10893,7 +10957,7 @@
       "points_total": 90,
       "points_spent": 0,
       "points_available": 90,
-      "months_in_clan": 2,
+      "months_in_clan": 3,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -11225,7 +11289,7 @@
       "points_total": 136,
       "points_spent": 0,
       "points_available": 136,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -11471,7 +11535,7 @@
       "points_total": 702,
       "points_spent": 600,
       "points_available": 102,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -14539,7 +14603,7 @@
       "points_total": 1296,
       "points_spent": 700,
       "points_available": 596,
-      "months_in_clan": 15,
+      "months_in_clan": 16,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
@@ -15829,7 +15893,7 @@
       "points_total": 425,
       "points_spent": 0,
       "points_available": 425,
-      "months_in_clan": 13,
+      "months_in_clan": 14,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -16181,7 +16245,7 @@
       "points_total": 197,
       "points_spent": 100,
       "points_available": 97,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -21521,7 +21585,7 @@
       "points_total": 951,
       "points_spent": 300,
       "points_available": 651,
-      "months_in_clan": 15,
+      "months_in_clan": 16,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -24123,7 +24187,7 @@
       "points_total": 197,
       "points_spent": 100,
       "points_available": 97,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
