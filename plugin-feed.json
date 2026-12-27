@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T00:47:09.452Z",
+  "generated_at": "2026-12-27T01:02:11.518Z",
   "broadcasts": [],
   "events": [
     {
@@ -20433,34 +20433,6 @@
       ]
     },
     {
-      "rsn": "rumble4244sr",
-      "rsn_key": "rumble4244sr",
-      "bot_rank": "Gnome",
-      "progression_rank": "Gnome",
-      "join_date": "2026-09-30",
-      "points_total": 88,
-      "points_spent": 0,
-      "points_available": 88,
-      "months_in_clan": 2,
-      "next_rank": {
-        "name": "Sapphire",
-        "point_cost": 100,
-        "min_months": 1,
-        "requirements": null,
-        "missing_points": 12,
-        "missing_months": 0,
-        "can_claim": false
-      },
-      "points_history": [
-        {
-          "timestamp": "2026-12-27T00:47:05.102Z",
-          "delta": 88,
-          "reason": "Tenure points",
-          "balance": 88
-        }
-      ]
-    },
-    {
       "rsn": "Runite Wolfy",
       "rsn_key": "runitewolfy",
       "bot_rank": "Diamond",
@@ -21903,6 +21875,34 @@
           "delta": 268,
           "reason": "Tenure points",
           "balance": 78
+        }
+      ]
+    },
+    {
+      "rsn": "Sir Rumble",
+      "rsn_key": "sirrumble",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-09-30",
+      "points_total": 88,
+      "points_spent": 0,
+      "points_available": 88,
+      "months_in_clan": 2,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 12,
+        "missing_months": 0,
+        "can_claim": false
+      },
+      "points_history": [
+        {
+          "timestamp": "2026-12-27T00:47:05.102Z",
+          "delta": 88,
+          "reason": "Tenure points",
+          "balance": 88
         }
       ]
     },
