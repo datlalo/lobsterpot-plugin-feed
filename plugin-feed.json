@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T15:02:49.361Z",
+  "generated_at": "2026-12-28T20:16:10.696Z",
   "broadcasts": [],
-  "events": [
-    {
-      "id": "e14bf615-d98b-4a2b-9937-86998f1dfe89",
-      "type": "event",
-      "title": "Sarachnis Sunday",
-      "location": null,
-      "starts_at": "2026-12-26T17:00:00.000Z",
-      "ends_at": "2026-12-28T05:00:00.000Z",
-      "description": "",
-      "thread_id": "1522561512089194536"
-    }
-  ],
+  "events": [],
   "bounties": [],
   "members": [
     {
@@ -385,7 +374,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -1139,7 +1128,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -2573,7 +2562,7 @@
       "points_total": 105,
       "points_spent": 0,
       "points_available": 105,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -2939,7 +2928,7 @@
       "points_total": 922,
       "points_spent": 650,
       "points_available": 272,
-      "months_in_clan": 9,
+      "months_in_clan": 10,
       "next_rank": {
         "name": "Diamond",
         "point_cost": 400,
@@ -3561,7 +3550,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -7857,7 +7846,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -11355,7 +11344,7 @@
       "points_total": 1058,
       "points_spent": 1050,
       "points_available": 8,
-      "months_in_clan": 10,
+      "months_in_clan": 11,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
@@ -14171,6 +14160,26 @@
       ]
     },
     {
+      "rsn": "Kullz",
+      "rsn_key": "kullz",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-28",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
+    },
+    {
       "rsn": "Kung Pao Chx",
       "rsn_key": "kungpaochx",
       "bot_rank": "Emerald",
@@ -14341,7 +14350,7 @@
       "points_total": 333,
       "points_spent": 100,
       "points_available": 233,
-      "months_in_clan": 10,
+      "months_in_clan": 11,
       "next_rank": {
         "name": "Emerald",
         "point_cost": 200,
@@ -18867,7 +18876,7 @@
       "points_total": 300,
       "points_spent": 300,
       "points_available": 0,
-      "months_in_clan": 8,
+      "months_in_clan": 9,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -21955,7 +21964,7 @@
       "points_total": 455,
       "points_spent": 0,
       "points_available": 455,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -22577,7 +22586,7 @@
       "points_total": 152,
       "points_spent": 0,
       "points_available": 152,
-      "months_in_clan": 4,
+      "months_in_clan": 5,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -24759,7 +24768,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
