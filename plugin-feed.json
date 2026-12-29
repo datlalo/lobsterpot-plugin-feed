@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T19:32:58.989Z",
+  "generated_at": "2026-12-29T19:36:01.292Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -840,20 +840,178 @@
     {
       "rsn": "AdmiralMisa",
       "rsn_key": "admiralmisa",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-26",
-      "points_total": 3,
-      "points_spent": 0,
-      "points_available": 3,
-      "months_in_clan": 0,
-      "next_rank": null,
+      "bot_rank": "Ruby",
+      "progression_rank": "Ruby",
+      "join_date": "2025-09-05",
+      "points_total": 1895,
+      "points_spent": 650,
+      "points_available": 1245,
+      "months_in_clan": 15,
+      "next_rank": {
+        "name": "Diamond",
+        "point_cost": 400,
+        "min_months": 5,
+        "requirements": null,
+        "missing_points": 0,
+        "missing_months": 0,
+        "can_claim": true
+      },
       "points_history": [
         {
-          "timestamp": "2026-12-29T00:16:08.788Z",
-          "delta": 3,
+          "timestamp": "2026-07-16T21:13:11.378Z",
+          "delta": 20,
+          "reason": "Thanks for joining Giants' Foundry",
+          "balance": 535
+        },
+        {
+          "timestamp": "2026-07-16T23:46:16.583Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": 235
+        },
+        {
+          "timestamp": "2026-07-17T22:54:15.983Z",
+          "delta": 20,
+          "reason": "callisto mass",
+          "balance": 255
+        },
+        {
+          "timestamp": "2026-08-04T00:17:54.137Z",
+          "delta": 20,
+          "reason": "Thank you for participating in PVM Map Sweep event.",
+          "balance": 275
+        },
+        {
+          "timestamp": "2026-08-12T12:17:56.693Z",
+          "delta": 15,
+          "reason": "Bounty: Fishing SOTW - Easy",
+          "balance": 290
+        },
+        {
+          "timestamp": "2026-08-29T17:01:03.130Z",
+          "delta": 15,
+          "reason": "Funny friendslop friday (august) [meccha chameleon]",
+          "balance": 305
+        },
+        {
+          "timestamp": "2026-09-09T21:07:44.586Z",
+          "delta": 20,
+          "reason": "callisto mass helper",
+          "balance": 325
+        },
+        {
+          "timestamp": "2026-09-18T21:47:30.615Z",
+          "delta": 45,
+          "reason": "Bounty: Mad Angel BOTW - Hard",
+          "balance": 370
+        },
+        {
+          "timestamp": "2026-09-22T21:19:47.165Z",
+          "delta": 10,
+          "reason": "Mad Angel Movie",
+          "balance": 380
+        },
+        {
+          "timestamp": "2026-09-25T23:08:29.796Z",
+          "delta": 15,
+          "reason": "Friendslop friday fudge (September)",
+          "balance": 395
+        },
+        {
+          "timestamp": "2026-10-12T14:05:40.654Z",
+          "delta": 5,
+          "reason": "50 KC Amoxliatl Sunday",
+          "balance": 400
+        },
+        {
+          "timestamp": "2026-10-19T17:19:26.542Z",
+          "delta": 15,
+          "reason": "Participation in the Barrows Rush Mass",
+          "balance": 415
+        },
+        {
+          "timestamp": "2026-10-19T22:05:50.980Z",
+          "delta": 15,
+          "reason": "zalcano mass",
+          "balance": 430
+        },
+        {
+          "timestamp": "2026-10-25T00:38:11.162Z",
+          "delta": 15,
+          "reason": "Bounty: Cooking SOTW - Easy",
+          "balance": 445
+        },
+        {
+          "timestamp": "2026-10-25T00:38:24.157Z",
+          "delta": 30,
+          "reason": "Bounty: Cooking SOTW - Medium",
+          "balance": 475
+        },
+        {
+          "timestamp": "2026-10-25T00:38:52.916Z",
+          "delta": 45,
+          "reason": "Bounty: Cooking SOTW - Hard",
+          "balance": 520
+        },
+        {
+          "timestamp": "2026-10-30T20:46:06.807Z",
+          "delta": 15,
+          "reason": "Friday friendslop october",
+          "balance": 535
+        },
+        {
+          "timestamp": "2026-11-08T00:40:03.590Z",
+          "delta": 60,
+          "reason": "Bounty: Hunter SOTW - Elite",
+          "balance": 595
+        },
+        {
+          "timestamp": "2026-11-20T22:29:39.794Z",
+          "delta": 5,
+          "reason": "Bounty: Royal TItans BOTW - Beginner",
+          "balance": 600
+        },
+        {
+          "timestamp": "2026-11-20T22:29:45.232Z",
+          "delta": 30,
+          "reason": "Bounty: Royal Titans BOTW - Medium",
+          "balance": 630
+        },
+        {
+          "timestamp": "2026-12-04T09:37:14.363Z",
+          "delta": 15,
+          "reason": "Bounty: Agility Skill of the Week - Easy",
+          "balance": 645
+        },
+        {
+          "timestamp": "2026-12-10T21:10:44.816Z",
+          "delta": 15,
+          "reason": "Event Participation",
+          "balance": 660
+        },
+        {
+          "timestamp": "2026-12-13T16:33:41.444Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 670
+        },
+        {
+          "timestamp": "2026-12-22T18:03:41.184Z",
+          "delta": 50,
+          "reason": "Bounty: God Wars Dungeon BOTW - Easy",
+          "balance": 720
+        },
+        {
+          "timestamp": "2026-12-23T01:34:12.618Z",
+          "delta": 45,
+          "reason": "Bounty: God Wars Dungeon BOTW - Hard",
+          "balance": 765
+        },
+        {
+          "timestamp": "2026-12-29T19:33:17.918Z",
+          "delta": 480,
           "reason": "Tenure points",
-          "balance": 3
+          "balance": 1245
         }
       ]
     },
@@ -3416,20 +3574,178 @@
     {
       "rsn": "BGAbazor",
       "rsn_key": "bgabazor",
-      "bot_rank": "Alt",
-      "progression_rank": "Alt",
-      "join_date": "2026-12-26",
-      "points_total": 3,
-      "points_spent": 0,
-      "points_available": 3,
-      "months_in_clan": 0,
-      "next_rank": null,
+      "bot_rank": "Ruby",
+      "progression_rank": "Ruby",
+      "join_date": "2026-03-18",
+      "points_total": 996,
+      "points_spent": 600,
+      "points_available": 396,
+      "months_in_clan": 9,
+      "next_rank": {
+        "name": "Diamond",
+        "point_cost": 400,
+        "min_months": 5,
+        "requirements": null,
+        "missing_points": 4,
+        "missing_months": 0,
+        "can_claim": false
+      },
       "points_history": [
         {
-          "timestamp": "2026-12-29T00:16:08.788Z",
-          "delta": 3,
+          "timestamp": "2026-04-14T20:02:44.254Z",
+          "delta": 10,
+          "reason": "Discord adjustment",
+          "balance": 0
+        },
+        {
+          "timestamp": "2026-06-02T12:34:27.248Z",
+          "delta": 10,
+          "reason": "Points transferred from unclaimed member on account link",
+          "balance": 10
+        },
+        {
+          "timestamp": "2026-06-03T06:54:32.587Z",
+          "delta": 10,
+          "reason": "ty for recommending the clan",
+          "balance": 20
+        },
+        {
+          "timestamp": "2026-06-23T03:52:23.810Z",
+          "delta": 30,
+          "reason": "Bounty: Slayer BOTM Medium Bounty",
+          "balance": 50
+        },
+        {
+          "timestamp": "2026-06-24T07:53:26.871Z",
+          "delta": -100,
+          "reason": "Rank upgrade: Sapphire",
+          "balance": -50
+        },
+        {
+          "timestamp": "2026-06-24T22:13:42.894Z",
+          "delta": 15,
+          "reason": "Bounty: Slayer BOTM Easy Bounty",
+          "balance": -35
+        },
+        {
+          "timestamp": "2026-06-26T22:41:10.876Z",
+          "delta": 60,
+          "reason": "Bounty: Slayer BOTM Elite Bounty",
+          "balance": 25
+        },
+        {
+          "timestamp": "2026-07-03T05:56:30.442Z",
+          "delta": 140,
+          "reason": "Slayer",
+          "balance": 165
+        },
+        {
+          "timestamp": "2026-07-08T10:58:27.319Z",
+          "delta": 75,
+          "reason": "Medium+hard bounty Farming",
+          "balance": 240
+        },
+        {
+          "timestamp": "2026-07-08T11:10:24.287Z",
+          "delta": -200,
+          "reason": "Rank upgrade: Emerald",
+          "balance": 40
+        },
+        {
+          "timestamp": "2026-07-17T13:56:48.322Z",
+          "delta": 15,
+          "reason": "Bounty: Duke Sucellus - Easy",
+          "balance": 55
+        },
+        {
+          "timestamp": "2026-07-17T22:54:15.981Z",
+          "delta": 20,
+          "reason": "callisto mass",
+          "balance": 75
+        },
+        {
+          "timestamp": "2026-08-04T00:17:54.137Z",
+          "delta": 20,
+          "reason": "Thank you for participating in PVM Map Sweep event.",
+          "balance": 95
+        },
+        {
+          "timestamp": "2026-08-29T17:01:03.129Z",
+          "delta": 15,
+          "reason": "Funny friendslop friday (august) [meccha chameleon]",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-09-09T21:04:16.647Z",
+          "delta": 20,
+          "reason": "callisto mass helper",
+          "balance": 130
+        },
+        {
+          "timestamp": "2026-09-09T23:11:23.211Z",
+          "delta": -300,
+          "reason": "Rank upgrade: Ruby",
+          "balance": -170
+        },
+        {
+          "timestamp": "2026-09-14T23:54:36.392Z",
+          "delta": 75,
+          "reason": "Zammy bad rng",
+          "balance": -95
+        },
+        {
+          "timestamp": "2026-09-25T23:08:29.795Z",
+          "delta": 15,
+          "reason": "Friendslop friday fudge (September)",
+          "balance": -80
+        },
+        {
+          "timestamp": "2026-11-07T22:14:08.354Z",
+          "delta": 15,
+          "reason": "Herbi Hidden Bingo",
+          "balance": -65
+        },
+        {
+          "timestamp": "2026-11-07T22:16:25.930Z",
+          "delta": 40,
+          "reason": "Herbi Hidden Bingo 4 tiles",
+          "balance": -25
+        },
+        {
+          "timestamp": "2026-11-08T00:39:57.565Z",
+          "delta": 60,
+          "reason": "Bounty: Hunter SOTW - Elite",
+          "balance": 35
+        },
+        {
+          "timestamp": "2026-11-11T11:54:41.858Z",
+          "delta": 30,
+          "reason": "Bounty: Hunter SOTW - Medium",
+          "balance": 65
+        },
+        {
+          "timestamp": "2026-11-19T23:56:15.170Z",
+          "delta": 30,
+          "reason": "Bounty: Royal Titans BOTW - Medium",
+          "balance": 95
+        },
+        {
+          "timestamp": "2026-11-19T23:56:17.355Z",
+          "delta": 5,
+          "reason": "Bounty: Royal TItans BOTW - Beginner",
+          "balance": 100
+        },
+        {
+          "timestamp": "2026-12-13T16:33:41.442Z",
+          "delta": 10,
+          "reason": "50kc zulrah zunday",
+          "balance": 110
+        },
+        {
+          "timestamp": "2026-12-29T19:33:21.641Z",
+          "delta": 286,
           "reason": "Tenure points",
-          "balance": 3
+          "balance": 396
         }
       ]
     },
@@ -11890,7 +12206,7 @@
           "balance": 110
         },
         {
-          "timestamp": "2026-12-29T00:16:08.788Z",
+          "timestamp": "2026-12-29T19:33:21.641Z",
           "delta": 286,
           "reason": "Tenure points",
           "balance": 396
@@ -15824,7 +16140,7 @@
           "balance": 765
         },
         {
-          "timestamp": "2026-12-29T00:16:08.788Z",
+          "timestamp": "2026-12-29T19:33:17.918Z",
           "delta": 480,
           "reason": "Tenure points",
           "balance": 1245
