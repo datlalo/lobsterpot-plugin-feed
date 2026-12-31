@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T00:16:16.237Z",
+  "generated_at": "2026-12-31T23:46:19.741Z",
   "broadcasts": [],
   "events": [],
   "bounties": [],
@@ -430,7 +430,7 @@
       "points_total": 517,
       "points_spent": 0,
       "points_available": 517,
-      "months_in_clan": 16,
+      "months_in_clan": 17,
       "next_rank": null,
       "points_history": [
         {
@@ -3552,7 +3552,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -6278,7 +6278,7 @@
       "points_total": 6554,
       "points_spent": 1140,
       "points_available": 5414,
-      "months_in_clan": 28,
+      "months_in_clan": 29,
       "next_rank": null,
       "points_history": [
         {
@@ -7110,7 +7110,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -7632,7 +7632,7 @@
       "points_total": 406,
       "points_spent": 300,
       "points_available": 106,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Ruby",
         "point_cost": 300,
@@ -9780,14 +9780,14 @@
       "points_total": 1107,
       "points_spent": 1000,
       "points_available": 107,
-      "months_in_clan": 7,
+      "months_in_clan": 8,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
         "min_months": 8,
         "requirements": null,
         "missing_points": 393,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -10640,7 +10640,7 @@
       "points_total": 836,
       "points_spent": 0,
       "points_available": 836,
-      "months_in_clan": 26,
+      "months_in_clan": 27,
       "next_rank": null,
       "points_history": [
         {
@@ -11838,7 +11838,7 @@
       "points_total": 203,
       "points_spent": 0,
       "points_available": 203,
-      "months_in_clan": 5,
+      "months_in_clan": 6,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -12926,14 +12926,14 @@
       "points_total": 30,
       "points_spent": 0,
       "points_available": 30,
-      "months_in_clan": 0,
+      "months_in_clan": 1,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
         "min_months": 1,
         "requirements": null,
         "missing_points": 70,
-        "missing_months": 1,
+        "missing_months": 0,
         "can_claim": false
       },
       "points_history": [
@@ -13664,7 +13664,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -14896,7 +14896,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -15586,7 +15586,7 @@
       "points_total": 6554,
       "points_spent": 1140,
       "points_available": 5414,
-      "months_in_clan": 28,
+      "months_in_clan": 29,
       "next_rank": null,
       "points_history": [
         {
@@ -18638,7 +18638,7 @@
       "points_total": 60,
       "points_spent": 0,
       "points_available": 60,
-      "months_in_clan": 1,
+      "months_in_clan": 2,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -22336,7 +22336,7 @@
       "points_total": 2493,
       "points_spent": 0,
       "points_available": 2493,
-      "months_in_clan": 28,
+      "months_in_clan": 29,
       "next_rank": {
         "name": "Gnome",
         "point_cost": 0,
@@ -24520,7 +24520,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -24548,7 +24548,7 @@
       "points_total": 121,
       "points_spent": 0,
       "points_available": 121,
-      "months_in_clan": 3,
+      "months_in_clan": 4,
       "next_rank": {
         "name": "Sapphire",
         "point_cost": 100,
@@ -24622,7 +24622,7 @@
       "points_total": 931,
       "points_spent": 730,
       "points_available": 201,
-      "months_in_clan": 14,
+      "months_in_clan": 15,
       "next_rank": {
         "name": "Dragonstone",
         "point_cost": 500,
@@ -26850,6 +26850,26 @@
           "balance": 59
         }
       ]
+    },
+    {
+      "rsn": "ZynSquatch",
+      "rsn_key": "zynsquatch",
+      "bot_rank": "Gnome",
+      "progression_rank": "Gnome",
+      "join_date": "2026-12-31",
+      "points_total": 0,
+      "points_spent": 0,
+      "points_available": 0,
+      "months_in_clan": 0,
+      "next_rank": {
+        "name": "Sapphire",
+        "point_cost": 100,
+        "min_months": 1,
+        "requirements": null,
+        "missing_points": 100,
+        "missing_months": 1,
+        "can_claim": false
+      }
     },
     {
       "rsn": "zyperii",
